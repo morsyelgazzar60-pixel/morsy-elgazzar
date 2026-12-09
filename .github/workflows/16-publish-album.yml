@@ -1,0 +1,36 @@
+name: publish-album-assets
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack assets
+        run: |
+          set -euo pipefail
+          mkdir -p album/img/thumb album/img/full
+          for z in album-src/*thumb*.zip; do unzip -o -q "$z" -d album/img/thumb; done
+          for z in album-src/*full*.zip; do unzip -o -q "$z" -d album/img/full; done
+          echo "thumbs=$(ls album/img/thumb | wc -l) fulls=$(ls album/img/full | wc -l)"
+          test "$(ls album/img/thumb | wc -l)" -eq 175
+          test "$(ls album/img/full | wc -l)" -eq 175
+      - name: Place pages
+        run: |
+          set -euo pipefail
+          a=$(ls album-src/*album.html | head -1)
+          i=$(ls album-src/*index.html | head -1)
+          cp "$a" album.html
+          cp "$i" index.html
+          ls -l album.html index.html
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "album-publisher"
+          git config user.email "actions@users.noreply.github.com"
+          git add album album.html index.html
+          git commit -m "Add father album page and 175 images"
+          git rm -r -q album-src
+          git commit -m "Remove album staging files"
+          git push
