@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أعمال المرحوم عبدالحق الجزار | مرسي الجزار</title>
+<meta name="description" content="ألبوم أعمال الخط والزخرفة للمرحوم عبدالحق الجزار، كل لوحة على حدة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:#0F2939; --navy-deep:#0A1E29; --paper:#F5F1E8; --paper-warm:#ECE5D6;
+    --red:#C1391F; --teal:#2F5C66; --gold:#B98B3E; --ink:#1B2A2F; --muted:#66757A; --line:#D8CFBB;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:'Tajawal',sans-serif; background:var(--paper); color:var(--ink); line-height:1.75; }
+  a { color:inherit; }
+  .site-head { background:var(--navy); color:var(--paper); padding:14px 20px; }
+  .site-head .inner { max-width:1180px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .site-head a.back { text-decoration:none; font-size:15px; color:var(--paper-warm); border-bottom:1px solid transparent; }
+  .site-head a.back:hover { border-color:var(--gold); }
+  .site-head .brand { font-family:'Cairo',sans-serif; font-weight:700; font-size:15px; letter-spacing:.3px; }
+  .hero { background:var(--navy-deep); color:var(--paper); padding:38px 20px 42px; text-align:center;
+    border-bottom:3px solid var(--gold); }
+  .hero h1 { font-family:'Cairo',sans-serif; font-size:clamp(22px,3.4vw,34px); margin:0 0 10px; font-weight:700; }
+  .hero p { margin:0 auto; max-width:620px; color:#d9d2c4; font-size:16px; }
+  .hero .count { display:inline-block; margin-top:16px; padding:5px 16px; border:1px solid var(--gold);
+    color:var(--gold); border-radius:999px; font-size:14px; }
+  .wrap { max-width:1180px; margin:0 auto; padding:26px 18px 70px; }
+  .grid { display:grid; grid-template-columns:repeat(6,1fr); gap:12px; }
+  @media (max-width:980px) { .grid { grid-template-columns:repeat(4,1fr); } }
+  @media (max-width:600px) { .grid { grid-template-columns:repeat(3,1fr); gap:8px; } }
+  .tile { position:relative; padding:0; border:1px solid var(--line); border-radius:8px; background:#fff;
+    overflow:hidden; cursor:zoom-in; aspect-ratio:1/1; display:block; transition:border-color .15s, transform .15s; }
+  .tile:hover { border-color:var(--gold); transform:translateY(-2px); }
+  .tile img { width:100%; height:100%; object-fit:contain; display:block; background:#fff; }
+  .tile::after { content:attr(data-i); position:absolute; inset-inline-start:0; inset-block-start:0;
+    font-size:11px; background:rgba(15,41,57,.78); color:#fff; padding:0 6px; border-end-end-radius:6px; }
+  .tile:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+  .lb { position:fixed; inset:0; background:rgba(10,30,41,.96); display:none; align-items:center;
+    justify-content:center; z-index:60; }
+  .lb.on { display:flex; }
+  .lb img { max-width:94vw; max-height:84vh; object-fit:contain; background:#fff; border-radius:4px; }
+  .lb button { position:absolute; background:rgba(245,241,232,.14); color:var(--paper); border:1px solid rgba(185,139,62,.5);
+    width:52px; height:52px; border-radius:50%; font-size:26px; cursor:pointer; line-height:1; }
+  .lb button:hover { background:rgba(185,139,62,.35); }
+  .lb .prev { inset-inline-end:16px; } .lb .next { inset-inline-start:16px; }
+  .lb .close { inset-block-start:14px; inset-inline-end:16px; width:44px; height:44px; font-size:20px; }
+  .lb .cap { position:absolute; inset-block-end:14px; inset-inline:0; text-align:center; color:var(--paper-warm); font-size:15px; }
+  .lb .open { position:absolute; inset-block-start:16px; inset-inline-start:16px; width:auto; height:auto;
+    padding:6px 14px; border-radius:999px; font-size:13px; text-decoration:none; color:var(--paper-warm); }
+  footer { background:var(--navy); color:#b9c3c7; text-align:center; padding:22px 18px; font-size:14px; }
+  footer a { color:var(--gold); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="site-head"><div class="inner">
+  <span class="brand">مرسي الجزار</span>
+  <a class="back" href="index.html">&rarr; العودة للصفحة الرئيسية</a>
+</div></div>
+
+<div class="hero">
+  <h1>أعمال المرحوم عبدالحق الجزار</h1>
+  <p>مجموعة من أعمال الخط والزخرفة، كل لوحة معروضة على حدة بجودتها الأصلية.</p>
+  <span class="count">175 لوحة</span>
+</div>
+
+<div class="wrap">
+  <div class="grid" id="grid">
+      <button class="tile" data-i="1" aria-label="لوحة 1"><img src="album/img/thumb/001.jpg" alt="لوحة 1" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="2" aria-label="لوحة 2"><img src="album/img/thumb/002.jpg" alt="لوحة 2" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="3" aria-label="لوحة 3"><img src="album/img/thumb/003.jpg" alt="لوحة 3" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="4" aria-label="لوحة 4"><img src="album/img/thumb/004.jpg" alt="لوحة 4" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="5" aria-label="لوحة 5"><img src="album/img/thumb/005.jpg" alt="لوحة 5" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="6" aria-label="لوحة 6"><img src="album/img/thumb/006.jpg" alt="لوحة 6" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="7" aria-label="لوحة 7"><img src="album/img/thumb/007.jpg" alt="لوحة 7" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="8" aria-label="لوحة 8"><img src="album/img/thumb/008.jpg" alt="لوحة 8" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="9" aria-label="لوحة 9"><img src="album/img/thumb/009.jpg" alt="لوحة 9" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="10" aria-label="لوحة 10"><img src="album/img/thumb/010.jpg" alt="لوحة 10" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="11" aria-label="لوحة 11"><img src="album/img/thumb/011.jpg" alt="لوحة 11" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="12" aria-label="لوحة 12"><img src="album/img/thumb/012.jpg" alt="لوحة 12" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="13" aria-label="لوحة 13"><img src="album/img/thumb/013.jpg" alt="لوحة 13" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="14" aria-label="لوحة 14"><img src="album/img/thumb/014.jpg" alt="لوحة 14" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="15" aria-label="لوحة 15"><img src="album/img/thumb/015.jpg" alt="لوحة 15" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="16" aria-label="لوحة 16"><img src="album/img/thumb/016.jpg" alt="لوحة 16" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="17" aria-label="لوحة 17"><img src="album/img/thumb/017.jpg" alt="لوحة 17" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="18" aria-label="لوحة 18"><img src="album/img/thumb/018.jpg" alt="لوحة 18" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="19" aria-label="لوحة 19"><img src="album/img/thumb/019.jpg" alt="لوحة 19" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="20" aria-label="لوحة 20"><img src="album/img/thumb/020.jpg" alt="لوحة 20" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="21" aria-label="لوحة 21"><img src="album/img/thumb/021.jpg" alt="لوحة 21" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="22" aria-label="لوحة 22"><img src="album/img/thumb/022.jpg" alt="لوحة 22" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="23" aria-label="لوحة 23"><img src="album/img/thumb/023.jpg" alt="لوحة 23" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="24" aria-label="لوحة 24"><img src="album/img/thumb/024.jpg" alt="لوحة 24" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="25" aria-label="لوحة 25"><img src="album/img/thumb/025.jpg" alt="لوحة 25" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="26" aria-label="لوحة 26"><img src="album/img/thumb/026.jpg" alt="لوحة 26" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="27" aria-label="لوحة 27"><img src="album/img/thumb/027.jpg" alt="لوحة 27" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="28" aria-label="لوحة 28"><img src="album/img/thumb/028.jpg" alt="لوحة 28" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="29" aria-label="لوحة 29"><img src="album/img/thumb/029.jpg" alt="لوحة 29" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="30" aria-label="لوحة 30"><img src="album/img/thumb/030.jpg" alt="لوحة 30" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="31" aria-label="لوحة 31"><img src="album/img/thumb/031.jpg" alt="لوحة 31" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="32" aria-label="لوحة 32"><img src="album/img/thumb/032.jpg" alt="لوحة 32" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="33" aria-label="لوحة 33"><img src="album/img/thumb/033.jpg" alt="لوحة 33" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="34" aria-label="لوحة 34"><img src="album/img/thumb/034.jpg" alt="لوحة 34" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="35" aria-label="لوحة 35"><img src="album/img/thumb/035.jpg" alt="لوحة 35" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="36" aria-label="لوحة 36"><img src="album/img/thumb/036.jpg" alt="لوحة 36" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="37" aria-label="لوحة 37"><img src="album/img/thumb/037.jpg" alt="لوحة 37" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="38" aria-label="لوحة 38"><img src="album/img/thumb/038.jpg" alt="لوحة 38" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="39" aria-label="لوحة 39"><img src="album/img/thumb/039.jpg" alt="لوحة 39" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="40" aria-label="لوحة 40"><img src="album/img/thumb/040.jpg" alt="لوحة 40" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="41" aria-label="لوحة 41"><img src="album/img/thumb/041.jpg" alt="لوحة 41" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="42" aria-label="لوحة 42"><img src="album/img/thumb/042.jpg" alt="لوحة 42" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="43" aria-label="لوحة 43"><img src="album/img/thumb/043.jpg" alt="لوحة 43" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="44" aria-label="لوحة 44"><img src="album/img/thumb/044.jpg" alt="لوحة 44" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="45" aria-label="لوحة 45"><img src="album/img/thumb/045.jpg" alt="لوحة 45" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="46" aria-label="لوحة 46"><img src="album/img/thumb/046.jpg" alt="لوحة 46" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="47" aria-label="لوحة 47"><img src="album/img/thumb/047.jpg" alt="لوحة 47" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="48" aria-label="لوحة 48"><img src="album/img/thumb/048.jpg" alt="لوحة 48" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="49" aria-label="لوحة 49"><img src="album/img/thumb/049.jpg" alt="لوحة 49" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="50" aria-label="لوحة 50"><img src="album/img/thumb/050.jpg" alt="لوحة 50" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="51" aria-label="لوحة 51"><img src="album/img/thumb/051.jpg" alt="لوحة 51" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="52" aria-label="لوحة 52"><img src="album/img/thumb/052.jpg" alt="لوحة 52" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="53" aria-label="لوحة 53"><img src="album/img/thumb/053.jpg" alt="لوحة 53" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="54" aria-label="لوحة 54"><img src="album/img/thumb/054.jpg" alt="لوحة 54" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="55" aria-label="لوحة 55"><img src="album/img/thumb/055.jpg" alt="لوحة 55" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="56" aria-label="لوحة 56"><img src="album/img/thumb/056.jpg" alt="لوحة 56" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="57" aria-label="لوحة 57"><img src="album/img/thumb/057.jpg" alt="لوحة 57" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="58" aria-label="لوحة 58"><img src="album/img/thumb/058.jpg" alt="لوحة 58" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="59" aria-label="لوحة 59"><img src="album/img/thumb/059.jpg" alt="لوحة 59" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="60" aria-label="لوحة 60"><img src="album/img/thumb/060.jpg" alt="لوحة 60" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="61" aria-label="لوحة 61"><img src="album/img/thumb/061.jpg" alt="لوحة 61" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="62" aria-label="لوحة 62"><img src="album/img/thumb/062.jpg" alt="لوحة 62" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="63" aria-label="لوحة 63"><img src="album/img/thumb/063.jpg" alt="لوحة 63" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="64" aria-label="لوحة 64"><img src="album/img/thumb/064.jpg" alt="لوحة 64" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="65" aria-label="لوحة 65"><img src="album/img/thumb/065.jpg" alt="لوحة 65" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="66" aria-label="لوحة 66"><img src="album/img/thumb/066.jpg" alt="لوحة 66" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="67" aria-label="لوحة 67"><img src="album/img/thumb/067.jpg" alt="لوحة 67" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="68" aria-label="لوحة 68"><img src="album/img/thumb/068.jpg" alt="لوحة 68" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="69" aria-label="لوحة 69"><img src="album/img/thumb/069.jpg" alt="لوحة 69" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="70" aria-label="لوحة 70"><img src="album/img/thumb/070.jpg" alt="لوحة 70" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="71" aria-label="لوحة 71"><img src="album/img/thumb/071.jpg" alt="لوحة 71" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="72" aria-label="لوحة 72"><img src="album/img/thumb/072.jpg" alt="لوحة 72" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="73" aria-label="لوحة 73"><img src="album/img/thumb/073.jpg" alt="لوحة 73" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="74" aria-label="لوحة 74"><img src="album/img/thumb/074.jpg" alt="لوحة 74" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="75" aria-label="لوحة 75"><img src="album/img/thumb/075.jpg" alt="لوحة 75" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="76" aria-label="لوحة 76"><img src="album/img/thumb/076.jpg" alt="لوحة 76" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="77" aria-label="لوحة 77"><img src="album/img/thumb/077.jpg" alt="لوحة 77" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="78" aria-label="لوحة 78"><img src="album/img/thumb/078.jpg" alt="لوحة 78" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="79" aria-label="لوحة 79"><img src="album/img/thumb/079.jpg" alt="لوحة 79" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="80" aria-label="لوحة 80"><img src="album/img/thumb/080.jpg" alt="لوحة 80" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="81" aria-label="لوحة 81"><img src="album/img/thumb/081.jpg" alt="لوحة 81" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="82" aria-label="لوحة 82"><img src="album/img/thumb/082.jpg" alt="لوحة 82" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="83" aria-label="لوحة 83"><img src="album/img/thumb/083.jpg" alt="لوحة 83" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="84" aria-label="لوحة 84"><img src="album/img/thumb/084.jpg" alt="لوحة 84" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="85" aria-label="لوحة 85"><img src="album/img/thumb/085.jpg" alt="لوحة 85" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="86" aria-label="لوحة 86"><img src="album/img/thumb/086.jpg" alt="لوحة 86" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="87" aria-label="لوحة 87"><img src="album/img/thumb/087.jpg" alt="لوحة 87" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="88" aria-label="لوحة 88"><img src="album/img/thumb/088.jpg" alt="لوحة 88" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="89" aria-label="لوحة 89"><img src="album/img/thumb/089.jpg" alt="لوحة 89" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="90" aria-label="لوحة 90"><img src="album/img/thumb/090.jpg" alt="لوحة 90" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="91" aria-label="لوحة 91"><img src="album/img/thumb/091.jpg" alt="لوحة 91" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="92" aria-label="لوحة 92"><img src="album/img/thumb/092.jpg" alt="لوحة 92" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="93" aria-label="لوحة 93"><img src="album/img/thumb/093.jpg" alt="لوحة 93" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="94" aria-label="لوحة 94"><img src="album/img/thumb/094.jpg" alt="لوحة 94" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="95" aria-label="لوحة 95"><img src="album/img/thumb/095.jpg" alt="لوحة 95" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="96" aria-label="لوحة 96"><img src="album/img/thumb/096.jpg" alt="لوحة 96" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="97" aria-label="لوحة 97"><img src="album/img/thumb/097.jpg" alt="لوحة 97" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="98" aria-label="لوحة 98"><img src="album/img/thumb/098.jpg" alt="لوحة 98" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="99" aria-label="لوحة 99"><img src="album/img/thumb/099.jpg" alt="لوحة 99" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="100" aria-label="لوحة 100"><img src="album/img/thumb/100.jpg" alt="لوحة 100" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="101" aria-label="لوحة 101"><img src="album/img/thumb/101.jpg" alt="لوحة 101" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="102" aria-label="لوحة 102"><img src="album/img/thumb/102.jpg" alt="لوحة 102" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="103" aria-label="لوحة 103"><img src="album/img/thumb/103.jpg" alt="لوحة 103" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="104" aria-label="لوحة 104"><img src="album/img/thumb/104.jpg" alt="لوحة 104" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="105" aria-label="لوحة 105"><img src="album/img/thumb/105.jpg" alt="لوحة 105" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="106" aria-label="لوحة 106"><img src="album/img/thumb/106.jpg" alt="لوحة 106" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="107" aria-label="لوحة 107"><img src="album/img/thumb/107.jpg" alt="لوحة 107" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="108" aria-label="لوحة 108"><img src="album/img/thumb/108.jpg" alt="لوحة 108" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="109" aria-label="لوحة 109"><img src="album/img/thumb/109.jpg" alt="لوحة 109" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="110" aria-label="لوحة 110"><img src="album/img/thumb/110.jpg" alt="لوحة 110" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="111" aria-label="لوحة 111"><img src="album/img/thumb/111.jpg" alt="لوحة 111" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="112" aria-label="لوحة 112"><img src="album/img/thumb/112.jpg" alt="لوحة 112" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="113" aria-label="لوحة 113"><img src="album/img/thumb/113.jpg" alt="لوحة 113" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="114" aria-label="لوحة 114"><img src="album/img/thumb/114.jpg" alt="لوحة 114" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="115" aria-label="لوحة 115"><img src="album/img/thumb/115.jpg" alt="لوحة 115" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="116" aria-label="لوحة 116"><img src="album/img/thumb/116.jpg" alt="لوحة 116" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="117" aria-label="لوحة 117"><img src="album/img/thumb/117.jpg" alt="لوحة 117" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="118" aria-label="لوحة 118"><img src="album/img/thumb/118.jpg" alt="لوحة 118" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="119" aria-label="لوحة 119"><img src="album/img/thumb/119.jpg" alt="لوحة 119" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="120" aria-label="لوحة 120"><img src="album/img/thumb/120.jpg" alt="لوحة 120" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="121" aria-label="لوحة 121"><img src="album/img/thumb/121.jpg" alt="لوحة 121" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="122" aria-label="لوحة 122"><img src="album/img/thumb/122.jpg" alt="لوحة 122" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="123" aria-label="لوحة 123"><img src="album/img/thumb/123.jpg" alt="لوحة 123" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="124" aria-label="لوحة 124"><img src="album/img/thumb/124.jpg" alt="لوحة 124" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="125" aria-label="لوحة 125"><img src="album/img/thumb/125.jpg" alt="لوحة 125" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="126" aria-label="لوحة 126"><img src="album/img/thumb/126.jpg" alt="لوحة 126" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="127" aria-label="لوحة 127"><img src="album/img/thumb/127.jpg" alt="لوحة 127" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="128" aria-label="لوحة 128"><img src="album/img/thumb/128.jpg" alt="لوحة 128" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="129" aria-label="لوحة 129"><img src="album/img/thumb/129.jpg" alt="لوحة 129" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="130" aria-label="لوحة 130"><img src="album/img/thumb/130.jpg" alt="لوحة 130" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="131" aria-label="لوحة 131"><img src="album/img/thumb/131.jpg" alt="لوحة 131" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="132" aria-label="لوحة 132"><img src="album/img/thumb/132.jpg" alt="لوحة 132" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="133" aria-label="لوحة 133"><img src="album/img/thumb/133.jpg" alt="لوحة 133" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="134" aria-label="لوحة 134"><img src="album/img/thumb/134.jpg" alt="لوحة 134" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="135" aria-label="لوحة 135"><img src="album/img/thumb/135.jpg" alt="لوحة 135" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="136" aria-label="لوحة 136"><img src="album/img/thumb/136.jpg" alt="لوحة 136" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="137" aria-label="لوحة 137"><img src="album/img/thumb/137.jpg" alt="لوحة 137" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="138" aria-label="لوحة 138"><img src="album/img/thumb/138.jpg" alt="لوحة 138" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="139" aria-label="لوحة 139"><img src="album/img/thumb/139.jpg" alt="لوحة 139" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="140" aria-label="لوحة 140"><img src="album/img/thumb/140.jpg" alt="لوحة 140" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="141" aria-label="لوحة 141"><img src="album/img/thumb/141.jpg" alt="لوحة 141" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="142" aria-label="لوحة 142"><img src="album/img/thumb/142.jpg" alt="لوحة 142" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="143" aria-label="لوحة 143"><img src="album/img/thumb/143.jpg" alt="لوحة 143" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="144" aria-label="لوحة 144"><img src="album/img/thumb/144.jpg" alt="لوحة 144" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="145" aria-label="لوحة 145"><img src="album/img/thumb/145.jpg" alt="لوحة 145" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="146" aria-label="لوحة 146"><img src="album/img/thumb/146.jpg" alt="لوحة 146" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="147" aria-label="لوحة 147"><img src="album/img/thumb/147.jpg" alt="لوحة 147" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="148" aria-label="لوحة 148"><img src="album/img/thumb/148.jpg" alt="لوحة 148" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="149" aria-label="لوحة 149"><img src="album/img/thumb/149.jpg" alt="لوحة 149" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="150" aria-label="لوحة 150"><img src="album/img/thumb/150.jpg" alt="لوحة 150" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="151" aria-label="لوحة 151"><img src="album/img/thumb/151.jpg" alt="لوحة 151" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="152" aria-label="لوحة 152"><img src="album/img/thumb/152.jpg" alt="لوحة 152" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="153" aria-label="لوحة 153"><img src="album/img/thumb/153.jpg" alt="لوحة 153" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="154" aria-label="لوحة 154"><img src="album/img/thumb/154.jpg" alt="لوحة 154" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="155" aria-label="لوحة 155"><img src="album/img/thumb/155.jpg" alt="لوحة 155" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="156" aria-label="لوحة 156"><img src="album/img/thumb/156.jpg" alt="لوحة 156" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="157" aria-label="لوحة 157"><img src="album/img/thumb/157.jpg" alt="لوحة 157" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="158" aria-label="لوحة 158"><img src="album/img/thumb/158.jpg" alt="لوحة 158" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="159" aria-label="لوحة 159"><img src="album/img/thumb/159.jpg" alt="لوحة 159" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="160" aria-label="لوحة 160"><img src="album/img/thumb/160.jpg" alt="لوحة 160" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="161" aria-label="لوحة 161"><img src="album/img/thumb/161.jpg" alt="لوحة 161" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="162" aria-label="لوحة 162"><img src="album/img/thumb/162.jpg" alt="لوحة 162" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="163" aria-label="لوحة 163"><img src="album/img/thumb/163.jpg" alt="لوحة 163" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="164" aria-label="لوحة 164"><img src="album/img/thumb/164.jpg" alt="لوحة 164" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="165" aria-label="لوحة 165"><img src="album/img/thumb/165.jpg" alt="لوحة 165" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="166" aria-label="لوحة 166"><img src="album/img/thumb/166.jpg" alt="لوحة 166" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="167" aria-label="لوحة 167"><img src="album/img/thumb/167.jpg" alt="لوحة 167" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="168" aria-label="لوحة 168"><img src="album/img/thumb/168.jpg" alt="لوحة 168" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="169" aria-label="لوحة 169"><img src="album/img/thumb/169.jpg" alt="لوحة 169" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="170" aria-label="لوحة 170"><img src="album/img/thumb/170.jpg" alt="لوحة 170" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="171" aria-label="لوحة 171"><img src="album/img/thumb/171.jpg" alt="لوحة 171" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="172" aria-label="لوحة 172"><img src="album/img/thumb/172.jpg" alt="لوحة 172" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="173" aria-label="لوحة 173"><img src="album/img/thumb/173.jpg" alt="لوحة 173" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="174" aria-label="لوحة 174"><img src="album/img/thumb/174.jpg" alt="لوحة 174" loading="lazy" decoding="async"></button>
+      <button class="tile" data-i="175" aria-label="لوحة 175"><img src="album/img/thumb/175.jpg" alt="لوحة 175" loading="lazy" decoding="async"></button>
+  </div>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عارض اللوحات">
+  <button class="close" id="lbClose" aria-label="إغلاق">&times;</button>
+  <button class="next" id="lbNext" aria-label="اللوحة التالية">&#8250;</button>
+  <button class="prev" id="lbPrev" aria-label="اللوحة السابقة">&#8249;</button>
+  <a class="open" id="lbOpen" href="#" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+  <img id="lbImg" alt="">
+  <div class="cap" id="lbCap"></div>
+</div>
+
+<footer>
+  <div>أعمال المرحوم عبدالحق الجزار &mdash; 175 لوحة</div>
+  <div style="margin-top:6px"><a href="index.html">مرسي الجزار</a></div>
+</footer>
+
+<script>
+  var N = 175;
+  var pad = function (i) { return String(i).padStart(3, '0'); };
+  var lb = document.getElementById('lb'), img = document.getElementById('lbImg'),
+      cap = document.getElementById('lbCap'), open = document.getElementById('lbOpen'), cur = 0;
+  function src(i) { return 'album/img/full/' + pad(i) + '.jpg'; }
+  function show(i) {
+    cur = (i + N) % N + (i < 0 ? 0 : 0);
+    if (cur < 0) cur = N - 1; if (cur >= N) cur = 0;
+    img.src = src(cur + 1);
+    open.href = src(cur + 1);
+    cap.textContent = 'لوحة ' + (cur + 1) + ' من ' + N;
+    lb.classList.add('on');
+  }
+  function hide() { lb.classList.remove('on'); img.removeAttribute('src'); }
+  document.getElementById('grid').addEventListener('click', function (e) {
+    var t = e.target.closest('.tile'); if (t) show(parseInt(t.dataset.i, 10) - 1);
+  });
+  document.getElementById('lbClose').onclick = hide;
+  document.getElementById('lbNext').onclick = function () { show(cur + 1); };
+  document.getElementById('lbPrev').onclick = function () { show(cur - 1); };
+  lb.addEventListener('click', function (e) { if (e.target === lb) hide(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') hide();
+    if (e.key === 'ArrowLeft') show(cur + 1);
+    if (e.key === 'ArrowRight') show(cur - 1);
+  });
+  var h = location.hash.match(/open=(\d+)/);
+  if (h) show(parseInt(h[1], 10) - 1);
+</script>
+</body>
+</html>
