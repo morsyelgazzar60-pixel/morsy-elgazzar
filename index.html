@@ -2179,6 +2179,84 @@
     .ga-media.ga-strip{padding:3px; gap:3px;}
     .ga-media.ga-strip img, .ga-media.ga-strip.ga-strip-3 img{width:calc(50% - 2px);}
   }
+
+  /* ================= بوابة النور — الأيقونات ================= */
+  #quran .mq-head>.mq-radio-wrap,#quran .mq-gate>.mq-bar,#quran .mq-gate>.mq-page,
+  #quran .mq-gate>.mq-tools,#adhkar-morning,#adhkar-evening{display:none!important;}
+  .nur-hint{margin:0 0 12px;font-family:'Tajawal',sans-serif;font-size:12.5px;line-height:1.8;color:var(--muted);}
+  .nur-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;align-items:stretch;}
+  .nur-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;
+    overflow:hidden;box-shadow:0 16px 34px -30px rgba(15,41,57,.5);
+    transition:border-color .18s,box-shadow .18s,transform .18s;}
+  .nur-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 18px 38px -26px rgba(15,41,57,.55);}
+  .nur-main{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;flex:1 1 auto;
+    background:transparent;border:0;padding:16px 10px 10px;cursor:pointer;font-family:'Tajawal',sans-serif;width:100%;}
+  .nur-main:focus-visible,.nur-audio:focus-visible,.nur-open:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .nur-ic{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;
+    background:rgba(185,139,62,.10);border:1px solid rgba(185,139,62,.35);color:var(--gold);}
+  .nur-ic svg{width:24px;height:24px;}
+  .nur-t{font-size:13.5px;font-weight:700;color:var(--navy);line-height:1.45;}
+  .nur-n{display:block;min-height:2.6em;font-size:11px;line-height:1.65;color:var(--muted);}
+  .nur-acts{display:flex;gap:8px;padding:0 10px 12px;}
+  .nur-audio,.nur-open{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    min-height:42px;border-radius:10px;font-family:'Tajawal',sans-serif;font-size:12.5px;font-weight:700;
+    cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--teal);
+    transition:background .16s,color .16s,border-color .16s;}
+  .nur-audio:hover,.nur-open:hover{background:var(--paper-warm);}
+  .nur-open{color:var(--gold);}
+  .nur-audio svg,.nur-open svg{width:14px;height:14px;flex:none;}
+  .nur-audio[aria-pressed="true"]{background:var(--teal);color:#fff;border-color:var(--teal);}
+  .nur-main[aria-pressed="true"] .nur-ic{background:rgba(47,92,102,.12);border-color:rgba(47,92,102,.45);color:var(--teal);}
+  .nur-card[aria-pressed="true"]{border-color:var(--teal);}
+
+  /* ================= نافذة المحتوى ================= */
+  .nur-sheet{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:20px;}
+  .nur-sheet[hidden]{display:none;}
+  .nur-sheet-bg{position:absolute;inset:0;background:rgba(10,30,41,.58);}
+  .nur-sheet-panel{position:relative;width:100%;max-width:900px;max-height:90vh;display:flex;flex-direction:column;
+    background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 40px 80px -30px rgba(10,30,41,.6);}
+  .nur-sheet-panel:focus{outline:none;}
+  .nur-sheet-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:13px 16px;
+    background:var(--navy);color:#fff;}
+  .nur-sheet-tt{min-width:0;}
+  .nur-sheet-top h3{margin:0;font-family:'Tajawal',sans-serif;font-size:15.5px;font-weight:700;color:#fff;line-height:1.5;}
+  #nurSheetS{margin:4px 0 0;font-family:'Tajawal',sans-serif;font-size:11.5px;line-height:1.7;color:rgba(255,255,255,.78);}
+  .nur-sheet-x{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.35);
+    background:transparent;color:#fff;font-size:20px;line-height:1;cursor:pointer;font-family:'Tajawal',sans-serif;}
+  .nur-sheet-x:hover{background:rgba(255,255,255,.14);}
+  .nur-sheet-body{overflow:auto;-webkit-overflow-scrolling:touch;padding:0;}
+  .nur-sheet-body .adh-grid{padding:14px;margin-top:0;}
+  .nur-sheet-body .reveal{opacity:1!important;transform:none!important;}
+
+  /* لوحة الأحاديث داخل النافذة: عنوان واحد وزر إغلاق واحد، وتباعد واضح بين البطاقات */
+  #quran .nur-sheet-body .mq-panel{margin:0;border:0;border-radius:0;background:transparent;overflow:visible;}
+  #quran .nur-sheet-body .mq-panel-top{display:none;}
+  #quran .nur-sheet-body .mq-search{position:sticky;top:0;z-index:2;padding:12px 14px;gap:10px;
+    background:#fff;border-bottom:1px solid var(--line);}
+  #quran .nur-sheet-body .mq-search input{min-height:44px;font-size:16px;border-radius:12px;padding:10px 16px;}
+  #quran .nur-sheet-body .mq-count{font-size:12px;padding:6px 12px;}
+  #quran .nur-sheet-body .mq-list{max-height:none;overflow:visible;padding:14px;gap:14px;background:transparent;}
+  #quran .nur-sheet-body .mq-item{padding:15px 16px 14px;border-radius:14px;
+    box-shadow:0 18px 34px -30px rgba(15,41,57,.55);}
+  #quran .nur-sheet-body .mq-item+.mq-item{margin-top:0;}
+  #quran .nur-sheet-body .mq-item-h{padding-bottom:11px;}
+  #quran .nur-sheet-body .mq-item-m{font-size:1.1rem;line-height:2.15;}
+  #quran .nur-sheet-body .mq-hplay{min-height:40px;padding:10px 16px;font-size:13px;}
+  #quran .nur-sheet-body .mq-panel-foot{padding:12px 16px;border-top:1px solid var(--line);background:var(--paper-warm);}
+
+  @media (max-width:900px){ .nur-grid{grid-template-columns:repeat(3,1fr);} }
+  @media (max-width:560px){
+    .nur-grid{grid-template-columns:repeat(2,1fr);gap:10px;}
+    .nur-main{padding:14px 8px 8px;}
+    .nur-t{font-size:12.5px;}
+    .nur-n{font-size:10.5px;}
+    .nur-acts{padding:0 8px 10px;gap:6px;}
+    .nur-audio,.nur-open{min-height:44px;font-size:12px;}
+    .nur-sheet{padding:0;align-items:stretch;}
+    .nur-sheet-panel{max-width:none;max-height:none;height:100%;border-radius:0;border:0;}
+    .nur-sheet-body .adh-grid{padding:12px;}
+  }
 </style>
 
 <section class="gallery-sec" id="lectures">
@@ -2797,7 +2875,77 @@
       </div>
     </div>
 
-    <div class="mq-bar">
+    <div class="nur-gate" id="nurGate">
+        <p class="nur-hint">اختار من الأيقونات — كل قسم بيفتح في نافذته لوحده، والصفحة تفضل قصيرة.</p>
+        <div class="nur-grid">
+
+          <div class="nur-card" data-nur="radio">
+            <button class="nur-main" type="button" aria-pressed="false" aria-label="إذاعة القرآن الكريم — تشغيل وإيقاف">
+              <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.1"/><path d="M8.4 8.4a5.1 5.1 0 0 0 0 7.2M15.6 8.4a5.1 5.1 0 0 1 0 7.2"/><path d="M5.7 5.7a8.9 8.9 0 0 0 0 12.6M18.3 5.7a8.9 8.9 0 0 1 0 12.6"/></svg></span>
+              <span class="nur-t">إذاعة القرآن الكريم</span>
+              <span class="nur-n" id="nurRadioNote">اضغط للتشغيل</span>
+            </button>
+          </div>
+
+          <div class="nur-card" data-nur="qudsi">
+            <button class="nur-main" type="button" aria-label="الأحاديث القدسية — افتح القائمة">
+              <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.6C10.4 5.1 8.4 4.6 4.8 4.6v13.2c3.6 0 5.6.5 7.2 2 1.6-1.5 3.6-2 7.2-2V4.6c-3.6 0-5.6.5-7.2 2z"/><path d="M12 6.6v13.2"/></svg></span>
+              <span class="nur-t">الأحاديث القدسية</span>
+              <span class="nur-n">الواردة في صحيح البخاري — افتح القائمة</span>
+            </button>
+          </div>
+
+          <div class="nur-card" data-nur="nawawi">
+            <button class="nur-main" type="button" aria-label="الأربعين النووية — افتح القائمة">
+              <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7.5" y="3.6" width="11" height="14.4" rx="2"/><path d="M4.9 6.2h-.9c-.8 0-1.4.6-1.4 1.4v11.2c0 .8.6 1.4 1.4 1.4h8.6"/><path d="M10.5 8.4h5M10.5 11.4h5M10.5 14.4h3"/></svg></span>
+              <span class="nur-t">الأربعين النووية</span>
+              <span class="nur-n">متن النووي كاملاً — افتح القائمة</span>
+            </button>
+          </div>
+
+          <div class="nur-card" data-nur="morning">
+            <div class="nur-main">
+              <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.4v2.6M6.6 6.6 8.4 8.4M17.4 6.6 15.6 8.4"/><path d="M6.2 16.4a5.8 5.8 0 0 1 11.6 0"/><path d="M2.8 16.4h18.4"/><path d="M5.2 19.6h13.6"/></svg></span>
+              <span class="nur-t">أذكار الصباح</span>
+              <span class="nur-n">٢٢ ذكراً من «حِصن المسلم»</span>
+            </div>
+            <div class="nur-acts">
+              <button class="nur-audio" type="button" aria-pressed="false" data-adh="adhkar-morning">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>استمع</span>
+              </button>
+              <button class="nur-open" type="button" data-open="morning">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.6C10.4 5.1 8.4 4.6 4.8 4.6v13.2c3.6 0 5.6.5 7.2 2 1.6-1.5 3.6-2 7.2-2V4.6c-3.6 0-5.6.5-7.2 2z"/><path d="M12 6.6v13.2"/></svg><span>اقرأ</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="nur-card" data-nur="evening">
+            <div class="nur-main">
+              <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.4 3.8a7.6 7.6 0 1 0 4.8 11.9 6.2 6.2 0 0 1-4.8-11.9z"/><path d="M18.6 4.6l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span>
+              <span class="nur-t">أذكار المساء</span>
+              <span class="nur-n">أذكار المساء من «حِصن المسلم»</span>
+            </div>
+            <div class="nur-acts">
+              <button class="nur-audio" type="button" aria-pressed="false" data-adh="adhkar-evening">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>استمع</span>
+              </button>
+              <button class="nur-open" type="button" data-open="evening">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.6C10.4 5.1 8.4 4.6 4.8 4.6v13.2c3.6 0 5.6.5 7.2 2 1.6-1.5 3.6-2 7.2-2V4.6c-3.6 0-5.6.5-7.2 2z"/><path d="M12 6.6v13.2"/></svg><span>اقرأ</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="nur-card" data-nur="mushaf">
+            <button class="nur-main" type="button" aria-label="المصحف الشريف — افتح">
+              <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.4" y="3.6" width="15.2" height="16.8" rx="2"/><rect x="7" y="6.2" width="10" height="11.6" rx="1"/><path d="M12 6.2v11.6"/></svg></span>
+              <span class="nur-t">المصحف الشريف</span>
+              <span class="nur-n">اقرأ بالصفحة أو الجزء — افتح</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+      <div class="mq-bar">
       <label>الجزء
         <select id="mqJuz" aria-label="اختيار الجزء"></select>
       </label>
@@ -2896,7 +3044,21 @@
     </div>
 
   </div>
-</section>
+
+  <div class="nur-sheet" id="nurSheet" hidden aria-hidden="true">
+    <div class="nur-sheet-bg" id="nurSheetBg"></div>
+    <div class="nur-sheet-panel" role="dialog" aria-modal="true" tabindex="-1" aria-labelledby="nurSheetT">
+      <div class="nur-sheet-top">
+        <div class="nur-sheet-tt">
+          <h3 id="nurSheetT"></h3>
+          <p id="nurSheetS"></p>
+        </div>
+        <button class="nur-sheet-x" id="nurSheetX" type="button" aria-label="إغلاق">&times;</button>
+      </div>
+      <div class="nur-sheet-body adh-sec" id="nurSheetBody"></div>
+    </div>
+  </div>
+  </section>
 
 <section class="adh-sec" id="adhkar-morning">
   <div class="wrap">
@@ -4213,7 +4375,6 @@
     qPanel.classList.toggle('mq-open', open);
     qBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     if (!open) return;
-    if (aPanel && aPanel.classList.contains('mq-open')) aOpen(false);
     if (nwPanel && nwPanel.classList.contains('mq-open')) nwOpen(false);
     if (!qData) {
       qList.innerHTML = '<div class="mq-note">جارٍ تحميل القائمة…</div>';
@@ -4303,7 +4464,6 @@
     nwBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     if (!open) return;
     if (qPanel.classList.contains('mq-open')) qOpen(false);
-    if (aPanel.classList.contains('mq-open')) aOpen(false);
     if (!nwData) {
       nwList.innerHTML = '<div class="mq-note">جارٍ تحميل القائمة…</div>';
       nwLoad().then(function (list) { nwData = list; nwPaint(); }).catch(function () {
@@ -4470,6 +4630,189 @@
     if (e.key === 'Escape') close();
     if (e.key === 'ArrowRight') show(cur - 1);
     if (e.key === 'ArrowLeft') show(cur + 1);
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var sheet = document.getElementById('nurSheet'),
+      body = document.getElementById('nurSheetBody'),
+      ttl = document.getElementById('nurSheetT'),
+      sub = document.getElementById('nurSheetS'),
+      xBtn = document.getElementById('nurSheetX'),
+      bg = document.getElementById('nurSheetBg'),
+      gate = document.getElementById('nurGate');
+  if (!sheet || !gate) return;
+  var home = [], kind = null, cards = {};
+  Array.prototype.forEach.call(gate.querySelectorAll('.nur-card'), function (c) {
+    cards[c.getAttribute('data-nur')] = c;
+  });
+  function stash(n) {
+    for (var i = 0; i < home.length; i++) if (home[i].n === n) return;
+    home.push({ n: n, p: n.parentNode, s: n.nextSibling });
+  }
+  function restore() {
+    for (var i = home.length - 1; i >= 0; i--) {
+      var h = home[i];
+      if (h.p) h.p.insertBefore(h.n, h.s || null);
+    }
+    home = [];
+  }
+  function show() {
+    sheet.hidden = false;
+    sheet.setAttribute('aria-hidden', 'false');
+    document.documentElement.style.overflow = 'hidden';
+  }
+  function hide() {
+    sheet.hidden = true;
+    sheet.setAttribute('aria-hidden', 'true');
+    document.documentElement.style.overflow = '';
+  }
+  function close() {
+    if (kind === 'qudsi') {
+      var qp = document.getElementById('mqPanel');
+      if (qp && qp.classList.contains('mq-open')) document.getElementById('mqPanelX').click();
+    }
+    if (kind === 'nawawi') {
+      var np = document.getElementById('mqNawawiPanel');
+      if (np && np.classList.contains('mq-open')) document.getElementById('mqNawawiX').click();
+    }
+    kind = null;
+    hide();
+    restore();
+    body.innerHTML = '';
+  }
+  function openWith(k, title, subtitle, nodes, after) {
+    if (!sheet.hidden) close();
+    kind = k;
+    ttl.textContent = title || '';
+    sub.textContent = subtitle || '';
+    body.innerHTML = '';
+    nodes.forEach(function (n) {
+      if (!n) return;
+      stash(n);
+      body.appendChild(n);
+    });
+    show();
+    if (after) after();
+    var panel = sheet.querySelector('.nur-sheet-panel');
+    try { panel.focus({ preventScroll: true }); } catch (e) {}
+  }
+  function panelMeta(sel) {
+    var p = document.querySelector(sel);
+    if (!p) return { title: '', sub: '' };
+    var h = p.querySelector('.mq-panel-top h3'),
+        d = p.querySelector('.mq-panel-top p'),
+        lg = p.querySelector('.mq-legend');
+    var s = [];
+    if (d) s.push(d.textContent.replace(/\s+/g, ' ').trim());
+    if (lg) s.push(lg.textContent.replace(/\s+/g, ' ').trim());
+    return { title: h ? h.textContent.replace(/\s+/g, ' ').trim() : '', sub: s.join(' ') };
+  }
+
+  /* ---------- الإذاعة: الأيقونة نفسها زرار تشغيل ---------- */
+  var radioBtn = document.getElementById('mqRadio'),
+      radioStatus = document.getElementById('mqRadioStatus'),
+      radioNote = document.getElementById('nurRadioNote'),
+      radioMain = cards.radio ? cards.radio.querySelector('.nur-main') : null;
+  function radioState() {
+    var on = radioBtn && radioBtn.getAttribute('aria-pressed') === 'true';
+    if (radioMain) radioMain.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (cards.radio) cards.radio.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (!radioNote) return;
+    var msg = radioStatus ? radioStatus.textContent.replace(/\s+/g, ' ').trim() : '';
+    if (on) radioNote.textContent = 'شغّال — اضغط للإيقاف';
+    else if (/منع|تعذّر|تعذر|جارٍ|جارى/.test(msg)) radioNote.textContent = msg;
+    else radioNote.textContent = 'اضغط للتشغيل';
+  }
+  if (radioMain) radioMain.addEventListener('click', function () {
+    var willPlay = !(radioBtn && radioBtn.getAttribute('aria-pressed') === 'true');
+    if (willPlay) stopAdh(null);
+    if (radioBtn) radioBtn.click();
+    setTimeout(radioState, 120);
+  });
+  if (window.MutationObserver) {
+    var mo = new MutationObserver(radioState);
+    if (radioBtn) mo.observe(radioBtn, { attributes: true, attributeFilter: ['aria-pressed'] });
+    if (radioStatus) mo.observe(radioStatus, { childList: true, characterData: true, subtree: true });
+  }
+  radioState();
+
+  /* ---------- الأحاديث القدسية ---------- */
+  function openPanel(kindKey, panelSel, btnId, cardKey) {
+    var p = document.querySelector(panelSel), b = document.getElementById(btnId), m = panelMeta(panelSel);
+    openWith(kindKey, m.title, m.sub, [p], function () {
+      if (p && !p.classList.contains('mq-open')) b.click();
+    });
+  }
+  if (cards.qudsi) cards.qudsi.querySelector('.nur-main').addEventListener('click', function () {
+    openPanel('qudsi', '#mqPanel', 'mqQudsi');
+  });
+  if (cards.nawawi) cards.nawawi.querySelector('.nur-main').addEventListener('click', function () {
+    openPanel('nawawi', '#mqNawawiPanel', 'mqNawawi');
+  });
+
+  /* ---------- أذكار: استمع بدون فتح النص ---------- */
+  function adhSub(id) {
+    var s = document.getElementById(id);
+    var p = s ? s.querySelector('.sec-sub') : null;
+    return p ? p.textContent.replace(/\s+/g, ' ').trim() : '';
+  }
+  Array.prototype.forEach.call(gate.querySelectorAll('.nur-audio'), function (btn) {
+    var secId = btn.getAttribute('data-adh');
+    var playBtn = document.querySelector('#' + secId + ' .adh-play');
+    function sync() {
+      var on = playBtn && playBtn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.querySelector('span').textContent = on ? 'إيقاف' : 'استمع';
+    }
+    btn.addEventListener('click', function () {
+      var willPlay = !(playBtn && playBtn.getAttribute('aria-pressed') === 'true');
+      if (willPlay) {
+        stopAdh(playBtn);
+        var rb2 = document.getElementById('mqRadio');
+        if (rb2 && rb2.getAttribute('aria-pressed') === 'true') rb2.click();
+      }
+      if (playBtn) playBtn.click();
+      setTimeout(sync, 150);
+    });
+    if (playBtn && window.MutationObserver) {
+      new MutationObserver(sync).observe(playBtn, { attributes: true, attributeFilter: ['aria-pressed'] });
+    }
+    sync();
+  });
+  /* صوت واحد في المرة: إيقاف مباشر لأي أذكار شغالة غير اللي بتبدأ */
+  function stopAdh(keepPlayBtn) {
+    Array.prototype.forEach.call(document.querySelectorAll('#adhkar-morning .adh-audio audio, #adhkar-evening .adh-audio audio'), function (a) {
+      try { a.pause(); } catch (e) {}
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.adh-play'), function (o) {
+      if (o !== keepPlayBtn) o.setAttribute('aria-pressed', 'false');
+    });
+  }
+  Array.prototype.forEach.call(gate.querySelectorAll('.nur-open'), function (btn) {
+    var key = btn.getAttribute('data-open');
+    var secId = key === 'morning' ? 'adhkar-morning' : 'adhkar-evening';
+    var title = key === 'morning' ? 'أذكار الصباح' : 'أذكار المساء';
+    btn.addEventListener('click', function () {
+      var s = document.getElementById(secId);
+      openWith(key, title, adhSub(secId), [s ? s.querySelector('.adh-grid') : null]);
+    });
+  });
+
+  /* ---------- المصحف ---------- */
+  if (cards.mushaf) cards.mushaf.querySelector('.nur-main').addEventListener('click', function () {
+    openWith('mushaf', 'المصحف الشريف', '', [
+      document.querySelector('#quran .mq-bar'),
+      document.querySelector('#quran .mq-page')
+    ]);
+  });
+
+  xBtn.addEventListener('click', close);
+  bg.addEventListener('click', close);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !sheet.hidden) close();
   });
 })();
 </script>
