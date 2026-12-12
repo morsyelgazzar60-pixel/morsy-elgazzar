@@ -1577,6 +1577,83 @@
   .qcard img{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover;}
   @media (max-width:1024px){ .quote-grid{grid-template-columns:repeat(2,1fr); gap:14px;} }
   @media (max-width:640px){ .quote-grid{grid-template-columns:1fr; gap:12px;} }
+
+  /* ===== معاينة: الرواق الأزهري بهوية إسلامية ===== */
+  .azh-ruwaq{margin:38px 0 10px; padding:3px; border-radius:24px;
+    background:linear-gradient(135deg,#B98B3E 0%,#E9D6AA 30%,#B98B3E 55%,#8C6726 78%,#B98B3E 100%);
+    box-shadow:0 24px 50px -34px rgba(15,41,57,.65);}
+  .azh-in{position:relative; border-radius:21px; padding:34px 26px 30px; text-align:center; overflow:hidden;
+    background:radial-gradient(circle at 18% 12%, rgba(185,139,62,.16), transparent 46%),
+               radial-gradient(circle at 84% 90%, rgba(47,92,102,.20), transparent 48%),
+               linear-gradient(180deg,#0F2939 0%,#123243 58%,#0F2939 100%);}
+  .azh-in::before{content:""; position:absolute; inset:0; pointer-events:none; opacity:.13;
+    background-image:
+      repeating-linear-gradient(45deg, rgba(233,214,170,.9) 0 1px, transparent 1px 24px),
+      repeating-linear-gradient(-45deg, rgba(233,214,170,.9) 0 1px, transparent 1px 24px);}
+  .azh-in::after{content:""; position:absolute; inset:9px; border:1px solid rgba(233,214,170,.35); border-radius:15px; pointer-events:none;}
+  .azh-arch{position:relative; width:96px; height:96px; margin:0 auto 14px; display:grid; place-items:center;
+    border:1px solid rgba(233,214,170,.55); border-radius:52% 52% 46% 46%/62% 62% 38% 38%;
+    background:radial-gradient(circle at 50% 30%, rgba(233,214,170,.16), transparent 70%);}
+  .azh-arch span{font-size:34px; line-height:1; color:#E9D6AA;}
+  .azh-k{position:relative; font-family:'Cairo',sans-serif; font-weight:800; font-size:12.5px; letter-spacing:2px;
+    color:#E9D6AA; margin-bottom:10px;}
+  .azh-title{position:relative; font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(23px,5.4vw,33px);
+    color:#FBF6EA; line-height:1.7; margin-bottom:10px;}
+  .azh-line{position:relative; font-size:15.5px; line-height:2; color:#D9E3E6; max-width:640px; margin:0 auto;}
+  .azh-rule{position:relative; display:flex; align-items:center; justify-content:center; gap:12px; margin:20px auto 22px; max-width:420px;}
+  .azh-rule i{display:block; height:1px; flex:1; background:linear-gradient(90deg,transparent,rgba(233,214,170,.75),transparent);}
+  .azh-rule b{color:#E9D6AA; font-size:15px; font-weight:400;}
+  .azh-links{position:relative; display:flex; flex-wrap:wrap; justify-content:center; gap:9px; margin-bottom:22px;}
+  .azh-links a{display:inline-block; font-family:'Cairo',sans-serif; font-size:13px; font-weight:600; color:#F3E9D2;
+    text-decoration:none; padding:8px 15px; border-radius:999px; border:1px solid rgba(233,214,170,.42);
+    background:rgba(255,255,255,.04); transition:background .2s, border-color .2s;}
+  .azh-links a:hover{background:rgba(233,214,170,.16); border-color:rgba(233,214,170,.8);}
+  .azh-card{position:relative; margin:0 auto 24px; max-width:520px;}
+  .azh-card img{display:block; width:100%; height:auto; border-radius:12px; border:1px solid rgba(233,214,170,.45);}
+  .azh-card figcaption{margin-top:9px; font-size:12.5px; color:#C9D4D8;}
+  .azh-lec{position:relative; text-align:right; max-width:640px; margin:0 auto; padding:22px 22px 20px;
+    border-radius:16px; border:1px solid rgba(233,214,170,.5);
+    background:linear-gradient(180deg, rgba(233,214,170,.13), rgba(233,214,170,.05));}
+  .azh-lec-h{font-family:'Cairo',sans-serif; font-weight:800; font-size:16.5px; color:#FBF6EA; margin-bottom:7px;
+    display:flex; align-items:center; gap:9px;}
+  .azh-lec-h em{font-style:normal; color:#E9D6AA; font-size:15px;}
+  .azh-lec-p{font-size:14px; line-height:1.95; color:#D9E3E6; margin-bottom:14px;}
+  .azh-lec-btn{display:inline-block; font-family:'Cairo',sans-serif; font-weight:800; font-size:14.5px; color:#0F2939;
+    text-decoration:none; background:linear-gradient(180deg,#F0DFB6,#D8B879); padding:11px 22px; border-radius:12px;
+    box-shadow:0 12px 24px -16px rgba(0,0,0,.8);}
+  .azh-lec-btn:hover{filter:brightness(1.04);}
+  .azh-lec-hint{margin-top:11px; font-size:12.5px; line-height:1.9; color:#B9C6CB;}
+  @media (max-width:640px){
+    .azh-in{padding:26px 16px 24px;}
+    .azh-arch{width:78px; height:78px; margin-bottom:10px;}
+    .azh-arch span{font-size:28px;}
+    .azh-links{gap:7px;}
+    .azh-links a{font-size:12px; padding:7px 12px;}
+    .azh-lec{padding:18px 15px 16px;}
+  }
+
+  /* ===== معاينة: بوكسات الدعوة للكتابة في قسم الشكر ===== */
+  .thx-invite{margin-top:34px;}
+  .thx-invite-h{font-family:'Cairo',sans-serif; font-weight:800; font-size:clamp(19px,4.6vw,25px); color:var(--navy);
+    text-align:center; margin-bottom:8px;}
+  .thx-invite-s{text-align:center; font-size:14.5px; line-height:1.95; color:var(--muted); max-width:620px; margin:0 auto 22px;}
+  .thx-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
+  .thx-box--single{max-width:640px; margin:0 auto;}
+  .thx-box{display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:16px;
+    padding:20px 18px; box-shadow:0 16px 34px -28px rgba(15,41,57,.45);}
+  .thx-box-t{font-family:'Cairo',sans-serif; font-weight:800; font-size:16px; color:var(--navy); margin-bottom:6px; line-height:1.7;}
+  .thx-box-d{font-size:13.5px; line-height:1.9; color:var(--muted); margin-bottom:12px;}
+  .thx-area{width:100%; min-height:96px; resize:vertical; font-family:inherit; font-size:14px; line-height:1.9;
+    color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:11px 13px;}
+  .thx-area:focus{outline:none; border-color:var(--teal); box-shadow:0 0 0 3px rgba(47,92,102,.12);}
+  .thx-btn{margin-top:12px; font-family:'Cairo',sans-serif; font-weight:800; font-size:14px; color:#fff; border:0;
+    background:var(--red); padding:12px 16px; border-radius:12px; cursor:pointer; box-shadow:0 12px 22px -16px rgba(193,57,31,.9);}
+  .thx-btn:hover{filter:brightness(1.05);}
+  .thx-note{margin-top:14px; font-size:12.5px; line-height:1.9; color:var(--muted); text-align:center;}
+
+  /* سطر تعليق كارت الرواق: أوضح على الخلفية الكحلي (الكارت نفسه ما اتلمسش) */
+  #quran .mq-ruwaq-card figcaption{color:#4A4132; font-size:12px; margin-top:9px;}
+  #quran .mq-ruwaq-card{margin-bottom:20px;}
 </style>
 </head>
 <body>
@@ -2141,6 +2218,16 @@
         <div class="testi-name">أحد العاملين بهيئة الإسعاف المصرية</div>
         <div class="testi-src">رسالة واتساب</div>
       </div>
+    </div>
+    <div class="thx-invite">
+      <h3 class="thx-invite-h">اكتب كلمتك</h3>
+      <div class="thx-box thx-box--single">
+        <div class="thx-box-t">اكتب كلمتك لمرسي الجزار</div>
+        <div class="thx-box-d">ذكرى جميلة، موقف لمس القلب، كلمة شكر، دعوة صادقة، أو نصيحة من تجربة — اختر ما يفيض به قلبك.</div>
+        <textarea class="thx-area" data-thx="اكتب كلمتك لمرسي الجزار" placeholder="اكتب هنا…"></textarea>
+        <button type="button" class="thx-btn" data-thx-btn>إرسال عبر واتساب</button>
+      </div>
+      <p class="thx-note">الرسالة بتتجهز تلقائيًا وتفتح على واتساب على الرقم المخصص 01028322002. مفيش أي بيانات بتتخزن على الموقع.</p>
     </div>
   </div>
 </section>
@@ -3030,22 +3117,31 @@
     </div>
    </div>
 
-    <div class="mq-ruwaq">
-      <div class="mq-ruwaq-body">
-        <div class="kicker mq-ruwaq-k">الرواق الأزهري</div>
-        <p class="mq-ruwaq-line">دارسٌ بالرواق الأزهري — رواق القرآن الكريم ورواق العلوم الشرعية والعربية بالجامع الأزهر</p>
-        <div class="mq-ruwaq-links">
+        <div class="azh-ruwaq">
+      <div class="azh-in">
+        <div class="azh-arch" aria-hidden="true"><span>۞</span></div>
+        <div class="azh-k">الرواق الأزهري</div>
+        <h3 class="azh-title">دارسٌ بالرواق الأزهري</h3>
+        <p class="azh-line">رواق القرآن الكريم ورواق العلوم الشرعية والعربية — الجامع الأزهر</p>
+        <div class="azh-rule" aria-hidden="true"><i></i><b>۞</b><i></i></div>
+        <div class="azh-links">
           <a href="https://azhar.eg/alazhar/rewaaq" target="_blank" rel="noopener noreferrer">الأروقة الأزهرية</a>
           <a href="https://azhar.eg/alruwaq/quran.htm" target="_blank" rel="noopener noreferrer">رواق القرآن الكريم</a>
           <a href="https://azhar.eg/alruwaq/oloom.htm" target="_blank" rel="noopener noreferrer">رواق العلوم الشرعية والعربية</a>
-          <a href="https://azhar.eg/alazhar/%D8%A7%D9%84%D8%A3%D8%B1%D9%88%D9%82%D8%A9/%D8%B1%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85" target="_blank" rel="noopener noreferrer">رواق القرآن الكريم — الصفحة التعريفية</a>
-          <a href="https://azhar.eg/alazhar/%D8%A7%D9%84%D8%A3%D8%B1%D9%88%D9%82%D8%A9/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%88-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer">رواق العلوم الشرعية والعربية — الصفحة التعريفية</a>
+          <a href="https://azhar.eg/alazhar/%D8%A7%D9%84%D8%A3%D8%B1%D9%88%D9%82%D8%A9/%D8%B1%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85" target="_blank" rel="noopener noreferrer">رواق القرآن — الصفحة التعريفية</a>
+          <a href="https://azhar.eg/alazhar/%D8%A7%D9%84%D8%A3%D8%B1%D9%88%D9%82%D8%A9/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%88-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer">العلوم الشرعية والعربية — الصفحة التعريفية</a>
+        </div>
+        <figure class="mq-ruwaq-card">
+          <img src="ruwaq-card.png" alt="بطاقة برنامج ثلاث سنوات — الكبار" width="520" height="142" loading="lazy" decoding="async">
+          <figcaption>منتظم في برنامج «ثلاث سنوات — الكبار»</figcaption>
+        </figure>
+        <div class="azh-lec">
+          <div class="azh-lec-h"><em>۞</em> محاضرات الجامع الأزهر</div>
+          <p class="azh-lec-p">صفحة الجامع الأزهر الرسمية على بوابة الأزهر: المحاضرات والأنشطة العلمية والدروس.</p>
+          <a class="azh-lec-btn" href="https://azhar.eg/alazhar/" target="_blank" rel="noopener noreferrer">افتح صفحة محاضرات الجامع الأزهر</a>
+          <p class="azh-lec-hint">اللينك بس دلوقتي — مفيش يوزر ولا باسورد على الصفحة. الدخول بحساب يتضاف بعد قرار أ. مرسي.</p>
         </div>
       </div>
-      <figure class="mq-ruwaq-card">
-        <img src="ruwaq-card.png" alt="بطاقة برنامج ثلاث سنوات — الكبار" width="520" height="142" loading="lazy" decoding="async">
-        <figcaption>منتظم في برنامج «ثلاث سنوات — الكبار»</figcaption>
-      </figure>
     </div>
 
   </div>
@@ -4812,6 +4908,24 @@
   bg.addEventListener('click', close);
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !sheet.hidden) close();
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var NUM = '201028322002';
+  document.querySelectorAll('[data-thx-btn]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.thx-box');
+      var ta = box ? box.querySelector('.thx-area') : null;
+      var txt = ta ? ta.value.trim() : '';
+      if(!txt){ alert('اكتب كلمتك الأول.'); return; }
+      var head = ta.getAttribute('data-thx') || '';
+      var msg = head + ':\n' + txt;
+      window.open('https://wa.me/' + NUM + '?text=' + encodeURIComponent(msg), '_blank');
+      ta.value = '';
+    });
   });
 })();
 </script>
