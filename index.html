@@ -1728,6 +1728,276 @@
   .pres-next{left:8px;}
   .pres-nav:hover{background:rgba(185,139,62,.22);}
 </style>
+<style id="sk-theme">
+/* ============================================================
+   سكين «سارينة إسعاف» على الموقع كله — CSS فقط، بدون أي تغيير في المحتوى
+   الترتيب: ١) توكنز  ٢) الأخبار والتعزية (هويتها كما هي)  ٣) الكروت الورقية
+            ٤) اللوحات الغامقة  ٥) التفاصيل (لافتات/لينكات/أزرار/خطوط فاصلة)
+   ============================================================ */
+
+/* ---------- ١) التوكنز ---------- */
+:root{
+  /* عائلة الورق والحبر */
+  --paper:#F6EEDC;
+  --paper-warm:#EFE3C9;
+  --ink:#241C14;
+  --muted:#6E5C46;
+  --line:#DFD0AE;
+  /* الأحمر القديم بقى ذهبي بنّي، والكحلي بقى حبر بنّي، والتركواز بنّي دافئ */
+  --navy:#3B2C1B;
+  --navy-deep:#241C14;
+  --teal:#6B5636;
+  --red:#8A6A2A;
+  --red-soft:#C9A227;
+  --gold:#B98B3E;
+  /* توكنز السكين */
+  --sk-card:#FBF6E9;
+  --sk-card-2:#FDF9F0;
+  --sk-plate-1:#17130D;
+  --sk-plate-2:#120F0A;
+  --sk-plate-3:#0D0B07;
+  --sk-plate-solid:#14110C;
+  --sk-gold:#C9A227;
+  --sk-gold-lt:#E4CB86;
+  --sk-gold-dp:#B98B3E;
+  --sk-cream:#F2E7C9;
+  --sk-cream-2:#D8CDB4;
+  --sk-cream-3:#B3A48A;
+  --sk-line:rgba(201,162,39,.38);
+  --sk-line-2:rgba(201,162,39,.20);
+}
+
+/* ---------- ٢) قسم الأخبار وكارت النعي: هويته الأصلية محفوظة ---------- */
+#news{
+  --paper:#F5F1E8;
+  --paper-warm:#ECE5D6;
+  --ink:#1B2A2F;
+  --muted:#66757A;
+  --line:#D8CFBB;
+  --navy:#0F2939;
+  --navy-deep:#0A1E29;
+  --teal:#2F5C66;
+  --red:#C1391F;
+  --red-soft:#E4694C;
+  --gold:#B98B3E;
+}
+
+/* ---------- ٣) الكروت البيضاء بقت ورق كريمي ---------- */
+.honor-card,.edu-card,.req-card,.course-card,.testi-card,.ga-card,.q-card,.qcard,
+.lec-block,.father-block,.thx-box,.nur-card,.cert-img,.edu-diploma,.author-shot,
+.rg-type,.about-arrow,.t-dot,.as-btn,.gal2-card,.gal2-cap,.ink-block img,.ink-pair img,
+.art-card img,.modal-box{
+  background:var(--sk-card);
+}
+.req-card,.course-card,.honor-card,.edu-card,.lec-block,.father-block,.thx-box,.nur-card,.q-card,.qcard{
+  border-color:rgba(185,139,62,.34);
+}
+
+/* ---------- ٤) اللوحات الغامقة ---------- */
+/* ٤-أ) الشريط العلوي */
+header.nav{
+  background:rgba(14,12,9,.94);
+  border-bottom:1px solid var(--sk-line);
+  box-shadow:0 1px 0 rgba(228,203,134,.10), 0 18px 40px -30px #000;
+}
+.nav-name{ color:var(--sk-gold-lt); }
+.nav-links a{ color:#CDBF9F; }
+.nav-links a:hover{ color:var(--sk-cream); }
+.nav-links a::after{ background:var(--sk-gold); }
+
+/* ٤-ب) الواجهة */
+.hero{
+  background:
+    radial-gradient(120% 90% at 50% -18%, rgba(201,162,39,.18) 0%, rgba(201,162,39,0) 55%),
+    linear-gradient(180deg,var(--sk-plate-1) 0%, var(--sk-plate-2) 58%, var(--sk-plate-3) 100%);
+  color:var(--sk-cream);
+  border-bottom:1px solid var(--sk-line);
+}
+.hero::before{
+  background-image:
+    linear-gradient(180deg, rgba(201,162,39,.10), rgba(201,162,39,0) 45%),
+    radial-gradient(1px 1px at 22% 34%, rgba(228,203,134,.10) 0, transparent 100%),
+    radial-gradient(1px 1px at 74% 62%, rgba(228,203,134,.08) 0, transparent 100%);
+}
+.hero::after{
+  content:""; position:absolute; inset:12px; border:1px solid var(--sk-line-2);
+  border-radius:22px; pointer-events:none; z-index:1;
+}
+.hero h1{ color:var(--sk-cream); text-shadow:0 2px 26px rgba(201,162,39,.20); }
+.hero .hero-sub{ color:var(--sk-gold-lt); }
+.hero-degree{ color:#C9B99A; }
+.hero p.lede{ color:var(--sk-cream-2); }
+.hero .pulse-line path{ stroke:var(--sk-gold); }
+.hero .site-link{ text-decoration-color:rgba(201,162,39,.55); }
+.hero .site-link:hover{ color:var(--sk-gold-lt); }
+.hero .btn-primary{
+  background:linear-gradient(180deg,#EBD79C 0%, var(--sk-gold) 68%, var(--sk-gold-dp) 100%);
+  color:#1A1408; box-shadow:0 10px 26px -10px rgba(201,162,39,.75);
+}
+.hero .btn-primary:hover{ box-shadow:0 14px 30px -10px rgba(201,162,39,.92); }
+.hero .btn-ghost{ border:1px solid var(--sk-line); color:var(--sk-gold-lt); }
+.hero .btn-ghost:hover{ background:rgba(201,162,39,.12); }
+.hero .photo-frame{
+  background:conic-gradient(from 200deg, #8C6F22 0%, var(--sk-gold-lt) 42%, var(--sk-gold) 72%, #8C6F22 100%);
+  box-shadow:0 0 0 1px rgba(228,203,134,.22), 0 30px 60px -34px rgba(201,162,39,.55);
+}
+.hero .photo-frame img{ border-color:#191309; }
+.hero .photo-ring{ border-color:rgba(201,162,39,.38); }
+.hero .stat-bar{ border-top:1px solid var(--sk-line); }
+.hero .stat-num{ color:var(--sk-cream); }
+.hero .stat-num span{ color:var(--sk-gold-lt); }
+.hero .stat-label{ color:var(--sk-cream-3); }
+
+/* ٤-ج) بانر الشهادات (#testimonials): أرضية غامقة + ألواح ورقية جوّاها */
+#testimonials{
+  background:
+    radial-gradient(120% 90% at 50% -12%, rgba(201,162,39,.16) 0%, rgba(201,162,39,0) 52%),
+    linear-gradient(180deg,var(--sk-plate-1) 0%, var(--sk-plate-2) 60%, var(--sk-plate-3) 100%);
+  border-block:1px solid var(--sk-line);
+  color:var(--sk-cream);
+}
+#testimonials .kicker{ color:var(--sk-gold-lt); }
+#testimonials .kicker::before{ background:var(--sk-gold); }
+#testimonials .sec-title{ color:var(--sk-cream); }
+#testimonials .sec-sub{ color:var(--sk-cream-2); }
+#testimonials .testi-card{
+  background:var(--sk-card); border:1px solid rgba(185,139,62,.40);
+  box-shadow:0 26px 60px -44px #000;
+}
+#testimonials .testi-text{ color:#3E3122; }
+#testimonials .testi-name{ color:#241C14; }
+#testimonials .testi-role,
+#testimonials .testi-title,
+#testimonials .testi-src{ color:#6E5C46; }
+#testimonials .testi-mark{ color:var(--sk-gold); }
+#testimonials .testi-avatar{ background:var(--sk-plate-solid); color:var(--sk-gold-lt); }
+#testimonials .testi-hero{
+  background:var(--sk-card); border:1px solid rgba(185,139,62,.40);
+}
+#testimonials .testi-hero-cap h3{ color:#241C14; }
+#testimonials .testi-hero-cap .th-role,
+#testimonials .testi-hero-cap .th-dua{ color:#6E5C46; }
+
+/* ٤-د) التواصل */
+.contact{
+  background:
+    radial-gradient(120% 140% at 85% 0%, #2B2116 0%, var(--sk-plate-1) 45%, var(--sk-plate-3) 100%);
+  color:var(--sk-cream);
+  border-top:1px solid var(--sk-line);
+}
+.contact p{ color:var(--sk-cream-2); }
+.contact .kicker{ color:var(--sk-gold-lt); }
+.contact .sec-title{ color:var(--sk-cream); }
+.contact .site-link{ color:var(--sk-gold-lt); text-decoration-color:rgba(201,162,39,.55); }
+
+/* ٤-هـ) الفوتر */
+footer{
+  background:var(--sk-plate-3);
+  color:#A2937C;
+  border-top:1px solid var(--sk-line-2);
+}
+footer a{ color:var(--sk-gold-lt); }
+
+/* ---------- ٥) التفاصيل ---------- */
+/* لافتات الأقسام واللينكات */
+.kicker{ color:var(--red); }
+.kicker::before{ background:var(--gold); }
+.site-link{ text-decoration-color:rgba(138,106,42,.45); }
+.site-link:hover{ color:#6F5219; }
+
+/* الأزرار الرئيسية: ذهبي وحبر غامق */
+.btn-primary{
+  background:linear-gradient(180deg,#EBD79C 0%, var(--sk-gold) 68%, var(--sk-gold-dp) 100%);
+  color:#1A1408; box-shadow:0 10px 26px -10px rgba(201,162,39,.65);
+}
+.btn-primary:hover{ box-shadow:0 14px 30px -10px rgba(201,162,39,.85); }
+.btn-ghost{ border-color:rgba(138,106,42,.45); color:#4A3A24; }
+.btn-ghost:hover{ background:rgba(138,106,42,.08); }
+
+/* خطوط ذهبية رفيعة بين الأقسام الورقية */
+.about,.timeline-sec,#achievements,.courses-sec,.gallery-sec,.pgal-sec,.gal2-sec,
+.art-sec,.split-sec,#quran,.adh-sec,.reqgate{
+  border-top:1px solid var(--sk-line-2);
+}
+
+/* بطاقات الإنجازات: خط ذهبي أعلى كل كارت */
+#achievements .ach-card{ position:relative; box-shadow:0 18px 40px -34px rgba(90,64,20,.55); }
+#achievements .ach-card::before{
+  content:""; position:absolute; top:0; right:18px; left:18px; height:2px;
+  background:linear-gradient(90deg, rgba(201,162,39,0), var(--sk-gold-dp), rgba(201,162,39,0));
+}
+#achievements .ach-card:hover{ border-color:var(--sk-gold); }
+#achievements .ach-num{ color:#A9761F; }
+
+/* العناوين: حبر بنّي غامق */
+.sec-title{ color:var(--navy-deep); }
+
+/* الأذكار/القرآن: أزرار التشغيل بقت بنّي دافئ بنص كريمي */
+#quran .mq-play,#quran .mq-audio-btn,#quran .mq-hplay.is-on,
+.adh-sec .mq-play,.adh-sec .mq-audio-btn,.adh-sec .mq-hplay.is-on{
+  color:#FBF3DF;
+}
+
+@media (max-width:820px){
+  .hero::after{ inset:8px; border-radius:16px; }
+  .hero .photo-frame{ box-shadow:0 0 0 1px rgba(228,203,134,.20), 0 22px 44px -30px rgba(201,162,39,.55); }
+}
+
+/* ---------- ٦) إصلاحات التباين وبقايا الألوان الباردة ---------- */
+/* الذهبي الفاتح يبقى للخطوط والأيقونات، والذهبي الغامق للنص على الورق */
+.t-item.current .t-date,
+.seats-badge.full,
+#quran .mq-meta .mq-surahs,
+#quran .mq-text .mq-rub,
+#quran .nur-open,
+#quran .mq-qudsi,
+.father-album div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
+
+/* تِنْت ذهبي مكان تِنْت الأحمر/التركواز */
+.t-item.current .t-date{ background:rgba(138,106,42,.12); }
+.seats-badge.full{ background:rgba(138,106,42,.14); }
+.course-tag{ background:rgba(138,106,42,.12); color:#7A5C22; }
+.courses-note{ background:rgba(138,106,42,.07); border-color:rgba(138,106,42,.20); }
+#quran .mq-count{ background:rgba(138,106,42,.08); }
+#quran .mq-item-ev{ background:rgba(138,106,42,.07); }
+.rg-fallback a{ background:rgba(138,106,42,.08); }
+.eyebrow{ background:rgba(138,106,42,.10); border-color:rgba(138,106,42,.32); }
+.req-chip:hover{ background:#6E5220; }
+
+/* نصوص على اللوحات الغامقة */
+#testimonials .thx-invite-h{ color:var(--sk-cream); }
+#testimonials .thx-note{ color:var(--sk-cream-3); }
+.contact .label,.contact-card .label{ color:#B3A48A; }
+
+/* نقاط التنقل والسكريمات: من الكحلي البارد للأسود الدافي */
+.about-dot,.about-slide.dark ~ .about-nav .about-dot,.about-stage .about-dot{ background:rgba(59,44,27,.22); }
+.pg-dot{ background:rgba(59,44,27,.22); }
+.pg-nav{ background:rgba(20,17,12,.55); }
+.pg-nav:hover{ background:rgba(138,106,42,.95); border-color:rgba(138,106,42,.95); }
+.pg-count{ background:rgba(20,17,12,.72); }
+.vid-wrap,.vid-el{ background:#14110C; }
+.vid-play{ background:rgba(20,17,12,.36); }
+.vid-play:hover{ background:rgba(20,17,12,.55); }
+.nur-sheet-bg{ background:rgba(20,17,12,.66); }
+#quran .mq-item-ev p{ color:#2A2118; }
+
+/* لوحة الرواق الأزهري: رجعت لهوية الأزهر الأصلية (كحلي/تركواز) بقرار مرسي — مفيش أي أوبفِرِرايد عليها */
+
+/* ---------- ٧) بقايا الأحمر: تِنْتات الأزرار والشرائح ---------- */
+.t-date{ background:rgba(138,106,42,.09); }
+.seats-badge{ background:rgba(138,106,42,.08); }
+.btn{ border:0; }
+.btn-ghost{ border:1px solid rgba(138,106,42,.45); color:#4A3A24; }
+.btn-primary{ box-shadow:0 8px 20px -12px rgba(122,92,34,.45); }
+
+/* ---------- ٨) آخر البقايا ---------- */
+div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
+.adh-sec .mq-morning{ background:rgba(138,106,42,.10); }
+.adh-sec .mq-item-ev{ background:rgba(138,106,42,.07); }
+.adh-sec .mq-ev-tag{ background:rgba(138,106,42,.12); }
+#quran .nur-sheet-bg{ background:rgba(20,17,12,.66) !important; }
+
+</style>
 </head>
 <body>
 
