@@ -2390,6 +2390,113 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   </div>
 </section>
 
+<section class="pres-sec" id="shuhada" data-lang="ar" data-pres-total="36" data-pres-dir="shuhada/">
+  <div class="wrap">
+    <div class="pres-head">
+      <div class="kicker"><span data-l="ar">عرض تقديمي</span><span data-l="en">Presentation</span></div>
+      <div class="news-lang" role="tablist" aria-label="لغة القسم">
+        <button type="button" class="news-lang-btn is-on" data-pres-lang="ar" role="tab" aria-selected="true">العربية</button>
+        <button type="button" class="news-lang-btn" data-pres-lang="en" role="tab" aria-selected="false">English</button>
+      </div>
+    </div>
+    <h2 class="sec-title"><span data-l="ar">تضحيات أبطال هيئة الإسعاف المصرية</span><span data-l="en">The Sacrifices of the Egyptian Ambulance Heroes</span></h2>
+    <p class="sec-sub"><span data-l="ar">«شهداء كورونا من العاملين بالهيئة» — عرض تقديمي من إعداد أ. مرسي الجزار.</span><span data-l="en">“COVID-19 martyrs among the Authority’s staff” — a presentation prepared by Mr. Morsy Elgazzar.</span></p>
+
+    <div class="pres-card">
+      <a class="pres-cover" href="shuhada.html" data-pres-open data-pres-go="1" aria-label="افتح العرض كامل">
+        <img src="shuhada/slide-00.webp" alt="غلاف عرض تضحيات أبطال هيئة الإسعاف المصرية" width="1280" height="897" loading="lazy" decoding="async">
+        <span class="pres-play" aria-hidden="true"></span>
+      </a>
+      <div class="pres-side">
+        <div class="pres-thumbs">
+          <a href="shuhada.html#3" data-pres-open data-pres-go="3" aria-label="الشريحة 3"><img src="shuhada/thumb-02.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></a>
+          <a href="shuhada.html#2" data-pres-open data-pres-go="2" aria-label="الشريحة 2"><img src="shuhada/thumb-01.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="pres-meta"><span data-l="ar">٣٦ شريحة — الغلاف و٣٥ شهيدًا · تنقّل بالسحب أو بالأزرار</span><span data-l="en">36 slides — cover plus 35 martyrs · swipe or use the arrows</span></div>
+        <a class="pres-open" href="shuhada.html" data-pres-open data-pres-go="1"><span data-l="ar">افتح العرض كامل</span><span data-l="en">Open the full presentation</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pres-viewer" id="presViewerSh" role="dialog" aria-modal="true" aria-hidden="true" aria-label="عارض العرض">
+    <div class="pres-bar">
+      <span class="pres-count"><b id="presIdxSh">1</b> / <span id="presTotalSh">2</span></span>
+      <span class="pres-bar-t"><span data-l="ar">تضحيات أبطال هيئة الإسعاف المصرية</span><span data-l="en">The Sacrifices of the Egyptian Ambulance Heroes</span></span>
+      <button class="pres-close" type="button" data-pres-close aria-label="إغلاق">✕</button>
+    </div>
+    <div class="pres-stage" id="presStageSh">
+      <button class="pres-nav pres-prev" type="button" data-pres-prev aria-label="السابق"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <img id="presImgSh" src="shuhada/slide-00.webp" alt="شريحة من العرض" decoding="async">
+      <button class="pres-nav pres-next" type="button" data-pres-next aria-label="التالي"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var sec=document.getElementById('shuhada'); if(!sec) return;
+  var v=document.getElementById('presViewerSh'), img=document.getElementById('presImgSh'),
+      stage=document.getElementById('presStageSh'), idxEl=document.getElementById('presIdxSh'),
+      totEl=document.getElementById('presTotalSh');
+  var TOTAL=parseInt(sec.getAttribute('data-pres-total')||'1',10), DIR=sec.getAttribute('data-pres-dir')||'shuhada/', i=1;
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(n){ return String(n).replace(/[0-9]/g,function(d){return AR[+d];}); }
+  if(totEl) totEl.textContent=ar(TOTAL);
+  function src(n){ var k=(n<=1)?0:(n-1); return DIR+'slide-'+(k<10?'0':'')+k+'.webp'; }
+  function preload(n){ if(n<1||n>TOTAL) return; var p=new Image(); p.src=src(n); }
+  function show(n){
+    i=Math.max(1,Math.min(TOTAL,n));
+    if(idxEl) idxEl.textContent=ar(i);
+    img.style.opacity='.35';
+    var t=new Image();
+    t.onload=function(){ img.src=t.src; img.style.opacity='1'; };
+    t.onerror=function(){ img.src=src(i); img.style.opacity='1'; };
+    t.src=src(i);
+    preload(i+1); preload(i-1);
+  }
+  function open(n){ v.classList.add('is-open'); v.setAttribute('aria-hidden','false');
+    document.documentElement.style.overflow='hidden'; show(n||1); }
+  function close(){ v.classList.remove('is-open'); v.setAttribute('aria-hidden','true');
+    document.documentElement.style.overflow=''; }
+  function tryOpen(link, ev){
+    if(!v || !v.classList || !img || !stage){ return; }
+    var ok=false;
+    try{
+      open(parseInt(link.getAttribute('data-pres-go')||'1',10));
+      var r=v.getBoundingClientRect?v.getBoundingClientRect():null;
+      ok=!!(r && r.width>40 && r.height>40);
+    }catch(err){ ok=false; }
+    if(ok){ if(ev && ev.preventDefault){ ev.preventDefault(); } } else { try{ close(); }catch(e2){} }
+  }
+  [].slice.call(sec.querySelectorAll('[data-pres-open]')).forEach(function(b){ b.addEventListener('click', function(ev){ tryOpen(b, ev); }); });
+  [].slice.call(sec.querySelectorAll('[data-pres-close]')).forEach(function(b){ b.addEventListener('click', close); });
+  [].slice.call(sec.querySelectorAll('[data-pres-prev]')).forEach(function(b){ b.addEventListener('click', function(){ show(i-1); }); });
+  [].slice.call(sec.querySelectorAll('[data-pres-next]')).forEach(function(b){ b.addEventListener('click', function(){ show(i+1); }); });
+  document.addEventListener('keydown', function(e){
+    if(!v.classList.contains('is-open')) return;
+    if(e.key==='Escape'){ close(); }
+    else if(e.key==='ArrowLeft'){ show(i+1); }
+    else if(e.key==='ArrowRight'){ show(i-1); }
+  });
+  var sx=0, sy=0;
+  stage.addEventListener('touchstart', function(e){ var t=e.changedTouches[0]; sx=t.clientX; sy=t.clientY; }, {passive:true});
+  stage.addEventListener('touchend', function(e){
+    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
+    if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)*1.4){ if(dx<0){ show(i+1); } else { show(i-1); } }
+  }, {passive:true});
+  [].slice.call(sec.querySelectorAll('[data-pres-lang]')).forEach(function(b){
+    b.addEventListener('click', function(){
+      var l=b.getAttribute('data-pres-lang');
+      sec.setAttribute('data-lang', l);
+      [].slice.call(sec.querySelectorAll('[data-pres-lang]')).forEach(function(x){
+        var on=x.getAttribute('data-pres-lang')===l; x.classList.toggle('is-on', on);
+        x.setAttribute('aria-selected', on?'true':'false');
+      });
+    });
+  });
+})();
+</script>
+
 <section class="courses-sec" id="courses">
   <div class="wrap">
     <div class="kicker">الدورات التدريبية</div>
