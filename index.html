@@ -2408,6 +2408,27 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       </div>
     </div>
     <h2 class="sec-title"><span data-l="ar">تضحيات أبطال هيئة الإسعاف المصرية</span><span data-l="en">The Sacrifices of the Egyptian Ambulance Heroes</span></h2>
+    <p class="sec-sub sh-by"><span data-l="ar">إعداد: مرسي الجزار</span><span data-l="en">Prepared by: Morsy Elgazzar</span></p>
+
+    <div class="sh-hub">
+      <div class="sh-hub-grid">
+        <button type="button" class="sh-entry" data-sh-open="sh-covid" aria-expanded="false" aria-controls="sh-covid">
+          <span class="sh-entry-glyph" aria-hidden="true">۞</span>
+          <span class="sh-entry-t"><span data-l="ar">نتيجة الإصابة بفيروس كورونا</span><span data-l="en">Deaths from COVID-19</span></span>
+          <span class="sh-entry-d"><span data-l="ar">٣٦ شريحة — الغلاف و٣٥ شهيدًا من العاملين بهيئة الإسعاف المصرية.</span><span data-l="en">36 slides — the cover and 35 martyrs among the staff of the Egyptian Ambulance Organization.</span></span>
+          <span class="sh-entry-btn"><span data-l="ar">افتح</span><span data-l="en">Open</span></span>
+        </button>
+        <button type="button" class="sh-entry" data-sh-open="sh-terr" aria-expanded="false" aria-controls="sh-terr">
+          <span class="sh-entry-glyph" aria-hidden="true">۞</span>
+          <span class="sh-entry-t"><span data-l="ar">نتيجة الحوادث الإرهابية</span><span data-l="en">Deaths from terrorist incidents</span></span>
+          <span class="sh-entry-d"><span data-l="ar">سبعة من أبطال الإسعاف ضحوا بأرواحهم أثناء تأدية واجبهم.</span><span data-l="en">Seven ambulance heroes who gave their lives in the line of duty.</span></span>
+          <span class="sh-entry-btn"><span data-l="ar">افتح</span><span data-l="en">Open</span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="sh-panel" id="sh-covid" hidden>
+    <h3 class="sh-group"><span data-l="ar">نتيجة الإصابة بفيروس كورونا</span><span data-l="en">Deaths from COVID-19</span></h3>
     <p class="sec-sub"><span data-l="ar">«شهداء العاملين بهيئة الإسعاف المصرية» — عرض تقديمي من إعداد أ. مرسي الجزار.</span><span data-l="en">“COVID-19 martyrs among the staff of the Egyptian Ambulance Organization” — a presentation prepared by Mr. Morsy Elgazzar.</span></p>
 
     <div class="pres-card">
@@ -2424,6 +2445,27 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         <a class="pres-open" href="shuhada.html" data-pres-open data-pres-go="1"><span data-l="ar">افتح العرض كامل</span><span data-l="en">Open the full presentation</span></a>
       </div>
     </div>
+
+    </div>
+
+    <div class="sh-panel sh-terr" id="sh-terr" hidden>
+      <h3 class="sh-group"><span data-l="ar">شهداء الحوادث الإرهابية</span><span data-l="en">Martyrs of terrorist incidents</span></h3>
+      <p class="sh-terr-sub"><span data-l="ar">هؤلاء من ضحوا بأرواحهم في سبيل تأدية واجبهم الوطني وأداء عملهم وتقديم الخدمة الإسعافية للمواطنين.</span><span data-l="en">Those who gave their lives in the line of duty, serving the nation and providing ambulance care to its people.</span></p>
+      <div class="pres-card">
+        <a class="pres-cover" href="terr/slide-00.webp" data-tr-open data-tr-go="1" aria-label="افتح عرض شهداء الحوادث الإرهابية">
+          <img src="terr/slide-00.webp" alt="الشريحة الأولى — الشهيد إبراهيم مصطفى السعيد العزب" width="1280" height="897" loading="lazy" decoding="async">
+          <span class="pres-play" aria-hidden="true"></span>
+        </a>
+        <div class="pres-side">
+          <div class="pres-thumbs">
+            <a href="terr/slide-01.webp" data-tr-open data-tr-go="2" aria-label="الشريحة 2"><img src="terr/slide-01.webp" alt="" width="1280" height="897" loading="lazy" decoding="async"></a>
+            <a href="terr/slide-02.webp" data-tr-open data-tr-go="3" aria-label="الشريحة 3"><img src="terr/slide-02.webp" alt="" width="1280" height="897" loading="lazy" decoding="async"></a>
+          </div>
+          <div class="pres-meta"><span data-l="ar">٧ شرائح — شريحة لكل شهيد · تنقّل بالسحب أو بالأزرار</span><span data-l="en">7 slides — one per martyr · swipe or use the arrows</span></div>
+          <a class="pres-open" href="terr/slide-00.webp" data-tr-open data-tr-go="1"><span data-l="ar">افتح العرض كامل</span><span data-l="en">Open the full presentation</span></a>
+        </div>
+      </div>
+    </div>
   </div>
 
   <div class="pres-viewer" id="presViewerSh" role="dialog" aria-modal="true" aria-hidden="true" aria-label="عارض العرض">
@@ -2438,6 +2480,19 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       <button class="pres-nav pres-next" type="button" data-pres-next aria-label="التالي"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>
   </div>
+  <div class="pres-viewer" id="presViewerTr" role="dialog" aria-modal="true" aria-hidden="true" aria-label="عارض شهداء الحوادث الإرهابية">
+    <div class="pres-bar">
+      <span class="pres-count"><b id="presIdxTr">1</b> / <span id="presTotalTr">7</span></span>
+      <span class="pres-bar-t"><span data-l="ar">شهداء الحوادث الإرهابية</span><span data-l="en">Martyrs of terrorist incidents</span></span>
+      <button class="pres-close" type="button" data-tr-close aria-label="إغلاق">✕</button>
+    </div>
+    <div class="pres-stage" id="presStageTr">
+      <button class="pres-nav pres-prev" type="button" data-tr-prev aria-label="السابق"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <img id="presImgTr" src="terr/slide-00.webp" alt="">
+      <button class="pres-nav pres-next" type="button" data-tr-next aria-label="التالي"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+
 </section>
 
 <script>
@@ -5544,5 +5599,159 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   .cond-block-emad .cond-name .nm-role,
   .cond-block-emad .cond-name .nm-person{ display:block; }
 }
-</style></body>
+</style><style id="v6-css">
+/* قسم الشهداء: مجموعتين تحت عنوان واحد */
+.sh-group{ display:flex; align-items:center; gap:14px; margin:34px 0 12px;
+  font-family:'Cairo',sans-serif; font-weight:900; font-size:clamp(19px,2.6vw,24px); color:var(--navy); }
+.sh-group::before{ content:""; width:30px; height:2px; border-radius:2px; background:linear-gradient(90deg,transparent,#B98B3E); }
+.sh-group::after{ content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(185,139,62,.5),transparent); }
+.sh-terr-sub{ font-family:'Cairo',sans-serif; font-size:14.5px; line-height:2; color:var(--muted); max-width:640px; margin:0 0 20px; }
+.sh-terr-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+@media (max-width:980px){ .sh-terr-grid{ grid-template-columns:repeat(3,1fr); gap:14px; } }
+@media (max-width:700px){ .sh-terr-grid{ grid-template-columns:repeat(2,1fr); gap:11px; } }
+.sh-card{ position:relative; overflow:hidden; border-radius:16px;
+  background:linear-gradient(180deg,#0E1114 0%,#0A0C0E 100%);
+  border:1px solid rgba(201,162,39,.34); box-shadow:0 18px 40px -30px rgba(15,41,57,.55); }
+.sh-card::after{ content:""; position:absolute; inset:7px; border:1px solid rgba(201,162,39,.16); border-radius:11px; pointer-events:none; }
+.sh-photo{ position:relative; aspect-ratio:3 / 4; background:#0A0C0E; }
+.sh-photo img{ display:block; width:100%; height:100%; object-fit:cover; object-position:center 24%; }
+.sh-photo::after{ content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg,rgba(10,12,14,0) 40%,rgba(10,12,14,.94) 100%); }
+.sh-photo--none{ display:flex; align-items:center; justify-content:center; }
+.sh-photo--none span{ font-size:46px; color:rgba(201,162,39,.55); }
+.sh-body{ position:relative; z-index:1; padding:0 12px 18px; margin-top:-34px; text-align:center; }
+.sh-name{ font-family:'Cairo',sans-serif; font-weight:900; font-size:clamp(14.5px,1.55vw,17px); line-height:1.65;
+  color:#E4CB86; margin:0 0 5px; }
+.sh-role{ font-family:'Cairo',sans-serif; font-weight:700; font-size:11.5px; line-height:1.7; color:#B9B2A2; margin-bottom:9px; }
+.sh-meta{ display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:7px;
+  font-family:'Cairo',sans-serif; font-weight:700; font-size:11.5px; color:#C9B99A; }
+.sh-meta .sh-gov{ color:#E4CB92; }
+.sh-meta .sh-dot{ opacity:.55; }
+@media (max-width:700px){
+  .sh-body{ padding:0 9px 14px; margin-top:-30px; }
+  .sh-name{ font-size:13.5px; }
+  .sh-role{ font-size:10.5px; margin-bottom:7px; }
+  .sh-meta{ font-size:10.5px; gap:5px; }
+}
+</style><style id="v7-css">
+/* ===== مدخل قسم التضحيات: عنوان + إعداد + زرارين ===== */
+.sh-by{ margin:-6px 0 26px !important; font-weight:700; color:#7C6A4E; }
+.sh-hub-grid{ display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+.sh-entry{ position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:center;
+  text-align:center; cursor:pointer; font-family:'Cairo',sans-serif; padding:32px 26px 28px; width:100%;
+  border-radius:20px; border:1px solid rgba(185,139,62,.55); color:inherit;
+  background:
+    radial-gradient(circle at 50% -12%, rgba(185,139,62,.18), transparent 48%),
+    linear-gradient(180deg,#0B0D0F 0%,#0A0B0D 60%,#0C0E10 100%);
+  box-shadow:0 26px 60px -40px rgba(0,0,0,.85);
+  transition:border-color .2s, transform .2s; }
+.sh-entry::after{ content:""; position:absolute; top:9px; right:9px; bottom:9px; left:9px;
+  border:1px solid rgba(233,214,170,.16); border-radius:13px; pointer-events:none; }
+.sh-entry:hover{ border-color:rgba(233,214,170,.85); transform:translateY(-2px); }
+.sh-entry:focus-visible{ outline:2px solid #C9A227; outline-offset:3px; }
+.sh-entry-glyph{ font-size:28px; line-height:1; color:rgba(201,162,39,.8); margin-bottom:14px; }
+.sh-entry-t{ display:block; font-weight:900; font-size:clamp(19px,2.4vw,23px); line-height:1.6; color:#E4CB86; margin-bottom:10px; }
+.sh-entry-d{ display:block; font-weight:600; font-size:13.5px; line-height:1.95; color:#B9B2A2; max-width:34ch; margin-bottom:20px; }
+.sh-entry-btn{ margin-top:auto; display:inline-block; font-weight:800; font-size:14.5px; color:#0A0B0D;
+  padding:11px 34px; border-radius:12px;
+  background:linear-gradient(180deg,#F0DCA4,#C9A227); box-shadow:0 16px 30px -20px rgba(201,162,39,.9); }
+.sh-entry[aria-expanded="true"]{ border-color:rgba(233,214,170,.9); }
+.sh-entry[aria-expanded="true"] .sh-entry-btn{ background:linear-gradient(180deg,#DCD3BF,#BEB49C); box-shadow:none; }
+.sh-panel{ margin-top:36px; }
+.sh-panel[hidden]{ display:none !important; }
+.sh-panel > .sh-group:first-child{ margin-top:0; }
+@media (max-width:760px){
+  .sh-hub-grid{ grid-template-columns:1fr; gap:14px; }
+  .sh-entry{ padding:26px 18px 24px; }
+  .sh-entry-t{ font-size:19px; }
+  .sh-entry-d{ font-size:12.5px; margin-bottom:16px; }
+  .sh-entry-btn{ font-size:13.5px; padding:10px 28px; }
+  .sh-panel{ margin-top:28px; }
+}
+</style>
+<script>
+(function(){
+  var hub=document.querySelector('#shuhada .sh-hub'); if(!hub) return;
+  var btns=[].slice.call(hub.querySelectorAll('[data-sh-open]'));
+  function setLabel(b, open){
+    var a=b.querySelector('.sh-entry-btn [data-l="ar"]'), e=b.querySelector('.sh-entry-btn [data-l="en"]');
+    if(a) a.textContent = open?'اقفل':'افتح';
+    if(e) e.textContent = open?'Close':'Open';
+  }
+  function setState(b, open){ b.setAttribute('aria-expanded', open?'true':'false'); setLabel(b, open); }
+  function panelOf(b){ return document.getElementById(b.getAttribute('data-sh-open')); }
+  function closeAll(except){
+    btns.forEach(function(b){
+      if(b===except) return;
+      var p=panelOf(b); if(p) p.hidden=true;
+      setState(b,false);
+    });
+  }
+  btns.forEach(function(b){
+    var p=panelOf(b); if(!p) return;
+    b.addEventListener('click', function(){
+      if(!p.hidden){ p.hidden=true; setState(b,false); return; }
+      closeAll(b);
+      p.hidden=false; setState(b,true);
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var y = p.getBoundingClientRect().top + window.pageYOffset - 84;
+      window.scrollTo({ top: (y<0?0:y), behavior: reduce?'auto':'smooth' });
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById('presViewerTr'), img=document.getElementById('presImgTr'),
+      stage=document.getElementById('presStageTr'), idxEl=document.getElementById('presIdxTr'),
+      totEl=document.getElementById('presTotalTr');
+  if(!v||!img||!stage) return;
+  var TOTAL=7, DIR='terr/', i=1, AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(n){ return String(n).replace(/[0-9]/g,function(d){return AR[+d];}); }
+  if(totEl) totEl.textContent=ar(TOTAL);
+  function src(n){ return DIR+'slide-'+((n-1)<10?'0':'')+(n-1)+'.webp'; }
+  function preload(n){ if(n<1||n>TOTAL) return; var p=new Image(); p.src=src(n); }
+  function show(n){
+    i=Math.max(1,Math.min(TOTAL,n));
+    if(idxEl) idxEl.textContent=ar(i);
+    img.style.opacity='.35';
+    var t=new Image();
+    t.onload=function(){ img.src=t.src; img.style.opacity='1'; };
+    t.onerror=function(){ img.src=src(i); img.style.opacity='1'; };
+    t.src=src(i);
+    preload(i+1); preload(i-1);
+  }
+  function open(n){ v.classList.add('is-open'); v.setAttribute('aria-hidden','false');
+    document.documentElement.style.overflow='hidden'; show(n||1); }
+  function close(){ v.classList.remove('is-open'); v.setAttribute('aria-hidden','true');
+    document.documentElement.style.overflow=''; }
+  function tryOpen(link, ev){
+    var ok=false;
+    try{
+      open(parseInt(link.getAttribute('data-tr-go')||'1',10));
+      var r=v.getBoundingClientRect?v.getBoundingClientRect():null;
+      ok=!!(r && r.width>40 && r.height>40);
+    }catch(err){ ok=false; }
+    if(ok){ if(ev && ev.preventDefault){ ev.preventDefault(); } } else { try{ close(); }catch(e2){} }
+  }
+  var sec=document.getElementById('shuhada');
+  [].slice.call(sec.querySelectorAll('[data-tr-open]')).forEach(function(b){ b.addEventListener('click', function(ev){ tryOpen(b, ev); }); });
+  [].slice.call(sec.querySelectorAll('[data-tr-close]')).forEach(function(b){ b.addEventListener('click', close); });
+  [].slice.call(sec.querySelectorAll('[data-tr-prev]')).forEach(function(b){ b.addEventListener('click', function(){ show(i-1); }); });
+  [].slice.call(sec.querySelectorAll('[data-tr-next]')).forEach(function(b){ b.addEventListener('click', function(){ show(i+1); }); });
+  document.addEventListener('keydown', function(e){
+    if(!v.classList.contains('is-open')) return;
+    if(e.key==='Escape'){ close(); }
+    else if(e.key==='ArrowLeft'){ show(i+1); }
+    else if(e.key==='ArrowRight'){ show(i-1); }
+  });
+  var sx=0, sy=0;
+  stage.addEventListener('touchstart', function(e){ var t=e.changedTouches[0]; sx=t.clientX; sy=t.clientY; }, {passive:true});
+  stage.addEventListener('touchend', function(e){
+    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
+    if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)*1.4){ if(dx<0){ show(i+1); } else { show(i-1); } }
+  }, {passive:true});
+})();
+</script>
+</body>
 </html>
