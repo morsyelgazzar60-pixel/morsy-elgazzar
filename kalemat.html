@@ -25,13 +25,13 @@
   .hint{margin:10px auto 0; font-family:'Cairo',sans-serif; font-size:12.5px; color:#8E8878;}
   .reader{max-width:1040px; margin:16px auto 0; padding:0 12px;}
   .stage{position:relative; display:flex; align-items:center; justify-content:center;
-    height:min(62dvh, 600px); padding:10px; background:#0d0f11;
+    height:min(58dvh, 580px); padding:10px; background:#0d0f11;
     border:1px solid rgba(185,139,62,.32); border-radius:14px; overflow:hidden;
     box-shadow:0 18px 40px -30px rgba(0,0,0,.9);}
   .stage img{display:block; max-width:100%; max-height:100%; width:auto; height:auto;
     border-radius:6px; background:#fff;}
-  .cap{min-height:22px; margin:11px 0 0; text-align:center; font-family:'Cairo',sans-serif;
-    font-size:12.5px; color:#8E8878;}
+  .cap{min-height:34px; margin:12px 0 0; text-align:center; font-family:'Cairo',sans-serif; font-weight:800;
+    font-size:22px; line-height:1.5; color:#E4CB86; letter-spacing:.2px;}
   .bar{display:flex; align-items:center; justify-content:center; gap:16px; margin:12px 0 0;}
   .nav{width:54px; height:54px; border-radius:50%; border:1px solid rgba(185,139,62,.45);
     background:rgba(233,214,170,.06); color:#E4CB86; font-family:'Cairo',sans-serif;
@@ -46,7 +46,8 @@
   @media (max-width:520px){
     h1{font-size:24px;} .sub{font-size:14px;} .head{padding:20px 14px 4px;}
     .reader{padding:0 8px;} .stage{height:auto; border-radius:10px; padding:7px;}
-    .stage img{max-height:calc(58dvh);}
+    .stage img{max-height:calc(52dvh);}
+    .cap{font-size:20px; min-height:30px; margin:9px 0 0;}
     .nav{width:46px; height:46px; font-size:22px;} .count{font-size:14px; min-width:92px;}
     .top .tt{font-size:14px;}
   }
