@@ -1662,7 +1662,7 @@
       radial-gradient(circle at 50% -12%, rgba(201,162,39,.18), transparent 48%),
       linear-gradient(180deg,#0B0D0F 0%,#0A0B0D 58%,#0C0E10 100%);
     box-shadow:0 26px 60px -40px rgba(0,0,0,.85);}
-  .cond-block::after{content:""; position:absolute; inset:9px; border:1px solid rgba(201,162,39,.20); border-radius:13px; pointer-events:none;}
+  .cond-block::after{content:""; position:absolute; top:9px; right:9px; bottom:9px; left:9px; border:1px solid rgba(201,162,39,.20); border-radius:13px; pointer-events:none;}
   .cond-ring{display:block; width:116px; height:116px; margin:0 auto 18px; border-radius:50%; padding:3px;
     background:linear-gradient(150deg,#8C6F22,#E4CB86 45%,#C9A227); box-shadow:0 16px 34px -24px rgba(201,162,39,.9);}
   .cond-ring img{display:block; width:100%; height:100%; border-radius:50%; object-fit:cover; object-position:center 34%;}
@@ -1686,29 +1686,30 @@
       radial-gradient(circle at 50% -12%, rgba(185,139,62,.16), transparent 48%),
       linear-gradient(180deg,#0B0D0F 0%,#0A0B0D 60%,#0C0E10 100%);
     box-shadow:0 26px 60px -40px rgba(0,0,0,.85);}
-  .pres-card::after{content:""; position:absolute; inset:9px; border:1px solid rgba(233,214,170,.16); border-radius:13px; pointer-events:none;}
-  .pres-cover{position:relative; display:block; width:100%; padding:0; border:0; background:#0d0f11; cursor:pointer;
+  .pres-card::after{content:""; position:absolute; top:9px; right:9px; bottom:9px; left:9px; border:1px solid rgba(233,214,170,.16); border-radius:13px; pointer-events:none;}
+  .pres-cover{position:relative; display:block; width:100%; padding:0; border:0; background:#0d0f11; cursor:pointer; text-decoration:none;
     border-radius:14px; overflow:hidden; box-shadow:0 20px 44px -28px rgba(0,0,0,.95);}
   .pres-cover img{display:block; width:100%; height:auto;}
-  .pres-play{position:absolute; inset:0; display:grid; place-items:center; background:rgba(6,8,10,.28);
+  .pres-play{position:absolute; top:0; right:0; bottom:0; left:0; display:grid; place-items:center; background:rgba(6,8,10,.28);
     transition:background .2s;}
   .pres-play::before{content:"▶"; display:grid; place-items:center; width:58px; height:58px; border-radius:50%;
     background:linear-gradient(180deg,#F0DCA4,#C9A227); color:#0A0B0D; font-size:20px; padding-inline-start:3px;
     box-shadow:0 14px 30px -16px rgba(0,0,0,.9);}
   .pres-cover:hover .pres-play{background:rgba(6,8,10,.14);}
   .pres-thumbs{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
-  .pres-thumbs button{display:block; width:100%; padding:0; border:1px solid rgba(185,139,62,.45); border-radius:10px;
+  .pres-thumbs a{display:block; width:100%; padding:0; border:1px solid rgba(185,139,62,.45); border-radius:10px;
     overflow:hidden; background:#0d0f11; cursor:pointer; transition:border-color .2s, transform .2s;}
-  .pres-thumbs button:hover{border-color:rgba(233,214,170,.85); transform:translateY(-2px);}
+  .pres-thumbs a:hover{border-color:rgba(233,214,170,.85); transform:translateY(-2px);}
   .pres-thumbs img{display:block; width:100%; height:auto;}
   .pres-meta{font-family:'Cairo',sans-serif; font-size:12.5px; line-height:1.9; color:#B9B2A2; margin:14px 0 12px; text-align:center;}
-  .pres-open{display:block; width:100%; font-family:'Cairo',sans-serif; font-weight:800; font-size:14.5px; color:#0A0B0D;
+  .pres-open{display:block; width:100%; text-align:center; text-decoration:none; font-family:'Cairo',sans-serif; font-weight:800; font-size:14.5px; color:#0A0B0D;
     border:0; cursor:pointer; padding:13px 18px; border-radius:12px;
     background:linear-gradient(180deg,#F0DCA4,#C9A227); box-shadow:0 16px 30px -20px rgba(201,162,39,.9);}
   .pres-open:hover{filter:brightness(1.05);}
   @media (max-width:820px){ .pres-card{grid-template-columns:1fr; gap:16px; padding:14px;} .pres-play::before{width:50px; height:50px; font-size:17px;} }
 
-  .pres-viewer{position:fixed; inset:0; z-index:1300; display:none; flex-direction:column; background:#07080A;}
+  .pres-viewer{position:fixed; top:0; right:0; bottom:0; left:0; width:100%; height:100%; z-index:1300;
+    display:none; flex-direction:column; background:#07080A;}
   .pres-viewer.is-open{display:flex;}
   .pres-bar{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 14px;
     border-bottom:1px solid rgba(185,139,62,.35);}
@@ -1723,8 +1724,8 @@
   .pres-nav{position:absolute; top:50%; transform:translateY(-50%); width:44px; height:44px; border-radius:50%;
     display:grid; place-items:center; border:1px solid rgba(185,139,62,.55); background:rgba(10,12,14,.7);
     color:#E4CB86; font-size:24px; line-height:1; cursor:pointer;}
-  .pres-prev{inset-inline-start:8px;}
-  .pres-next{inset-inline-end:8px;}
+  .pres-prev{right:8px;}
+  .pres-next{left:8px;}
   .pres-nav:hover{background:rgba(185,139,62,.22);}
 </style>
 </head>
@@ -2056,19 +2057,19 @@
     <p class="sec-sub"><span data-l="ar">«تاريخ الإسعاف في العالم» — عرض تقديمي من ٤٩ شريحة، من إعداد أ. مرسي الجزار.</span><span data-l="en">“The History of Ambulance Services Around the World” — a 49-slide presentation prepared by Mr. Morsy Elgazzar.</span></p>
 
     <div class="pres-card">
-      <button class="pres-cover" type="button" data-pres-open data-pres-go="1" aria-label="افتح العرض كامل">
+      <a class="pres-cover" href="sareena.html" data-pres-open data-pres-go="1" aria-label="افتح العرض كامل">
         <img src="sareena/slide-01.webp" alt="غلاف عرض سارينة إسعاف" width="1280" height="898" loading="lazy" decoding="async">
         <span class="pres-play" aria-hidden="true"></span>
-      </button>
+      </a>
       <div class="pres-side">
         <div class="pres-thumbs">
-          <button type="button" data-pres-open data-pres-go="2" aria-label="الشريحة 2"><img src="sareena/thumb-02.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></button>
-          <button type="button" data-pres-open data-pres-go="8" aria-label="الشريحة 8"><img src="sareena/thumb-08.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></button>
-          <button type="button" data-pres-open data-pres-go="20" aria-label="الشريحة 20"><img src="sareena/thumb-20.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></button>
-          <button type="button" data-pres-open data-pres-go="36" aria-label="الشريحة 36"><img src="sareena/thumb-36.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></button>
+          <a href="sareena.html#2" data-pres-open data-pres-go="2" aria-label="الشريحة 2"><img src="sareena/thumb-02.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></a>
+          <a href="sareena.html#8" data-pres-open data-pres-go="8" aria-label="الشريحة 8"><img src="sareena/thumb-08.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></a>
+          <a href="sareena.html#20" data-pres-open data-pres-go="20" aria-label="الشريحة 20"><img src="sareena/thumb-20.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></a>
+          <a href="sareena.html#36" data-pres-open data-pres-go="36" aria-label="الشريحة 36"><img src="sareena/thumb-36.webp" alt="" width="420" height="295" loading="lazy" decoding="async"></a>
         </div>
         <div class="pres-meta"><span data-l="ar">٤٩ شريحة · تنقّل بالسحب أو بالأزرار</span><span data-l="en">49 slides · swipe or use the arrows</span></div>
-        <button class="pres-open" type="button" data-pres-open data-pres-go="1"><span data-l="ar">افتح العرض كامل</span><span data-l="en">Open the full presentation</span></button>
+        <a class="pres-open" href="sareena.html" data-pres-open data-pres-go="1"><span data-l="ar">افتح العرض كامل</span><span data-l="en">Open the full presentation</span></a>
       </div>
     </div>
   </div>
@@ -5079,8 +5080,20 @@
     document.documentElement.style.overflow='hidden'; show(n||1); }
   function close(){ v.classList.remove('is-open'); v.setAttribute('aria-hidden','true');
     document.documentElement.style.overflow=''; }
+  // enhancement only: the links already point to sareena.html, so a failure here never blocks the user
+  function tryOpen(link, ev){
+    if(!v || !v.classList || !img || !stage){ return; }
+    var ok = false;
+    try{
+      open(parseInt(link.getAttribute('data-pres-go')||'1',10));
+      var r = v.getBoundingClientRect ? v.getBoundingClientRect() : null;
+      ok = !!(r && r.width > 40 && r.height > 40);
+    }catch(err){ ok = false; }
+    if(ok){ if(ev && ev.preventDefault){ ev.preventDefault(); } }
+    else { try{ close(); }catch(e2){} }
+  }
   [].slice.call(sec.querySelectorAll('[data-pres-open]')).forEach(function(b){
-    b.addEventListener('click', function(){ open(parseInt(b.getAttribute('data-pres-go')||'1',10)); });
+    b.addEventListener('click', function(ev){ tryOpen(b, ev); });
   });
   [].slice.call(sec.querySelectorAll('[data-pres-close]')).forEach(function(b){ b.addEventListener('click', close); });
   [].slice.call(sec.querySelectorAll('[data-pres-prev]')).forEach(function(b){ b.addEventListener('click', function(){ show(i-1); }); });
