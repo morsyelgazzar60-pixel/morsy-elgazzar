@@ -2492,7 +2492,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     t.src=src(i);
     preload(i+1); preload(i-1);
   }
-  function open(n){ v.classList.add('is-open'); v.setAttribute('aria-hidden','false');
+  function open(n){
+    var other=document.getElementById('presViewerTr');
+    if(other && other!==v){ other.classList.remove('is-open'); other.setAttribute('aria-hidden','true'); }
+    v.classList.add('is-open'); v.setAttribute('aria-hidden','false');
     document.documentElement.style.overflow='hidden'; show(n||1); }
   function close(){ v.classList.remove('is-open'); v.setAttribute('aria-hidden','true');
     document.documentElement.style.overflow=''; }
@@ -5665,7 +5668,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     t.src=src(i);
     preload(i+1); preload(i-1);
   }
-  function open(n){ v.classList.add('is-open'); v.setAttribute('aria-hidden','false');
+  function open(n){
+    var other=document.getElementById('presViewerSh');
+    if(other && other!==v){ other.classList.remove('is-open'); other.setAttribute('aria-hidden','true'); }
+    v.classList.add('is-open'); v.setAttribute('aria-hidden','false');
     document.documentElement.style.overflow='hidden'; show(n||1); }
   function close(){ v.classList.remove('is-open'); v.setAttribute('aria-hidden','true');
     document.documentElement.style.overflow=''; }
