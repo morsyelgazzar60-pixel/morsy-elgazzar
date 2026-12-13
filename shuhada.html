@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تضحيات أبطال هيئة الإسعاف المصرية — شهداء كورونا | مرسي الجزار</title>
+<meta name="description" content="عرض تقديمي يوثّق شهداء العاملين بهيئة الإسعاف المصرية نتيجة الإصابة بفيروس كورونا، من إعداد أ. مرسي الجزار، خبير الرعاية الطبية والاستشارات.">
+<meta name="theme-color" content="#07080A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;900&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0; background:#07080A; color:#EDE7DA; font-family:'Tajawal',sans-serif; line-height:1.8;}
+  a{color:#E4CB86;}
+  .top{position:sticky; top:0; z-index:5; display:flex; align-items:center; justify-content:space-between; gap:12px;
+    padding:10px 16px; background:rgba(7,8,10,.94); border-bottom:1px solid rgba(185,139,62,.35);}
+  .top a.back{font-family:'Cairo',sans-serif; font-weight:700; font-size:13px; text-decoration:none; color:#E4CB86;}
+  .top .tt{font-family:'Aref Ruqaa',serif; font-size:16px; color:#E4CB86;}
+  .top .cnt{font-family:'Cairo',sans-serif; font-weight:800; font-size:12.5px; color:#B9B2A2;}
+  .head{max-width:900px; margin:0 auto; padding:26px 18px 6px; text-align:center;}
+  .kick{font-family:'Cairo',sans-serif; font-weight:800; font-size:12px; letter-spacing:2px; color:#C9A227; margin:0 0 8px;}
+  h1{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:30px; margin:0 0 10px; color:#F2E7C9;}
+  .sub{margin:0 auto; max-width:640px; font-size:15px; color:#C9C1AE;}
+  .hint{margin:14px auto 0; font-family:'Cairo',sans-serif; font-size:12.5px; color:#8E8878;}
+  .deck{max-width:1000px; margin:18px auto 40px; padding:0 12px; display:flex; flex-direction:column; gap:16px;}
+  .sl{margin:0; background:#0d0f11; border:1px solid rgba(185,139,62,.32); border-radius:14px; overflow:hidden;
+    box-shadow:0 18px 40px -30px rgba(0,0,0,.9); scroll-margin-top:56px;}
+  .sl button{display:block; width:100%; padding:0; border:0; background:#0d0f11; cursor:zoom-in;}
+  .sl img{display:block; width:100%; height:auto; background:#fff;}
+  .sl figcaption{font-family:'Cairo',sans-serif; font-size:12px; color:#8E8878; padding:7px 12px; text-align:center;
+    border-top:1px solid rgba(185,139,62,.18);}
+  .sl figcaption span{color:#E4CB86; font-weight:800;}
+  .foot{max-width:900px; margin:0 auto 40px; padding:0 18px; text-align:center; font-size:13px; color:#8E8878;}
+  .foot a{text-decoration:none; font-family:'Cairo',sans-serif; font-weight:700;}
+
+  /* عارض ملء الشاشة */
+  .viewer{position:fixed; top:0; right:0; bottom:0; left:0; width:100%; height:100%; z-index:1300;
+    display:none; flex-direction:column; background:#07080A;}
+  .viewer.is-open{display:flex;}
+  .v-bar{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 14px;
+    border-bottom:1px solid rgba(185,139,62,.35);}
+  .v-count{font-family:'Cairo',sans-serif; font-weight:800; font-size:13px; color:#E4CB86; letter-spacing:1px;
+    direction:ltr; unicode-bidi:isolate;}
+  .v-t{font-family:'Aref Ruqaa',serif; font-size:17px; color:#E4CB86;}
+  .v-close{width:38px; height:38px; border-radius:50%; border:1px solid rgba(185,139,62,.55);
+    background:rgba(185,139,62,.14); color:#E4CB86; font-size:16px; cursor:pointer;}
+  .v-stage{position:relative; flex:1; display:grid; place-items:center; padding:10px; overflow:hidden; touch-action:pan-y;}
+  .v-stage img{max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; border-radius:8px;
+    background:#0d0f11; transition:opacity .15s;}
+  .v-nav{position:absolute; top:50%; transform:translateY(-50%); width:44px; height:44px; border-radius:50%;
+    display:grid; place-items:center; border:1px solid rgba(185,139,62,.55); background:rgba(10,12,14,.7);
+    color:#E4CB86; cursor:pointer;}
+  .v-nav[disabled]{opacity:.25; cursor:default;}
+  .v-prev{right:10px;} .v-next{left:10px;}
+  @media (max-width:520px){
+    h1{font-size:24px;} .sub{font-size:14px;} .deck{padding:0 8px; gap:12px;}
+    .sl{border-radius:10px;} .top .tt{font-size:14px;} .v-t{display:none;}
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="back" href="index.html">← الصفحة الرئيسية</a>
+  <span class="tt">تضحيات أبطال هيئة الإسعاف المصرية</span>
+  <span class="cnt" id="deckCount">—</span>
+</div>
+
+<div class="head">
+  <p class="kick">عرض تقديمي</p>
+  <h1>تضحيات أبطال هيئة الإسعاف المصرية</h1>
+  <p class="sub">شهداء العاملين بالهيئة نتيجة الإصابة بفيروس كورونا — عرض تقديمي من إعداد أ. مرسي الجزار.</p>
+  <p class="hint">اضغط على أي شريحة لتفتحها بالحجم الكامل.</p>
+</div>
+
+<div class="deck" id="deck">
+  <figure class="sl" id="1">
+    <button type="button" aria-label="افتح الشريحة ١ بالحجم الكامل">
+      <img src="shuhada/slide-00.webp" width="1280" height="897" loading="eager" decoding="async" alt="غلاف عرض تضحيات أبطال هيئة الإسعاف المصرية — شهداء كورونا">
+    </button>
+    <figcaption>الغلاف</figcaption>
+  </figure>
+  <figure class="sl" id="2">
+    <button type="button" aria-label="افتح الشريحة ١ بالحجم الكامل">
+      <img src="shuhada/slide-01.webp" width="1280" height="897" loading="eager" decoding="async" alt="الشريحة ١ — الشهيد وجدي زاهر ابراهيم اندراوس">
+    </button>
+    <figcaption><span>١</span> · الشهيد وجدي زاهر ابراهيم اندراوس</figcaption>
+  </figure>
+  <figure class="sl" id="3">
+    <button type="button" aria-label="افتح الشريحة ٢ بالحجم الكامل">
+      <img src="shuhada/slide-02.webp" width="1280" height="897" loading="eager" decoding="async" alt="الشريحة ٢ — الشهيد شعبان عبدالعال محمد عبدالفتاح">
+    </button>
+    <figcaption><span>٢</span> · الشهيد شعبان عبدالعال محمد عبدالفتاح</figcaption>
+  </figure>
+  <figure class="sl" id="4">
+    <button type="button" aria-label="افتح الشريحة ٣ بالحجم الكامل">
+      <img src="shuhada/slide-03.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٣ — الشهيد صالح محمد الصادق حسان">
+    </button>
+    <figcaption><span>٣</span> · الشهيد صالح محمد الصادق حسان</figcaption>
+  </figure>
+  <figure class="sl" id="5">
+    <button type="button" aria-label="افتح الشريحة ٤ بالحجم الكامل">
+      <img src="shuhada/slide-04.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٤ — الشهيد رضوان بيومي علي حسن طلحه">
+    </button>
+    <figcaption><span>٤</span> · الشهيد رضوان بيومي علي حسن طلحه</figcaption>
+  </figure>
+  <figure class="sl" id="6">
+    <button type="button" aria-label="افتح الشريحة ٥ بالحجم الكامل">
+      <img src="shuhada/slide-05.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٥ — الشهيد السيد عبدالسميع اسماعيل محمد راشد">
+    </button>
+    <figcaption><span>٥</span> · الشهيد السيد عبدالسميع اسماعيل محمد راشد</figcaption>
+  </figure>
+  <figure class="sl" id="7">
+    <button type="button" aria-label="افتح الشريحة ٦ بالحجم الكامل">
+      <img src="shuhada/slide-06.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٦ — الشهيد السيد أحمد علي غنيم">
+    </button>
+    <figcaption><span>٦</span> · الشهيد السيد أحمد علي غنيم</figcaption>
+  </figure>
+  <figure class="sl" id="8">
+    <button type="button" aria-label="افتح الشريحة ٧ بالحجم الكامل">
+      <img src="shuhada/slide-07.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٧ — الشهيد كمال كامل حسن مسلم">
+    </button>
+    <figcaption><span>٧</span> · الشهيد كمال كامل حسن مسلم</figcaption>
+  </figure>
+  <figure class="sl" id="9">
+    <button type="button" aria-label="افتح الشريحة ٨ بالحجم الكامل">
+      <img src="shuhada/slide-08.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٨ — الشهيد رجب عبدالرحيم مرسي عبدالرحيم">
+    </button>
+    <figcaption><span>٨</span> · الشهيد رجب عبدالرحيم مرسي عبدالرحيم</figcaption>
+  </figure>
+  <figure class="sl" id="10">
+    <button type="button" aria-label="افتح الشريحة ٩ بالحجم الكامل">
+      <img src="shuhada/slide-09.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٩ — الشهيد أحمد مجدي عبداللطيف محمد جاد">
+    </button>
+    <figcaption><span>٩</span> · الشهيد أحمد مجدي عبداللطيف محمد جاد</figcaption>
+  </figure>
+  <figure class="sl" id="11">
+    <button type="button" aria-label="افتح الشريحة ١٠ بالحجم الكامل">
+      <img src="shuhada/slide-10.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٠ — الشهيد مصطفي ابراهيم رجب درويش">
+    </button>
+    <figcaption><span>١٠</span> · الشهيد مصطفي ابراهيم رجب درويش</figcaption>
+  </figure>
+  <figure class="sl" id="12">
+    <button type="button" aria-label="افتح الشريحة ١١ بالحجم الكامل">
+      <img src="shuhada/slide-11.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١١ — الشهيد وليد عبدالباسط عيسي">
+    </button>
+    <figcaption><span>١١</span> · الشهيد وليد عبدالباسط عيسي</figcaption>
+  </figure>
+  <figure class="sl" id="13">
+    <button type="button" aria-label="افتح الشريحة ١٢ بالحجم الكامل">
+      <img src="shuhada/slide-12.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٢ — الشهيد خالد محمد فرغلي حسن">
+    </button>
+    <figcaption><span>١٢</span> · الشهيد خالد محمد فرغلي حسن</figcaption>
+  </figure>
+  <figure class="sl" id="14">
+    <button type="button" aria-label="افتح الشريحة ١٣ بالحجم الكامل">
+      <img src="shuhada/slide-13.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٣ — الشهيد عاطف خيري محمد الغرباوي">
+    </button>
+    <figcaption><span>١٣</span> · الشهيد عاطف خيري محمد الغرباوي</figcaption>
+  </figure>
+  <figure class="sl" id="15">
+    <button type="button" aria-label="افتح الشريحة ١٤ بالحجم الكامل">
+      <img src="shuhada/slide-14.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٤ — الشهيد حازم محمد العيسوي محمد">
+    </button>
+    <figcaption><span>١٤</span> · الشهيد حازم محمد العيسوي محمد</figcaption>
+  </figure>
+  <figure class="sl" id="16">
+    <button type="button" aria-label="افتح الشريحة ١٥ بالحجم الكامل">
+      <img src="shuhada/slide-15.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٥ — الشهيد جمعه عبدربه عبدربه الدي">
+    </button>
+    <figcaption><span>١٥</span> · الشهيد جمعه عبدربه عبدربه الدي</figcaption>
+  </figure>
+  <figure class="sl" id="17">
+    <button type="button" aria-label="افتح الشريحة ١٦ بالحجم الكامل">
+      <img src="shuhada/slide-16.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٦ — الشهيد عبدالرحيم مستور عياد فتح الله">
+    </button>
+    <figcaption><span>١٦</span> · الشهيد عبدالرحيم مستور عياد فتح الله</figcaption>
+  </figure>
+  <figure class="sl" id="18">
+    <button type="button" aria-label="افتح الشريحة ١٧ بالحجم الكامل">
+      <img src="shuhada/slide-17.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٧ — الشهيد احمد فاروق محمد اسماعيل">
+    </button>
+    <figcaption><span>١٧</span> · الشهيد احمد فاروق محمد اسماعيل</figcaption>
+  </figure>
+  <figure class="sl" id="19">
+    <button type="button" aria-label="افتح الشريحة ١٨ بالحجم الكامل">
+      <img src="shuhada/slide-18.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٨ — الشهيد خالد محمد عتريس محمد">
+    </button>
+    <figcaption><span>١٨</span> · الشهيد خالد محمد عتريس محمد</figcaption>
+  </figure>
+  <figure class="sl" id="20">
+    <button type="button" aria-label="افتح الشريحة ١٩ بالحجم الكامل">
+      <img src="shuhada/slide-19.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ١٩ — الشهيد طاهر محمد طاهر يوسف">
+    </button>
+    <figcaption><span>١٩</span> · الشهيد طاهر محمد طاهر يوسف</figcaption>
+  </figure>
+  <figure class="sl" id="21">
+    <button type="button" aria-label="افتح الشريحة ٢٠ بالحجم الكامل">
+      <img src="shuhada/slide-20.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٠ — الشهيد سامي عبدربه عبدربه الدي">
+    </button>
+    <figcaption><span>٢٠</span> · الشهيد سامي عبدربه عبدربه الدي</figcaption>
+  </figure>
+  <figure class="sl" id="22">
+    <button type="button" aria-label="افتح الشريحة ٢١ بالحجم الكامل">
+      <img src="shuhada/slide-21.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢١ — الشهيد زايد عبدالرحيم سيد ابوبكر">
+    </button>
+    <figcaption><span>٢١</span> · الشهيد زايد عبدالرحيم سيد ابوبكر</figcaption>
+  </figure>
+  <figure class="sl" id="23">
+    <button type="button" aria-label="افتح الشريحة ٢٢ بالحجم الكامل">
+      <img src="shuhada/slide-22.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٢ — الشهيد عبد الله جلال طه سيد احمد">
+    </button>
+    <figcaption><span>٢٢</span> · الشهيد عبد الله جلال طه سيد احمد</figcaption>
+  </figure>
+  <figure class="sl" id="24">
+    <button type="button" aria-label="افتح الشريحة ٢٣ بالحجم الكامل">
+      <img src="shuhada/slide-23.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٣ — الشهيد رجب عبد العظيم محمد سليمان">
+    </button>
+    <figcaption><span>٢٣</span> · الشهيد رجب عبد العظيم محمد سليمان</figcaption>
+  </figure>
+  <figure class="sl" id="25">
+    <button type="button" aria-label="افتح الشريحة ٢٤ بالحجم الكامل">
+      <img src="shuhada/slide-24.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٤ — الشهيد منصور احمد علي احمد">
+    </button>
+    <figcaption><span>٢٤</span> · الشهيد منصور احمد علي احمد</figcaption>
+  </figure>
+  <figure class="sl" id="26">
+    <button type="button" aria-label="افتح الشريحة ٢٥ بالحجم الكامل">
+      <img src="shuhada/slide-25.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٥ — الشهيد عابدين احمد محمد احمد">
+    </button>
+    <figcaption><span>٢٥</span> · الشهيد عابدين احمد محمد احمد</figcaption>
+  </figure>
+  <figure class="sl" id="27">
+    <button type="button" aria-label="افتح الشريحة ٢٦ بالحجم الكامل">
+      <img src="shuhada/slide-26.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٦ — الشهيد رمضان محمد مدني علي">
+    </button>
+    <figcaption><span>٢٦</span> · الشهيد رمضان محمد مدني علي</figcaption>
+  </figure>
+  <figure class="sl" id="28">
+    <button type="button" aria-label="افتح الشريحة ٢٧ بالحجم الكامل">
+      <img src="shuhada/slide-27.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٧ — الشهيد راضي رشوان توفيق محمد">
+    </button>
+    <figcaption><span>٢٧</span> · الشهيد راضي رشوان توفيق محمد</figcaption>
+  </figure>
+  <figure class="sl" id="29">
+    <button type="button" aria-label="افتح الشريحة ٢٨ بالحجم الكامل">
+      <img src="shuhada/slide-28.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٨ — الشهيد زينهم السيد ابراهيم السيد">
+    </button>
+    <figcaption><span>٢٨</span> · الشهيد زينهم السيد ابراهيم السيد</figcaption>
+  </figure>
+  <figure class="sl" id="30">
+    <button type="button" aria-label="افتح الشريحة ٢٩ بالحجم الكامل">
+      <img src="shuhada/slide-29.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٢٩ — الشهيد محمد سيد عبد المنطلب احمد">
+    </button>
+    <figcaption><span>٢٩</span> · الشهيد محمد سيد عبد المنطلب احمد</figcaption>
+  </figure>
+  <figure class="sl" id="31">
+    <button type="button" aria-label="افتح الشريحة ٣٠ بالحجم الكامل">
+      <img src="shuhada/slide-30.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٣٠ — الشهيد رضا عبدالجواد إبراهيم القصاص">
+    </button>
+    <figcaption><span>٣٠</span> · الشهيد رضا عبدالجواد إبراهيم القصاص</figcaption>
+  </figure>
+  <figure class="sl" id="32">
+    <button type="button" aria-label="افتح الشريحة ٣١ بالحجم الكامل">
+      <img src="shuhada/slide-31.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٣١ — الشهيد إبراهيم محمد عبدالله السيد">
+    </button>
+    <figcaption><span>٣١</span> · الشهيد إبراهيم محمد عبدالله السيد</figcaption>
+  </figure>
+  <figure class="sl" id="33">
+    <button type="button" aria-label="افتح الشريحة ٣٢ بالحجم الكامل">
+      <img src="shuhada/slide-32.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٣٢ — الشهيد خالد محمود محمود مرسي">
+    </button>
+    <figcaption><span>٣٢</span> · الشهيد خالد محمود محمود مرسي</figcaption>
+  </figure>
+  <figure class="sl" id="34">
+    <button type="button" aria-label="افتح الشريحة ٣٣ بالحجم الكامل">
+      <img src="shuhada/slide-33.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٣٣ — الشهيد محمد سمير عبد الرحيم نصير">
+    </button>
+    <figcaption><span>٣٣</span> · الشهيد محمد سمير عبد الرحيم نصير</figcaption>
+  </figure>
+  <figure class="sl" id="35">
+    <button type="button" aria-label="افتح الشريحة ٣٤ بالحجم الكامل">
+      <img src="shuhada/slide-34.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٣٤ — الشهيد أشرف خميس عبدالقوي سليمان">
+    </button>
+    <figcaption><span>٣٤</span> · الشهيد أشرف خميس عبدالقوي سليمان</figcaption>
+  </figure>
+  <figure class="sl" id="36">
+    <button type="button" aria-label="افتح الشريحة ٣٥ بالحجم الكامل">
+      <img src="shuhada/slide-35.webp" width="1280" height="897" loading="lazy" decoding="async" alt="الشريحة ٣٥ — الشهيد مصطفى صبحي محمد أمين">
+    </button>
+    <figcaption><span>٣٥</span> · الشهيد مصطفى صبحي محمد أمين</figcaption>
+  </figure>
+</div>
+
+<div class="foot">
+  <a href="index.html">← رجوع للصفحة الرئيسية</a>
+</div>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="عارض العرض">
+  <div class="v-bar">
+    <span class="v-count"><b id="vIdx">1</b> / <span id="vTotal">1</span></span>
+    <span class="v-t">تضحيات أبطال هيئة الإسعاف المصرية</span>
+    <button class="v-close" type="button" data-v-close aria-label="إغلاق">✕</button>
+  </div>
+  <div class="v-stage" id="vStage">
+    <button class="v-nav v-prev" type="button" data-v-prev aria-label="السابق"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <img id="vImg" src="shuhada/slide-01.webp" alt="شريحة من العرض" decoding="async">
+    <button class="v-nav v-next" type="button" data-v-next aria-label="التالي"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(n){ return String(n).replace(/[0-9]/g,function(d){return AR[+d];}); }
+  var figs=[].slice.call(document.querySelectorAll('#deck .sl'));
+  var TOTAL=figs.length, i=1;
+  var cnt=document.getElementById('deckCount');
+  if(cnt) cnt.textContent=ar(TOTAL)+' شرائح';
+  document.getElementById('vTotal').textContent=ar(TOTAL);
+
+  var v=document.getElementById('viewer'), img=document.getElementById('vImg'),
+      stage=document.getElementById('vStage'), idxEl=document.getElementById('vIdx');
+  function src(n){ var f=figs[n-1]; if(!f) return ''; var im=f.querySelector('img'); return im?im.getAttribute('src'):''; }
+  function show(n){
+    i=Math.max(1,Math.min(TOTAL,n));
+    if(idxEl) idxEl.textContent=ar(i);
+    var s=src(i); if(!s) return;
+    img.style.opacity='.35';
+    var t=new Image();
+    t.onload=function(){ img.src=t.src; img.style.opacity='1'; };
+    t.onerror=function(){ img.src=s; img.style.opacity='1'; };
+    t.src=s;
+    var pv=document.querySelector('[data-v-prev]'), nx=document.querySelector('[data-v-next]');
+    if(pv) pv.disabled = i<=1; if(nx) nx.disabled = i>=TOTAL;
+  }
+  function open(n){ v.classList.add('is-open'); v.setAttribute('aria-hidden','false');
+    document.documentElement.style.overflow='hidden'; show(n||1); }
+  function close(){ v.classList.remove('is-open'); v.setAttribute('aria-hidden','true');
+    document.documentElement.style.overflow=''; }
+
+  figs.forEach(function(f,idx){
+    var b=f.querySelector('button');
+    if(b) b.addEventListener('click', function(){ open(idx+1); });
+  });
+  [].slice.call(document.querySelectorAll('[data-v-close]')).forEach(function(b){ b.addEventListener('click', close); });
+  [].slice.call(document.querySelectorAll('[data-v-prev]')).forEach(function(b){ b.addEventListener('click', function(){ show(i-1); }); });
+  [].slice.call(document.querySelectorAll('[data-v-next]')).forEach(function(b){ b.addEventListener('click', function(){ show(i+1); }); });
+  document.addEventListener('keydown', function(e){
+    if(!v.classList.contains('is-open')) return;
+    if(e.key==='Escape'){ close(); }
+    else if(e.key==='ArrowLeft'){ show(i+1); }
+    else if(e.key==='ArrowRight'){ show(i-1); }
+  });
+  var sx=0, sy=0;
+  stage.addEventListener('touchstart', function(e){ var t=e.changedTouches[0]; sx=t.clientX; sy=t.clientY; }, {passive:true});
+  stage.addEventListener('touchend', function(e){
+    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
+    if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)*1.4){ if(dx<0){ show(i+1); } else { show(i-1); } }
+  }, {passive:true});
+  if(location.hash){ var n=parseInt(location.hash.replace('#',''),10); if(n>0){ setTimeout(function(){ open(n); }, 120); } }
+})();
+</script>
+</body>
+</html>
