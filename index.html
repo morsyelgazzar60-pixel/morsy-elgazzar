@@ -909,6 +909,9 @@
 #quran .mq-radio-status{font-size:12px;color:var(--muted);min-height:1.2em;}
 #quran .mq-eq{display:none;align-items:flex-end;gap:2px;height:12px;margin-inline-start:2px;}
 #quran .mq-radio[aria-pressed="true"] .mq-eq{display:inline-flex;}
+#quran .mq-radio.is-loading{border-color:var(--gold);}
+#quran .mq-radio.is-loading .mq-eq{display:inline-flex;opacity:.7;}
+#quran .mq-radio.is-loading .mq-eq i{animation-duration:.65s;}
 #quran .mq-eq i{display:block;width:2px;background:currentColor;border-radius:1px;animation:mqEq .9s ease-in-out infinite;}
 #quran .mq-eq i:nth-child(1){height:5px;}
 #quran .mq-eq i:nth-child(2){height:11px;animation-delay:.15s;}
@@ -990,6 +993,33 @@
 }
 #quran .mq-basmala{font-family:'KFGQPC Uthmanic HAFS','Amiri Quran',serif;text-align:center;font-size:1.14rem;color:#2A3A38;margin:4px 0 10px;}
 #quran .mq-foot{display:flex;justify-content:center;margin-top:10px;font-size:13.5px;color:#6B6250;}
+/* صفحة المصحف كصورة (مصحف المدينة) */
+#quran .mq-sheet{position:relative;margin:0 auto;max-width:620px;background:#fff;border:1px solid rgba(185,139,62,.40);
+  border-radius:4px;box-shadow:0 8px 22px rgba(46,36,20,.10);overflow:hidden;min-height:220px;}
+#quran .mq-sheet img{display:block;width:100%;height:auto;}
+#quran .mq-sheet.is-loading::after,#quran .mq-sheet.is-error::after{content:"جارٍ فتح الصفحة…";position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;font-family:'Tajawal',sans-serif;font-size:14px;color:#8A7E66;background:#fff;}
+#quran .mq-sheet.is-error::after{content:"تعذّر تحميل هذه الصفحة — أعد المحاولة";color:#9A5B3B;}
+#quran .mq-ayahline{margin:0 auto 12px;max-width:620px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 13px;}
+#quran .mq-ayahline[hidden]{display:none;}
+#quran .mq-ayahline .mq-ayline-k{display:block;font-family:'Tajawal',sans-serif;font-size:11.5px;color:var(--gold);font-weight:700;margin-bottom:4px;}
+#quran .mq-ayahline .mq-ayline-t{display:block;font-family:'KFGQPC Uthmanic HAFS','Amiri Quran',serif;font-size:1.16rem;line-height:2.05;color:#171310;}
+@media (max-width:560px){
+  #quran .mq-bar{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;align-items:center;}
+  #quran .mq-bar label{display:flex;justify-content:space-between;width:100%;}
+  #quran .mq-bar select{flex:1 1 auto;min-width:0;max-width:100%;}
+  #quran .mq-bar input{width:3.6em;}
+  #quran .mq-bar .mq-total{display:none;}
+  #quran .mq-nav{grid-column:1 / -1;display:flex;gap:8px;}
+  #quran .mq-nav button{flex:1 1 0;justify-content:center;}
+  #quran .mq-page{padding:14px 12px 12px;}
+  #quran .mq-sheet{max-width:none;}
+  #quran .mq-bar{gap:8px;padding:8px 10px;}
+  #quran .mq-bar label{font-size:12.5px;gap:5px;}
+  #quran .mq-bar select,#quran .mq-bar input{font-size:13px;padding:5px 7px;}
+  #quran .mq-nav button{padding:6px 10px;font-size:12.5px;}
+  #quran .mq-ayahline .mq-ayline-t{font-size:1.05rem;}
+}
 
 #quran .mq-tools{display:flex;justify-content:center;margin-top:20px;}
 #quran .mq-qudsi{
@@ -3461,7 +3491,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     </div>
 
     <div class="nur-gate" id="nurGate">
-        <p class="nur-hint">اختار من الأيقونات — كل قسم بيفتح في نافذته لوحده، والصفحة تفضل قصيرة.</p>
+        <p class="nur-hint">اختر من الأيقونات — كل قسم يُفتح في نافذته المستقلة، وتبقى الصفحة قصيرة.</p>
         <div class="nur-grid">
 
           <div class="nur-card" data-nur="radio">
@@ -3524,13 +3554,16 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
             <button class="nur-main" type="button" aria-label="المصحف الشريف — افتح">
               <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.4" y="3.6" width="15.2" height="16.8" rx="2"/><rect x="7" y="6.2" width="10" height="11.6" rx="1"/><path d="M12 6.2v11.6"/></svg></span>
               <span class="nur-t">المصحف الشريف</span>
-              <span class="nur-n">اقرأ بالصفحة أو الجزء — افتح</span>
+              <span class="nur-n">صفحات مصحف المدينة — افتح</span>
             </button>
           </div>
 
         </div>
       </div>
       <div class="mq-bar">
+      <label>السورة
+        <select id="mqSurah" aria-label="اختيار السورة"></select>
+      </label>
       <label>الجزء
         <select id="mqJuz" aria-label="اختيار الجزء"></select>
       </label>
@@ -3560,8 +3593,11 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         </label>
         <span class="mq-now" id="mqNow" role="status" aria-live="polite">لم يبدأ التشغيل</span>
       </div>
-      <div class="mq-text mq-loading" id="mqText">جارٍ تحضير المصحف…</div>
-      <div class="mq-foot"><span>صفحة <b id="mqFootNum">١</b> من <b>٦٠٤</b></span></div>
+      <p class="mq-ayahline" id="mqAyahLine" hidden></p>
+      <div class="mq-sheet is-loading" id="mqSheet">
+        <img id="mqPageImg" alt="صفحة من مصحف المدينة النبوية" width="1024" height="1656" decoding="async">
+      </div>
+      <div class="mq-foot"><span>صفحة <b id="mqFootNum">١</b> من <b>٦٠٤</b> — مصحف المدينة النبوية، برسم مجمع الملك فهد</span></div>
     </div>
 
     <div class="mq-tools">
@@ -4575,6 +4611,16 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 /* بوابة — المصحف + الإذاعة. كل شيء يتحمّل عند الحاجة فقط: لا خط ولا بيانات ولا صوت قبل الحاجة. */
 (function () {
   "use strict";
+
+  /* صوت واحد في المرة: أي مشغّل جديد يوقف الباقي (الإذاعة/الدعاء/الأذكار/المصحف/الأحاديث) */
+  window.NUR_MEDIA = window.NUR_MEDIA || [];
+  window.nurReg = function (m) { if (m && window.NUR_MEDIA.indexOf(m) < 0) window.NUR_MEDIA.push(m); return m; };
+  window.nurSolo = function (keep) {
+    function kill(m) { if (m && m !== keep) { try { if (!m.paused) m.pause(); } catch (e) {} } }
+    window.NUR_MEDIA.forEach(kill);
+    Array.prototype.forEach.call(document.querySelectorAll('audio,video'), kill);
+  };
+
   var sec = document.getElementById('quran');
   if (!sec) return;
 
@@ -4585,11 +4631,14 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   var HLS_CDN = 'https://cdn.jsdelivr.net/npm/hls.js@1.5.20/dist/hls.min.js';
 
   var el = {
+    surah: document.getElementById('mqSurah'),
     juz: document.getElementById('mqJuz'),
     page: document.getElementById('mqPage'),
     prev: document.getElementById('mqPrev'),
     next: document.getElementById('mqNext'),
-    text: document.getElementById('mqText'),
+    img: document.getElementById('mqPageImg'),
+    sheet: document.getElementById('mqSheet'),
+    ayahLine: document.getElementById('mqAyahLine'),
     metaJuz: document.getElementById('mqMetaJuz'),
     metaSurah: document.getElementById('mqMetaSurah'),
     metaPage: document.getElementById('mqMetaPage'),
@@ -4641,8 +4690,8 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       D = res[0];
       initReader();
     }).catch(function () {
-      el.text.className = 'mq-text mq-loading';
-      el.text.textContent = 'تعذّر تحميل نص المصحف الآن.';
+      el.sheet.classList.remove('is-loading');
+      el.sheet.classList.add('is-error');
     });
   }
 
@@ -4657,10 +4706,23 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 
   /* ---------- المصحف ---------- */
   function initReader() {
+    /* فهرس السور: أول صفحة تظهر فيها كل سورة */
+    var surahPage = {};
+    for (var pn = 1; pn <= TOTAL; pn++) {
+      (D.pages[pn] || []).forEach(function (a) { if (!surahPage[a[0]]) surahPage[a[0]] = pn; });
+    }
+    state.surahPage = surahPage;
+    D.surahs.forEach(function (sr, i) {
+      var first = surahPage[i + 1] || 1;
+      var o = document.createElement('option');
+      o.value = String(first);
+      o.textContent = String(sr[1]).replace(/^سُورَةُ\s*/, '');
+      el.surah.appendChild(o);
+    });
     D.juzStart.forEach(function (p) {
       var o = document.createElement('option');
       o.value = String(p[1]);
-      o.textContent = 'الجزء ' + ar(p[0]) + ' — ص ' + ar(p[1]);
+      o.textContent = 'الجزء ' + ar(p[0]);
       el.juz.appendChild(o);
     });
     function juzOfPage(p) {
@@ -4668,62 +4730,49 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       D.juzStart.forEach(function (x) { if (x[1] <= p) j = x[0]; });
       return j;
     }
-    function appendText(container, text) {
-      var parts = text.split('\u06de');
-      parts.forEach(function (part, i) {
-        if (i > 0) {
-          var rub = document.createElement('span');
-          rub.className = 'mq-rub';
-          rub.textContent = '\u06de';
-          container.appendChild(rub);
-        }
-        if (part) container.appendChild(document.createTextNode(part));
-      });
+    /* صفحات مصحف المدينة النبوية (برسم مجمع الملك فهد) — مصدر عام مفتوح، مع بدائل لو تعذّر أحدها */
+    var PAGE_URLS = [
+      'https://cdn.jsdelivr.net/gh/tarekeldeeb/madina_images@w1024/w1024_page{P}.png',
+      'https://raw.githubusercontent.com/tarekeldeeb/madina_images/w1024/w1024_page{P}.png',
+      'https://www.mp3quran.net/api/quran_pages_arabic/{P}.png'
+    ];
+    function pageSrc(q, k) {
+      var p3 = ('00' + q).slice(-3);
+      return PAGE_URLS[k || 0].replace('{P}', p3);
+    }
+    var preloaded = {};
+    function preload(q) {
+      if (q < 1 || q > TOTAL || preloaded[q]) return;
+      preloaded[q] = true;
+      var im = new Image();
+      im.src = pageSrc(q);
     }
     function render(p) {
       p = Math.min(TOTAL, Math.max(1, p | 0));
       state.page = p;
-      var ayahs = D.pages[p] || [], frag = document.createDocumentFragment();
-      var lastSurah = 0, names = [];
+      var ayahs = D.pages[p] || [], names = [], lastSurah = 0;
       ayahs.forEach(function (a) {
-        var s = a[0], num = a[1], txt = a[2];
-        if (s !== lastSurah) {
-          names.push(String(D.surahs[s - 1][1]).replace(/^سُورَةُ\s*/, ''));
-          if (num === 1) {
-            var band = document.createElement('div');
-            band.className = 'mq-band';
-            band.innerHTML = '<span class="mq-rule"></span><span class="mq-nm"></span><span class="mq-rule"></span>';
-            band.querySelector('.mq-nm').textContent = D.surahs[s - 1][1];
-            frag.appendChild(band);
-            if (s !== 1 && s !== 9) {
-              var b = document.createElement('div');
-              b.className = 'mq-basmala';
-              b.textContent = (D.shaddaSurahs.indexOf(s) >= 0) ? D.basmalaShadda : D.basmala;
-              frag.appendChild(b);
-            }
-          }
-          lastSurah = s;
+        if (a[0] !== lastSurah) {
+          lastSurah = a[0];
+          var nm = String(D.surahs[a[0] - 1][1]).replace(/^سُورَةُ\s*/, '');
+          if (names.indexOf(nm) < 0) names.push(nm);
         }
-        var span = document.createElement('span');
-        span.className = 'mq-ayah';
-        span.setAttribute('data-s', String(s));
-        span.setAttribute('data-a', String(num));
-        var cut = txt.lastIndexOf(' ');
-        appendText(span, cut > 0 ? txt.slice(0, cut + 1) : '');
-        var glue = document.createElement('span');
-        glue.className = 'mq-glue';
-        glue.appendChild(document.createTextNode(cut > 0 ? txt.slice(cut + 1) : txt));
-        var marker = document.createElement('span');
-        marker.className = 'mq-ay';
-        marker.textContent = ar(num);
-        glue.appendChild(marker);
-        span.appendChild(glue);
-        span.appendChild(document.createTextNode(' '));
-        frag.appendChild(span);
       });
-      el.text.className = 'mq-text';
-      el.text.innerHTML = '';
-      el.text.appendChild(frag);
+
+      /* صفحة المصحف كصورة — الصفحة الحالية فقط، واللي بعدها تُحمَّل مسبقاً */
+      el.sheet.classList.remove('is-error');
+      el.sheet.classList.add('is-loading');
+      var srcIdx = 0;
+      el.img.onload = function () { el.sheet.classList.remove('is-loading'); };
+      el.img.onerror = function () {
+        srcIdx++;
+        if (srcIdx < PAGE_URLS.length) { el.img.src = pageSrc(p, srcIdx); return; }
+        el.sheet.classList.remove('is-loading');
+        el.sheet.classList.add('is-error');
+      };
+      el.img.src = pageSrc(p, 0);
+      el.img.alt = 'صفحة ' + ar(p) + ' من مصحف المدينة النبوية';
+      preload(p + 1); preload(p + 2); preload(p - 1);
 
       var juz = juzOfPage(p);
       el.metaJuz.textContent = 'الجزء ' + ar(juz);
@@ -4732,6 +4781,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       el.footNum.textContent = ar(p);
       el.page.value = ar(p);
       D.juzStart.forEach(function (x) { if (x[0] === juz) el.juz.value = String(x[1]); });
+      if (ayahs.length) el.surah.value = String(state.surahPage[ayahs[0][0]] || p);
       el.prev.disabled = p <= 1;
       el.next.disabled = p >= TOTAL;
       if (A.on && p !== A.page) startPage(p);
@@ -4759,17 +4809,23 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       recSel.appendChild(o);
     });
     function pad3(n) { return ('00' + n).slice(-3); }
-    function markCur(s, a) {
-      var cur = el.text.querySelector('.mq-ayah-cur');
-      if (cur) cur.classList.remove('mq-ayah-cur');
-      var next = el.text.querySelector('.mq-ayah[data-s="' + s + '"][data-a="' + a + '"]');
-      if (next) next.classList.add('mq-ayah-cur');
+    function esc(t) {
+      return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+      });
+    }
+    function markCur(s, a, txt) {
+      if (!el.ayahLine) return;
+      el.ayahLine.hidden = false;
+      el.ayahLine.innerHTML =
+        '<span class="mq-ayline-k">الآية المتلوّة — ' +
+        esc(String(D.surahs[s - 1][1])) + '، الآية ' + ar(a) + '</span>' +
+        '<span class="mq-ayline-t">' + esc(txt) + '</span>';
     }
     function stopAudio(msg) {
       A.on = false;
       if (A.el) { try { A.el.pause(); } catch (e) {} }
-      var cur = el.text.querySelector('.mq-ayah-cur');
-      if (cur) cur.classList.remove('mq-ayah-cur');
+      if (el.ayahLine) { el.ayahLine.hidden = true; el.ayahLine.innerHTML = ''; }
       playBtn.setAttribute('aria-pressed', 'false');
       playTxt.textContent = 'استمع لهذه الصفحة';
       if (msg) nowEl.textContent = msg;
@@ -4784,9 +4840,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       }
       A.i = i;
       var s = page[i][0], a = page[i][1];
-      markCur(s, a);
+      markCur(s, a, page[i][2]);
       nowEl.textContent = 'القارئ: ' + RECITERS[A.rec].name + ' — ص ' + ar(A.page) + ' — الآية ' + ar(a) +
                           ' من سورة ' + String(D.surahs[s - 1][1]).replace(/^سُورَةُ\s*/, '');
+      if (window.nurSolo) window.nurSolo(A.el);
       A.el.src = AUD_BASE + RECITERS[A.rec].dir + '/' + pad3(s) + pad3(a) + '.mp3';
       var pr = A.el.play();
       if (pr && pr.catch) pr.catch(function () { stopAudio('تعذّر تشغيل التلاوة الآن.'); });
@@ -4794,6 +4851,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     function startPage(p) {
       if (!A.el) {
         A.el = new Audio();
+        if (window.nurReg) window.nurReg(A.el);
         A.el.preload = 'none';
         A.el.className = 'mq-audio-el';
         var host = document.querySelector('#quran .mq-listen');
@@ -4825,6 +4883,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       render(isNaN(v) ? state.page : v);
     });
     el.juz.addEventListener('change', function () { render(parseInt(el.juz.value, 10)); });
+    el.surah.addEventListener('change', function () { render(parseInt(el.surah.value, 10)); });
     render(1);
   }
 
@@ -4893,8 +4952,8 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     var a = hPlayer();
     if (hBtnCur === btn && !a.paused) { hStopAll(); return; }
     hStopAll();
-    var others = document.querySelectorAll('audio');
-    for (var i = 0; i < others.length; i++) { if (others[i] !== a) { try { others[i].pause(); } catch (e) {} } }
+    if (window.nurReg) window.nurReg(a);
+    if (window.nurSolo) window.nurSolo(a);
     hBtnCur = btn;
     hLabel(btn, 'play');
     a.src = src;
@@ -5087,7 +5146,20 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     return hlsLoading;
   }
 
+  var loadTimer = null;
+  function setLoading(on, msg) {
+    loading = on;
+    btn.classList.toggle('is-loading', on);
+    clearTimeout(loadTimer);
+    if (!on) return;
+    status.textContent = msg || 'جارٍ الاتصال بالإذاعة…';
+    loadTimer = setTimeout(function () {
+      if (loading) status.textContent = 'الاتصال بطيء… ما زال يحاول، لحظات';
+    }, 9000);
+  }
+
   function setPlaying(on) {
+    if (on) setLoading(false);
     btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     status.textContent = on ? 'يعمل الآن — إذاعة القرآن الكريم من القاهرة' : 'متوقف — اضغط للتشغيل';
     icon.innerHTML = on
@@ -5096,10 +5168,11 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   }
 
   function startPlayback() {
+    if (window.nurSolo) window.nurSolo(audio);
     var p = audio.play();
     if (p && p.then) {
-      p.then(function () { loading = false; }).catch(function (err) {
-        loading = false;
+      p.then(function () { setLoading(false); }).catch(function (err) {
+        setLoading(false);
         status.textContent = (err && err.name === 'NotAllowedError')
           ? 'المتصفح منع التشغيل — اضغط مرة أخرى'
           : 'تعذّر التشغيل الآن';
@@ -5116,13 +5189,16 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     if (audio && !audio.paused) { audio.pause(); return; }
     if (!audio) {
       audio = new Audio();
+      if (window.nurReg) window.nurReg(audio);
       audio.preload = 'none';
       audio.setAttribute('playsinline', '');
-      audio.addEventListener('playing', function () { loading = false; setPlaying(true); });
-      audio.addEventListener('pause', function () { setPlaying(false); });
+      audio.addEventListener('playing', function () { setLoading(false); setPlaying(true); });
+      audio.addEventListener('pause', function () { setLoading(false); setPlaying(false); });
+      audio.addEventListener('waiting', function () {
+        if (!audio.paused) status.textContent = 'جارٍ التخزين المؤقت…';
+      });
     }
-    loading = true;
-    status.textContent = 'جارٍ التحميل…';
+    setLoading(true);
 
     if (audio.canPlayType('application/vnd.apple.mpegurl')) {   // سفاري/آيفون: تشغيل مباشر
       if (!audio.src) audio.src = STREAM;
@@ -5131,7 +5207,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     }
     hlsReady().then(function (Hls) {
       if (!Hls.isSupported()) {
-        loading = false;
+        setLoading(false);
         status.textContent = 'المتصفح لا يدعم هذا البث';
         return;
       }
@@ -5140,7 +5216,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         hls.on(Hls.Events.MANIFEST_PARSED, function () { startPlayback(); });
         hls.on(Hls.Events.ERROR, function (evt, data) {
           if (data && data.fatal) {
-            loading = false;
+            setLoading(false);
             status.textContent = 'تعذّر التشغيل الآن';
             setPlaying(false);
           }
@@ -5151,7 +5227,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         startPlayback();
       }
     }).catch(function () {
-      loading = false;
+      setLoading(false);
       status.textContent = 'تعذّر التشغيل الآن';
     });
   });
@@ -5175,8 +5251,12 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         audio.src = btn.getAttribute('data-src');
         box.appendChild(audio);
         box.hidden = false;
+        if (window.nurReg) window.nurReg(audio);
+        audio.addEventListener('pause', function(){ btn.setAttribute('aria-pressed','false'); });
+        audio.addEventListener('ended', function(){ btn.setAttribute('aria-pressed','false'); });
       }
       btn.setAttribute('aria-pressed','true');
+      if (window.nurSolo) window.nurSolo(audio);
       var p = audio.play();
       if (p && p.catch) p.catch(function(){});
     });
@@ -5309,7 +5389,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     if (cards.radio) cards.radio.setAttribute('aria-pressed', on ? 'true' : 'false');
     if (!radioNote) return;
     var msg = radioStatus ? radioStatus.textContent.replace(/\s+/g, ' ').trim() : '';
-    if (on) radioNote.textContent = 'شغّال — اضغط للإيقاف';
+    if (on) radioNote.textContent = 'يعمل الآن — اضغط للإيقاف';
     else if (/منع|تعذّر|تعذر|جارٍ|جارى/.test(msg)) radioNote.textContent = msg;
     else radioNote.textContent = 'اضغط للتشغيل';
   }
@@ -5801,10 +5881,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 .nur-dua-t p:last-child{margin-bottom:0;}
 @media (max-width:640px){
   #quran.nur-d1 .nur-dua{padding:22px 16px 20px; margin-bottom:22px;}
-  .nur-pl{flex-wrap:wrap; gap:10px; margin-bottom:18px;}
-  .nur-pl-btn{order:1; flex:1 1 100%; width:100%; height:46px; border-radius:8px;}
-  .nur-pl-track{order:2; flex:1 1 60%;}
-  .nur-pl-time{order:3; flex:0 0 auto;}
+  .nur-pl{flex-wrap:nowrap; gap:9px; margin-bottom:18px; align-items:center;}
+  .nur-pl-btn{flex:0 0 44px; width:44px; height:44px; border-radius:50%;}
+  .nur-pl-track{flex:1 1 auto; min-width:0;}
+  .nur-pl-time{flex:0 0 auto; font-size:12px;}
   .nur-dua-t p{font-size:15px; line-height:2.05;}
 }
 </style>
@@ -5825,8 +5905,12 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     track.setAttribute('aria-valuenow', Math.round(c));
     if(d>0){ track.setAttribute('aria-valuemax', Math.round(d)); }
   }
+  if (window.nurReg) { window.nurReg(a); }
   btn.addEventListener('click', function(){
-    if(a.paused){ var p=a.play(); if(p&&p.catch){ p.catch(function(){}); } }
+    if(a.paused){
+      if (window.nurSolo) { window.nurSolo(a); }
+      var p=a.play(); if(p&&p.catch){ p.catch(function(){}); }
+    }
     else { a.pause(); }
   });
   a.addEventListener('play', function(){ box.classList.add('is-playing'); btn.setAttribute('aria-pressed','true'); btn.setAttribute('aria-label','إيقاف الدعاء'); });
