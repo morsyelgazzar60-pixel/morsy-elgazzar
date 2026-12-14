@@ -3440,6 +3440,30 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       </div>
     </div>
 
+    <div class="nur-dua" id="nurDua">
+      <span class="nur-dua-k">دعاء</span>
+      <div class="nur-pl">
+        <button class="nur-pl-btn" id="nurDuaBtn" type="button" aria-pressed="false" aria-label="تشغيل الدعاء">
+          <svg class="nur-pl-i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+          <svg class="nur-pl-i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+        </button>
+        <div class="nur-pl-track" id="nurDuaTrack" role="slider" tabindex="0" aria-label="شريط تقدم الدعاء" aria-valuemin="0" aria-valuemax="50" aria-valuenow="0">
+          <span class="nur-pl-fill" id="nurDuaFill"></span>
+        </div>
+        <span class="nur-pl-time" id="nurDuaTime">٠:٠٠ / ٠:٥٠</span>
+      </div>
+      <div class="nur-dua-t">
+        <p>من ترك أمره لله أعطاه الله فوق ما يتمنى، ومن يتوكل على الله فهو حسبه.</p>
+        <p>اللهم وكلتك أمري، وأنت خير وكيل.</p>
+        <p>اللهم اختر لي ولا تخيرني.</p>
+        <p>اللهم ما كان لي فقربه، وما لم يكن لي فاصرفه عني، واقدر لي الخير حيث كان ثم أرضني به.</p>
+        <p>يا حي يا قيوم، برحمتك أستغيث، أصلح لي شأني كله، ولا تكلني إلى نفسي طرفة عين.</p>
+        <p>وأفوض أمري إلى الله، إن الله بصير بالعباد.</p>
+        <p>حسبي الله ونعم الوكيل.</p>
+      </div>
+      <audio id="nurDuaAudio" src="audio/nour-dua.mp3" preload="metadata"></audio>
+    </div>
+
     <div class="nur-gate" id="nurGate">
         <p class="nur-hint">اختار من الأيقونات — كل قسم بيفتح في نافذته لوحده، والصفحة تفضل قصيرة.</p>
         <div class="nur-grid">
@@ -5749,6 +5773,85 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       if(w){ select(w); }
     });
   });
+})();
+</script>
+<style id="v15-css">
+/* بلوك الدعاء — نفس لغة كروت بوابة النور: ورق كريمي، إطار ذهبي رفيع، وخط القسم */
+#quran.nur-d1 .nur-dua{position:relative; background:#FFFDF6; border:1px solid rgba(185,139,62,.30); border-radius:5px;
+  box-shadow:0 14px 34px -34px rgba(92,66,20,.5); padding:26px 22px 24px; margin:0 0 28px;}
+#quran.nur-d1 .nur-dua::before{content:""; position:absolute; top:0; left:22px; right:22px; height:2px;
+  background:linear-gradient(90deg,transparent,rgba(185,139,62,.85),transparent);}
+.nur-dua-k{display:block; text-align:center; font-family:'Cairo',sans-serif; font-weight:800; font-size:11.5px;
+  letter-spacing:3px; color:#8A6A2A; margin-bottom:14px;}
+.nur-pl{display:flex; align-items:center; gap:12px; max-width:560px; margin:0 auto 22px;}
+.nur-pl-btn{flex:none; width:46px; height:46px; border-radius:50%; border:1px solid rgba(185,139,62,.55);
+  background:linear-gradient(180deg,#F0DCA4,#C9A227); color:#241C14; display:grid; place-items:center;
+  cursor:pointer; padding:0; transition:filter .2s;}
+.nur-pl-btn:hover{filter:brightness(1.05);}
+.nur-pl-btn:focus-visible{outline:2px solid #C9A227; outline-offset:3px;}
+.nur-pl-btn svg{width:20px; height:20px;}
+.nur-pl-btn .nur-pl-i-pause{display:none;}
+.nur-dua.is-playing .nur-pl-i-play{display:none;}
+.nur-dua.is-playing .nur-pl-i-pause{display:block;}
+.nur-pl-track{position:relative; flex:1 1 auto; height:6px; border-radius:999px; background:rgba(185,139,62,.22);
+  cursor:pointer; overflow:hidden; direction:ltr; touch-action:manipulation;}
+.nur-pl-track:focus-visible{outline:2px solid #C9A227; outline-offset:3px;}
+.nur-pl-fill{display:block; height:100%; width:0; border-radius:999px; background:linear-gradient(90deg,#C9A227,#E4CB86);}
+.nur-pl-time{flex:none; font-family:'Cairo',sans-serif; font-weight:700; font-size:13.5px; color:#6E5C46;
+  white-space:nowrap; direction:ltr; font-variant-numeric:tabular-nums;}
+.nur-dua-t{max-width:720px; margin:0 auto;}
+.nur-dua-t p{font-family:'Tajawal',sans-serif; font-size:16px; line-height:2.1; color:#3B2C1B;
+  text-align:center; margin:0 0 9px;}
+.nur-dua-t p:last-child{margin-bottom:0;}
+@media (max-width:640px){
+  #quran.nur-d1 .nur-dua{padding:22px 16px 20px; margin-bottom:22px;}
+  .nur-pl{flex-wrap:wrap; gap:10px; margin-bottom:18px;}
+  .nur-pl-btn{order:1; flex:1 1 100%; width:100%; height:46px; border-radius:8px;}
+  .nur-pl-track{order:2; flex:1 1 60%;}
+  .nur-pl-time{order:3; flex:0 0 auto;}
+  .nur-dua-t p{font-size:15px; line-height:2.05;}
+}
+</style>
+<script>
+(function(){
+  var box=document.getElementById('nurDua'); if(!box) return;
+  var a=document.getElementById('nurDuaAudio'), btn=document.getElementById('nurDuaBtn'),
+      track=document.getElementById('nurDuaTrack'), fill=document.getElementById('nurDuaFill'),
+      time=document.getElementById('nurDuaTime');
+  if(!a||!btn||!track||!fill||!time) return;
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(s){ return String(s).replace(/[0-9]/g,function(d){ return AR[+d]; }); }
+  function fmt(t,r){ if(!isFinite(t)||t<0){ t=0; } t = r ? Math.round(t) : Math.floor(t); var m=Math.floor(t/60), s=t%60; return ar(m)+':'+ar(s<10?'0'+s:s); }
+  function paint(){
+    var d=a.duration||0, c=a.currentTime||0;
+    if(d>0){ fill.style.width=(Math.min(1,c/d)*100)+'%'; }
+    time.textContent=fmt(c)+' / '+fmt(d||50,true);
+    track.setAttribute('aria-valuenow', Math.round(c));
+    if(d>0){ track.setAttribute('aria-valuemax', Math.round(d)); }
+  }
+  btn.addEventListener('click', function(){
+    if(a.paused){ var p=a.play(); if(p&&p.catch){ p.catch(function(){}); } }
+    else { a.pause(); }
+  });
+  a.addEventListener('play', function(){ box.classList.add('is-playing'); btn.setAttribute('aria-pressed','true'); btn.setAttribute('aria-label','إيقاف الدعاء'); });
+  a.addEventListener('pause', function(){ box.classList.remove('is-playing'); btn.setAttribute('aria-pressed','false'); btn.setAttribute('aria-label','تشغيل الدعاء'); });
+  a.addEventListener('timeupdate', paint);
+  a.addEventListener('loadedmetadata', paint);
+  a.addEventListener('durationchange', paint);
+  a.addEventListener('ended', function(){ try{ a.currentTime=0; }catch(e){} paint(); });
+  function seek(ev){
+    var r=track.getBoundingClientRect();
+    var x=(ev.touches&&ev.touches[0]?ev.touches[0].clientX:ev.clientX)-r.left;
+    var p=Math.max(0,Math.min(1,x/r.width));
+    if(a.duration){ try{ a.currentTime=p*a.duration; }catch(e){} paint(); }
+  }
+  track.addEventListener('click', seek);
+  track.addEventListener('keydown', function(e){
+    if(!a.duration) return;
+    if(e.key==='ArrowRight'){ a.currentTime=Math.min(a.duration,a.currentTime+5); paint(); e.preventDefault(); }
+    if(e.key==='ArrowLeft'){ a.currentTime=Math.max(0,a.currentTime-5); paint(); e.preventDefault(); }
+  });
+  paint();
 })();
 </script>
 </body>
