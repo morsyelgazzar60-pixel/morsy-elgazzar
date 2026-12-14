@@ -4740,12 +4740,62 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       var p3 = ('00' + q).slice(-3);
       return PAGE_URLS[k || 0].replace('{P}', p3);
     }
+    /* مصدر واحد سريع، ولو اتأخر أو فشل بنجرّب البديل تلقائياً من غير ما الصفحة تبان مكسورة */
+    var srcPref = -1;
+    try { srcPref = parseInt(localStorage.getItem('mqSrcPref'), 10); } catch (e) {}
+    if (isNaN(srcPref) || srcPref < 0 || srcPref >= PAGE_URLS.length) srcPref = -1;
+
+    function loadPageImage(q) {
+      var seq = [];
+      if (srcPref >= 0) seq.push(srcPref);
+      for (var i = 0; i < PAGE_URLS.length; i++) if (seq.indexOf(i) < 0) seq.push(i);
+      var settled = false, started = 0, failed = 0, probes = [], timers = [];
+      el.sheet.classList.remove('is-error');
+      el.sheet.classList.add('is-loading');
+
+      function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+      function finish(k, url) {
+        if (settled) return;
+        settled = true;
+        clearTimers();
+        probes.forEach(function (im) { im.onload = im.onerror = null; });
+        srcPref = k;
+        try { localStorage.setItem('mqSrcPref', String(k)); } catch (e) {}
+        el.img.onload = function () { el.sheet.classList.remove('is-loading'); };
+        el.img.onerror = function () {
+          el.sheet.classList.remove('is-loading');
+          el.sheet.classList.add('is-error');
+        };
+        el.img.src = url;
+      }
+      function start() {
+        if (settled || started >= seq.length) return;
+        var k = seq[started++], im = new Image(), url = pageSrc(q, k);
+        probes.push(im);
+        im.onload = function () { finish(k, url); };
+        im.onerror = function () {
+          failed++;
+          if (!settled && failed >= started) start();
+        };
+        im.src = url;
+      }
+      start();
+      timers.push(setTimeout(function () { if (!settled) start(); }, 2200));
+      timers.push(setTimeout(function () { if (!settled) start(); }, 5000));
+      timers.push(setTimeout(function () {
+        if (!settled) {
+          settled = true; clearTimers();
+          el.sheet.classList.remove('is-loading');
+          el.sheet.classList.add('is-error');
+        }
+      }, 14000));
+    }
     var preloaded = {};
     function preload(q) {
       if (q < 1 || q > TOTAL || preloaded[q]) return;
       preloaded[q] = true;
       var im = new Image();
-      im.src = pageSrc(q);
+      im.src = pageSrc(q, srcPref < 0 ? 0 : srcPref);
     }
     function render(p) {
       p = Math.min(TOTAL, Math.max(1, p | 0));
@@ -4762,15 +4812,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       /* صفحة المصحف كصورة — الصفحة الحالية فقط، واللي بعدها تُحمَّل مسبقاً */
       el.sheet.classList.remove('is-error');
       el.sheet.classList.add('is-loading');
-      var srcIdx = 0;
-      el.img.onload = function () { el.sheet.classList.remove('is-loading'); };
-      el.img.onerror = function () {
-        srcIdx++;
-        if (srcIdx < PAGE_URLS.length) { el.img.src = pageSrc(p, srcIdx); return; }
-        el.sheet.classList.remove('is-loading');
-        el.sheet.classList.add('is-error');
-      };
-      el.img.src = pageSrc(p, 0);
+      loadPageImage(p);
       el.img.alt = 'صفحة ' + ar(p) + ' من مصحف المدينة النبوية';
       preload(p + 1); preload(p + 2); preload(p - 1);
 
@@ -5996,5 +6038,12 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   enforce();
 })();
 </script>
+<style id="v19-css">
+/* v19: تثبيت توسيط كل سطور الهيرو تحت الاسم — بلوك + text-align، بلا اعتماد على flex أو container queries */
+.hero .hero-grid h1.thuluth-name{ display:block; text-align:center; }
+.hero .hero-line{ display:block; width:100%; text-align:center; white-space:normal; margin:0 auto 4px; }
+.hero .hero-line .hero-sub{ display:block; margin:0 auto; text-align:center; max-width:100%; }
+.hero .hero-degree{ display:block; margin-left:auto; margin-right:auto; text-align:center; }
+</style>
 </body>
 </html>
