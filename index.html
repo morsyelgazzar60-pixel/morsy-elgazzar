@@ -2123,6 +2123,19 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         <button type="button" class="news-lang-btn" data-lang="en" role="tab" aria-selected="false">English</button>
       </div>
     </div>
+    <div class="news-grid bd-grid bd-grid--cs">
+      <article class="bd-card">
+        <svg class="bd-orn" viewBox="0 0 220 34" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.1"><path d="M2 17h66"/><path d="M152 17h66"/><path d="M110 4l9 13-9 13-9-13z"/><path d="M84 17c6-8 14-8 18 0-4 8-12 8-18 0z"/><path d="M136 17c-6-8-14-8-18 0 4 8 12 8 18 0z"/></g></svg>
+        <span class="bd-k"><span data-l="ar">تهنئة</span><span data-l="en">Congratulations</span></span>
+        <h3 class="bd-name bd-name--ruqaa"><span data-l="ar">رانيا عزت عبد العزيز محمد</span><span data-l="en">Rania Ezzat Abdel Aziz Mohamed</span></h3>
+        <span class="bd-title"><span data-l="ar">مسؤول الخدمات الغير طارئة</span><span data-l="en">Non-emergency Services Officer</span></span>
+        <span class="bd-role"><span data-l="ar">إدارة الخدمات الغير طارئة، المقر الرئيسي ب٦ أكتوبر</span><span data-l="en">Non-emergency Services Department, Main HQ, 6th of October</span></span>
+        <span class="bd-div"></span>
+        <p class="bd-line3"><span data-l="ar">كل عام وأنتم بخير وعقبال كل نجاح وفرح</span><span data-l="en">Wishing you every continued success and joy.</span></p>
+        <p class="bd-line4"><span data-l="ar">نتمنى لك إدارة خدمة المواطنين عملًا مليئًا بالخير والتوفيق</span><span data-l="en">The Citizen Service Department wishes you work full of good things and success.</span></p>
+        <span class="bd-sig"><span data-l="ar">مرسل: مرسي الجزار</span><span data-l="en">From: Morsy Elgazzar</span></span>
+      </article>
+    </div>
     <div class="news-grid" id="mostafa-abdelhalim">
       <a class="cond-block" href="condolence-abu-nabi-watany-daoud.html">
         <h2 class="cond-name" style="font-family:'Cairo',sans-serif; font-weight:900;"><span data-l="ar">عبد النبي وطني داود</span><span data-l="en">Abu El-Nabi Watany Daoud</span></h2>
@@ -6044,6 +6057,42 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 .hero .hero-line{ display:block; width:100%; text-align:center; white-space:normal; margin:0 auto 4px; }
 .hero .hero-line .hero-sub{ display:block; margin:0 auto; text-align:center; max-width:100%; }
 .hero .hero-degree{ display:block; margin-left:auto; margin-right:auto; text-align:center; }
+</style>
+<style id="v20-css">
+/* كارت تهنئة إدارة خدمة المواطنين — نفس ورق الصفحة وذهبها */
+#news .bd-grid--cs{margin:0 0 22px;}
+#news .bd-card{position:relative; overflow:hidden; text-align:center; padding:34px 26px 30px; border-radius:20px;
+  border:1px solid rgba(185,139,62,.55);
+  background:radial-gradient(circle at 50% -14%, rgba(201,162,39,.20), transparent 52%),
+             linear-gradient(180deg,#FFFDF6 0%,#FBF6EA 60%,#FFFDF6 100%);
+  box-shadow:0 26px 60px -44px rgba(92,66,20,.55);}
+#news .bd-card::after{content:""; position:absolute; top:9px; right:9px; bottom:9px; left:9px;
+  border:1px solid rgba(185,139,62,.22); border-radius:13px; pointer-events:none;}
+#news .bd-orn{display:block; width:210px; max-width:72%; margin:0 auto 16px; color:#B98B3E; opacity:.85;}
+#news .bd-k{display:block; font-family:'Cairo',sans-serif; font-weight:800; font-size:11.5px; letter-spacing:3px;
+  color:#8A6A2A; margin-bottom:10px;}
+#news .bd-name{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(24px,4.6vw,38px); line-height:1.8;
+  color:#241C14; margin:0 auto 10px;}
+#news .bd-name--ruqaa{font-family:'Aref Ruqaa',serif; font-weight:700; letter-spacing:0;}
+#news .bd-title{display:block; font-family:'Cairo',sans-serif; font-weight:800; font-size:15.5px; line-height:1.9;
+  color:#3B2C1B; margin:0 auto 6px;}
+#news .bd-role{display:block; font-family:'Cairo',sans-serif; font-weight:700; font-size:13px; line-height:1.9;
+  color:#6E5C46; max-width:620px; margin:0 auto 0;}
+#news .bd-div{display:block; width:170px; max-width:60%; height:1px; margin:18px auto 20px;
+  background:linear-gradient(90deg,transparent,rgba(185,139,62,.75),transparent);}
+#news .bd-line3{font-family:'Tajawal',sans-serif; font-weight:700; font-size:17px; line-height:2;
+  color:#241C14; margin:0 auto 12px; max-width:640px;}
+#news .bd-line4{font-family:'Tajawal',sans-serif; font-size:15.5px; line-height:2.05; color:#3B2C1B;
+  margin:0 auto 0; max-width:640px;}
+#news .bd-sig{display:block; margin:24px auto 0; font-family:'Cairo',sans-serif; font-weight:800;
+  font-size:12.5px; letter-spacing:.8px; color:#8A6A2A;}
+@media (max-width:640px){
+  #news .bd-card{padding:26px 16px 24px; border-radius:16px;}
+  #news .bd-title{font-size:14px;}
+  #news .bd-role{font-size:12px;}
+  #news .bd-line3{font-size:15px;}
+  #news .bd-line4{font-size:14px;}
+}
 </style>
 </body>
 </html>
