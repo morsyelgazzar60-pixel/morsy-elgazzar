@@ -1,0 +1,19 @@
+name: move-now
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  mv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move staged upload into place
+        run: |
+          set -e
+          git mv 1-index.html index.html
+          git mv 2-mansi-hamza.jpg mansi-hamza.jpg
+          git mv 3-mansi-father.jpg mansi-father.jpg
+          git config user.email "agent@instinct.com"
+          git config user.name "Instinct Agent"
+          git commit -m "publish: index.html with Hamza card"
+          git push
