@@ -10,9 +10,10 @@ jobs:
       - name: Move staged upload into place
         run: |
           set -e
-          git mv 1-index.html index.html
-          git mv 2-mansi-hamza.jpg mansi-hamza.jpg
-          git mv 3-mansi-father.jpg mansi-father.jpg
+          mv -f 1-index.html index.html
+          mv -f 2-mansi-hamza.jpg mansi-hamza.jpg
+          mv -f 3-mansi-father.jpg mansi-father.jpg
+          git add -A
           git config user.email "agent@instinct.com"
           git config user.name "Instinct Agent"
           git commit -m "publish: index.html with Hamza card"
