@@ -9,10 +9,17 @@ jobs:
       - uses: actions/checkout@v4
       - name: Replace index.html from the staged upload
         run: |
-          set -euo pipefail
-          staged=$(ls *index.html | grep -v '^index.html$' | head -1)
-          test -n "$staged"
-          ls -l "$staged"
+          set -x
+          ls -l
+          staged=""
+          for f in *index.html; do
+            case "$f" in
+              index.html) ;;
+              *) staged="$f" ;;
+            esac
+          done
+          echo "staged=[$staged]"
+          if [ -z "$staged" ]; then echo "no staged file found"; exit 1; fi
           cp "$staged" index.html
           ls -l index.html
           git config user.name "instinct-publisher"
@@ -20,6 +27,5 @@ jobs:
           git add index.html
           git rm -q "$staged"
           if [ -f 1-zz.html ]; then git rm -q 1-zz.html; fi
-          git rm -q .github/workflows/publish-index.yml
-          git commit -m "نشر كارت تهنئة إدارة خدمة المواطنين في قسم أخبار"
-          git push
+          git commit -m "publish tahnia card in news section"
+          git push origin main
