@@ -2587,7 +2587,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         </div>
         <div class="sh-col">
           <button type="button" class="sh-tile" data-hub="terr" aria-pressed="false" data-tr-open data-tr-go="1" aria-label="افتح عرض نتيجة الحوادث الإرهابية">
-                    <img src="terr/slide-00.webp" alt="غلاف عرض شهداء الحوادث الإرهابية" width="1280" height="897" loading="lazy" decoding="async">
+                    <img src="terr/poster-shuhada.jpg" alt="بوستر شهداء الحوادث الإرهابية" width="1009" height="559" loading="lazy" decoding="async">
                     <span class="sh-tile-t"><span data-l="ar">نتيجة الحوادث الإرهابية</span><span data-l="en">Deaths from terrorist incidents</span></span>
                   </button>
           <button type="button" class="pres-open sh-open" data-hub-open="terr" data-tr-open data-tr-go="1" aria-label="افتح عرض نتيجة الحوادث الإرهابية"><span data-l="ar">افتح</span><span data-l="en">Open</span></button>
@@ -2622,7 +2622,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     </div>
     <div class="pres-stage" id="presStageTr">
       <button class="pres-nav pres-prev" type="button" data-tr-prev aria-label="السابق"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <img id="presImgTr" src="terr/slide-00.webp" alt="">
+      <img id="presImgTr" src="terr/poster-shuhada.jpg" alt="">
       <button class="pres-nav pres-next" type="button" data-tr-next aria-label="التالي"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>
   </div>
@@ -5931,7 +5931,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   var TOTAL=8, DIR='terr/', i=1, AR='٠١٢٣٤٥٦٧٨٩';
   function ar(n){ return String(n).replace(/[0-9]/g,function(d){return AR[+d];}); }
   if(totEl) totEl.textContent=ar(TOTAL);
-  function src(n){ return DIR+'slide-'+((n-1)<10?'0':'')+(n-1)+'.webp'; }
+  function src(n){ if(n<=1) return DIR+'poster-shuhada.jpg'; return DIR+'slide-'+(((n-1)<10)?'0':'')+(n-1)+'.webp'; }
   function preload(n){ if(n<1||n>TOTAL) return; var p=new Image(); p.src=src(n); }
   function show(n){
     i=Math.max(1,Math.min(TOTAL,n));
