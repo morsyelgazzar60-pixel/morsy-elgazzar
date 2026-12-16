@@ -1940,6 +1940,16 @@ footer{
   border-top:1px solid var(--sk-line-2);
 }
 footer a{ color:var(--sk-gold-lt); }
+footer .visitor-line{
+  display:inline-flex; align-items:center; gap:8px; margin-top:12px;
+  padding:4px 14px; border:1px solid rgba(201,162,39,.28); border-radius:999px;
+  background:rgba(201,162,39,.06); font-size:11.5px; letter-spacing:.3px; color:#A2937C;
+}
+footer .visitor-line[hidden]{ display:none; }
+footer .visitor-line .vc-num{
+  font-family:'Cairo', sans-serif; font-weight:700; color:var(--sk-gold-lt);
+  font-variant-numeric:tabular-nums; letter-spacing:0;
+}
 
 /* ---------- ٥) التفاصيل ---------- */
 /* لافتات الأقسام واللينكات */
@@ -4423,7 +4433,35 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 
 <footer>
   <span class="thuluth-name" style="font-size:15px;">مرسي عبد الحق مرسي الجزار</span> © 2026 — خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية
+  <div class="visitor-line" id="visitorLine" hidden>
+    <span class="vc-label">عدد الزوار</span>
+    <span class="vc-num" id="visitorNum">0</span>
+  </div>
 </footer>
+<script>
+/* عدّاد الزوار: خدمة عدّ خارجية تعمل بدون سيرفر */
+(function(){
+  var box = document.getElementById('visitorLine');
+  var num = document.getElementById('visitorNum');
+  if(!box || !num) return;
+  function show(v){
+    if(typeof v !== 'number' || !isFinite(v) || v <= 0) return;
+    num.textContent = v.toLocaleString('en-US');
+    box.hidden = false;
+  }
+  function fallback(){
+    window.__vcCb = function(d){ if(d && typeof d.site_pv === 'number') show(d.site_pv); };
+    var s = document.createElement('script');
+    s.src = 'https://busuanzi.ibruce.info/busuanzi?jsonpCallback=__vcCb';
+    s.onerror = function(){};
+    document.body.appendChild(s);
+  }
+  fetch('https://abacus.jasoncameron.dev/hit/morsyelgazzar60-pixel/morsy-elgazzar', {cache:'no-store'})
+    .then(function(r){ return r.ok ? r.json() : Promise.reject(new Error('http')); })
+    .then(function(d){ if(d && typeof d.value === 'number') show(d.value); else fallback(); })
+    .catch(fallback);
+})();
+</script>
 
 <script>
   // scroll reveal
