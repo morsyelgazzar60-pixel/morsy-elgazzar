@@ -138,12 +138,23 @@
   .hero .grade{
     font-size:14px; color:#8FA3AA; font-weight:500; margin-bottom:28px;
   }
-  .pulse-line{width:100%; max-width:460px; margin:8px 0 30px; opacity:.9;}
-  .pulse-line path{
+  .pulse-line{width:100%; max-width:460px; margin:8px 0 30px; opacity:.9; direction:ltr;}
+  .pulse-line path.pulse-curve{
     stroke-dasharray:600; stroke-dashoffset:600;
-    animation:draw 2.4s ease-out forwards .3s;
+    animation:draw 2s ease-out forwards .3s;
   }
   @keyframes draw{to{stroke-dashoffset:0;}}
+  .pulse-line .pulse-heart{
+    opacity:0; transform-box:view-box; transform-origin:440px 20px;
+    animation:heartIn .45s ease-out forwards 2.1s, heartBeat 1.15s ease-in-out 2.55s 2;
+  }
+  @keyframes heartIn{from{opacity:0; transform:scale(.5);} to{opacity:1; transform:scale(1);}}
+  @keyframes heartBeat{0%,100%{transform:scale(1);} 25%{transform:scale(1.14);} 45%{transform:scale(1);}
+    65%{transform:scale(1.1);} 85%{transform:scale(1);}}
+  @media (prefers-reduced-motion: reduce){
+    .pulse-line path.pulse-curve{animation:none; stroke-dashoffset:0;}
+    .pulse-line .pulse-heart{animation:none; opacity:1; transform:none;}
+  }
 
   .hero p.lede{
     font-size:17.5px; color:#3A4F57; max-width:560px; margin-bottom:34px;
@@ -1870,7 +1881,8 @@ header.nav{
 .hero .hero-sub{ color:var(--sk-gold-lt); }
 .hero-degree{ color:#C9B99A; }
 .hero p.lede{ color:var(--sk-cream-2); }
-.hero .pulse-line path{ stroke:var(--sk-gold); }
+.hero .pulse-line path.pulse-curve{ stroke:#E23B33; }
+.hero .pulse-line .pulse-heart{ fill:#E23B33; }
 .hero .site-link{ text-decoration-color:rgba(201,162,39,.55); }
 .hero .site-link:hover{ color:var(--sk-gold-lt); }
 .hero .btn-primary{
@@ -2081,8 +2093,9 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         <h1 class="thuluth-name">مرسي عبد الحق مرسي الجزار</h1>
         <div class="hero-line"><span class="hero-sub">خبير الرعاية الطبية وإدارة الأزمات<br>والسياحة العلاجية</span></div>
         <div class="hero-degree">ماجستير إدارة الأعمال (MBA)</div>
-        <svg class="pulse-line" viewBox="0 0 460 40" fill="none">
-          <path d="M0 20 H150 L165 20 L175 4 L188 36 L198 20 L215 20 L228 12 L240 28 L252 20 H460" stroke="#E4694C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <svg class="pulse-line" viewBox="0 0 460 40" fill="none" aria-hidden="true">
+          <path class="pulse-curve" d="M0 20 H150 L165 20 L175 4 L188 36 L198 20 L215 20 L228 12 L240 28 L252 20 H424" stroke="#E23B33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="pulse-heart" d="M12 20.5C12 20.5 3.5 15.2 3.5 9.6 3.5 6.5 5.9 4.3 8.6 4.3 10.3 4.3 11.5 5.2 12 6.3 12.5 5.2 13.7 4.3 15.4 4.3 18.1 4.3 20.5 6.5 20.5 9.6 20.5 15.2 12 20.5 12 20.5Z" transform="translate(428,8)" fill="#E23B33"/>
         </svg>
 
         <p class="lede">قائد إداري متخصص في إدارة الاستغاثات الطبية والدعم النفسي الاجتماعي؛ يمتلك خبرة تمتد لأكثر من 15 عاماً في الرعاية الصحية، وإدارة الأزمات، والسياحة العلاجية، واحترافية خدمة العملاء والتعامل مع التحديات، خبير في التنسيق الميداني والمؤسسي بين المستشفيات وإدارة الأزمات، مع سجل حافل بتأسيس برامج الرعاية الصحية المختلفة، ومدرب معتمد دولياً نجح في تدريب أكثر من 15,000 كادر بشري</p>
