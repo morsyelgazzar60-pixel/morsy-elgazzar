@@ -2590,15 +2590,15 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     <p class="sec-sub sh-by"><span data-l="ar">إعداد: مرسي الجزار</span><span data-l="en">Prepared by: Morsy Elgazzar</span></p>
 
     <div class="pres-card sh-hub-card">
+      <div class="sh-cover-col">
+      <button type="button" class="pres-cover sh-bigcover" data-cat-open data-dir="shuhada/" data-total="36" data-map="zero" aria-label="افتح عرض تضحيات أبطال هيئة الإسعاف المصرية">
+        <img src="shuhada/section-cover.webp" alt="غلاف قسم تضحيات أبطال هيئة الإسعاف المصرية" width="1280" height="897" loading="lazy" decoding="async">
+        <span class="pres-play" aria-hidden="true"></span>
+      </button>
+      <div class="sh-total"><span data-l="ar"><b>١١</b> فئة · <b>٤٢</b> شهيدًا موثقًا في العروض الجاهزة</span><span data-l="en"><b>11</b> categories · <b>42</b> documented martyrs in the finished decks</span></div>
+      </div>
+      <div class="pres-side">
       <div class="sh-tiles">
-        <div class="sh-col" data-cat="covid" data-dir="shuhada/" data-total="36" data-map="zero">
-          <button type="button" class="sh-tile" data-cat-open aria-label="افتح عرض نتيجة الإصابة بفيروس كورونا">
-                    <img src="shuhada/slide-00.webp" alt="غلاف عرض نتيجة الإصابة بفيروس كورونا" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">نتيجة الإصابة بفيروس كورونا</span><span data-l="en">Deaths from COVID-19</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open" data-cat-open aria-label="افتح عرض نتيجة الإصابة بفيروس كورونا"><span data-l="ar">افتح</span><span data-l="en">Open</span></button>
-          <div class="sh-tile-c"><span data-l="ar">٣٦ شريحة</span><span data-l="en">36 slides</span></div>
-        </div>
         <div class="sh-col" data-cat="terr" data-dir="terr/" data-total="9" data-map="terr">
           <button type="button" class="sh-tile" data-cat-open aria-label="افتح عرض نتيجة الحوادث الإرهابية">
                     <img src="terr/slide-00.webp" alt="غلاف عرض نتيجة الحوادث الإرهابية" width="1280" height="897" loading="lazy" decoding="async">
@@ -2670,6 +2670,9 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
                   </button>
           <button type="button" class="pres-open sh-open is-soon" disabled aria-label="حادث سير أثناء العمل — قريبًا"><span data-l="ar">قريبًا</span><span data-l="en">Coming soon</span></button>
         </div>
+      </div>
+      <button type="button" class="pres-open sh-open-full" data-cat-open data-dir="shuhada/" data-total="36" data-map="zero"><span data-l="ar">افتح العرض كامل</span><span data-l="en">Open the full presentation</span></button>
+      </div>
       </div>
       <div class="pres-side">
         <div class="pres-meta">
@@ -2745,7 +2748,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   function tryOpen(link, ev){
     if(!v || !v.classList || !img || !stage){ return; }
     var ok=false;
-    var col=link.closest?link.closest('.sh-col'):null;
+    var col=(link.closest&&link.closest('.sh-col'))||(link.hasAttribute&&link.hasAttribute('data-total')?link:null);
     if(col){ CFG.dir=col.getAttribute('data-dir')||CFG.dir; CFG.total=parseInt(col.getAttribute('data-total')||'1',10); CFG.map=col.getAttribute('data-map')||'zero';
       if(totEl) totEl.textContent=ar(CFG.total); }
     try{
@@ -6069,7 +6072,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 /* كارت واحد بشكل بلوك «سارينة إسعاف»: زرين جوّه + سطر عدّاد + الزر الذهبي */
 .sh-hub-card{ align-items:stretch; }
 /* الديسكتوب بس: المربعين والزرين يملوا عرض الكارت، والعدّاد سطر تحتهم */
-@media (min-width:821px){ .sh-hub-card{ grid-template-columns:1fr; gap:14px; } }
+@media (min-width:821px){ .sh-hub-card{ grid-template-columns:1.04fr .96fr; gap:18px; align-items:start; } }
 .sh-tiles{ display:grid; grid-template-columns:1fr 1fr; gap:14px; align-items:start; }
 .sh-col{ display:flex; flex-direction:column; }
 .sh-col .sh-tile{ flex:0 0 auto; }
@@ -6085,7 +6088,18 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 .sh-tile:focus-visible{ outline:2px solid #C9A227; outline-offset:3px; }
 .sh-tile[aria-pressed="true"]{ border-color:rgba(233,214,170,.95); box-shadow:inset 0 0 0 1px rgba(233,214,170,.35); }
 .sh-tile[aria-pressed="true"] .sh-tile-t{ color:#F3E3B4; background:linear-gradient(180deg,rgba(240,220,164,.16),rgba(201,162,39,.07)); }
-@media (min-width:821px){ .sh-hub-card .pres-side{ display:block; } }
+.sh-hub-card{ align-items:start; overflow:visible; }
+.sh-cover-col{ display:flex; flex-direction:column; gap:12px; }
+@media (min-width:821px){ .sh-cover-col{ position:sticky; top:86px; } }
+.sh-total{ border:1px solid rgba(185,139,62,.5); border-radius:12px; padding:11px 14px; text-align:center;
+  font-family:'Cairo',sans-serif; font-weight:700; font-size:14.5px; color:#D9C79C; background:rgba(12,14,16,.65); }
+.sh-total b{ color:#EBD79C; font-weight:800; }
+
+.sh-hub-card .sh-tiles{ grid-template-columns:1fr 1fr; gap:10px; align-items:start; }
+.sh-bigcover{ padding:0; border:0; background:#0d0f11; cursor:pointer; display:block; width:100%; position:relative; border-radius:12px; overflow:hidden; }
+.sh-hub-card .pres-side{ display:flex; flex-direction:column; gap:12px; }
+.sh-open-full{ margin-top:2px; }
+@media (min-width:821px){ .sh-hub-card .pres-side{ display:flex; flex-direction:column; gap:12px; } }
 @media (min-width:821px){ .sh-hub-card .pres-meta{ margin:0; } }
 .sh-col{ display:flex; flex-direction:column; gap:10px; }
 .sh-col .sh-tile{ flex:1 1 auto; }
