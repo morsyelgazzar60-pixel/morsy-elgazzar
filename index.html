@@ -1772,7 +1772,7 @@
   .pres-bar-t{font-family:'Aref Ruqaa',serif; font-size:17px; color:#E4CB86;}
   .pres-close{width:38px; height:38px; border-radius:50%; border:1px solid rgba(185,139,62,.55);
     background:rgba(185,139,62,.14); color:#E4CB86; font-size:16px; cursor:pointer;}
-  .pres-stage{position:relative; flex:1; display:grid; place-items:center; padding:10px; overflow:hidden; touch-action:pan-y;}
+  .pres-stage{position:relative; flex:1; display:grid; grid-template-rows:minmax(0,1fr); place-items:center; padding:10px; overflow:hidden; min-height:0; touch-action:pan-y;}
   .pres-stage img{max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; border-radius:8px;
     background:#0d0f11; transition:opacity .15s;}
   .pres-nav{position:absolute; top:50%; transform:translateY(-50%); width:44px; height:44px; border-radius:50%;
