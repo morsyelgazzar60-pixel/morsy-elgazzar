@@ -2437,6 +2437,22 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   </div>
 </section>
 
+<!-- ================= VIDEO ================= -->
+<section class="latevid-sec" id="video">
+  <div class="wrap latevid-wrap">
+    <figure class="latevid-card">
+      <video class="latevid-el" id="lateVideo" controls playsinline preload="metadata"
+             poster="video-late-poster.webp" width="720" height="1280"
+             aria-label="مجرد أنك تأخرت لا يعني أنك خسرت">
+        <source src="video-late-720.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+      <figcaption class="latevid-src">المصدر: Prof_abdellatii</figcaption>
+    </figure>
+  </div>
+</section>
+
+
 <!-- ================= TIMELINE ================= -->
 <section class="timeline-sec" id="timeline">
   <div class="wrap">
@@ -6346,5 +6362,20 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   #news .bd-line4{font-size:14px;}
 }
 </style>
+
+<style id="video-css">
+/* ===== بلوك الفيديو بعد التعريف ===== */
+.latevid-sec{background:var(--paper); padding:10px 0 48px;}
+.latevid-wrap{display:flex; justify-content:center;}
+.latevid-card{margin:0; display:flex; flex-direction:column; align-items:center; gap:11px;}
+.latevid-el{width:340px; max-width:100%; height:auto; display:block; background:#0B0B0B;
+  border:1px solid var(--line); border-radius:18px; box-shadow:0 14px 30px rgba(36,28,20,.14);}
+.latevid-src{font-size:12px; line-height:1.6; color:var(--muted); opacity:.88; letter-spacing:.2px; text-align:center;}
+@media(max-width:560px){
+  .latevid-sec{padding:2px 0 34px;}
+  .latevid-el{width:100%; border-radius:16px;}
+}
+</style>
+
 </body>
 </html>
