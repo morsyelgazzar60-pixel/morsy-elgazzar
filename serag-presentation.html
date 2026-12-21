@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نحو آفاق أوسع لدعم الأشقاء الفلسطينيين — عرض تقديمي | مرسي الجزار</title>
+<meta name="description" content="عرض تقديمي: مشاركة أ. مرسي الجزار في فعالية مؤسسة تحالف اللاجئين العالمي بدعوة من أ. سراج مطر — الخميس ١٠ ديسمبر ٢٠٢٦.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:#070B14;color:#EFEADF;
+  font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  -webkit-font-smoothing:antialiased;overflow:hidden;
+}
+.gold{
+  background:linear-gradient(178deg,#FBF6E9 0%,#F3E3B4 34%,#E4C87E 62%,#C9A227 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+}
+.lat{font-family:'Cairo',sans-serif;letter-spacing:.2px;direction:ltr;display:inline-block;unicode-bidi:isolate}
+
+/* ============ deck shell ============ */
+.deck{
+  position:relative;height:100vh;height:100dvh;display:flex;flex-direction:column;
+  background:
+    radial-gradient(1200px 620px at 78% -12%, rgba(201,162,39,.16), transparent 62%),
+    radial-gradient(900px 520px at 8% 108%, rgba(147,34,52,.20), transparent 64%),
+    linear-gradient(200deg,#0D1527 0%,#0A1020 48%,#070B14 100%);
+}
+.stage{position:relative;flex:1 1 auto;min-height:0}
+.slide{
+  position:absolute;inset:0;display:none;flex-direction:column;
+  padding:clamp(12px,2.2vh,26px) clamp(14px,3vw,48px) clamp(6px,1vh,12px);
+  overflow:auto;-webkit-overflow-scrolling:touch;
+}
+.slide.is-active{display:flex;animation:sFade .42s ease both}
+@keyframes sFade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.slide-inner{width:100%;max-width:1060px;margin:auto}
+
+/* ============ panel template ============ */
+.panel{
+  position:relative;width:100%;
+  padding:clamp(16px,2.6vh,34px) clamp(16px,2.8vw,42px);
+  border:1px solid rgba(201,162,39,.24);border-radius:20px;
+  background:linear-gradient(200deg,rgba(15,24,43,.86) 0%,rgba(9,14,28,.92) 60%,rgba(7,11,20,.94) 100%);
+  box-shadow:0 44px 100px -70px #000, inset 0 1px 0 rgba(255,255,255,.04);
+}
+.panel::before,.panel::after{content:"";position:absolute;width:26px;height:26px;border:1px solid rgba(201,162,39,.55);pointer-events:none}
+.panel::before{top:9px;right:9px;border-left:0;border-bottom:0;border-radius:0 9px 0 0}
+.panel::after{bottom:9px;left:9px;border-right:0;border-top:0;border-radius:0 0 0 9px}
+.shead{text-align:right}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:clamp(10px,1.02vw,12px);letter-spacing:3px;color:#E8CE8C}
+.kicker::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,#C9A227)}
+h1,h2,h3{margin:0;font-family:'Aref Ruqaa',serif;font-weight:700;line-height:1.42}
+.shead h2{font-size:clamp(19px,2.3vw,31px);margin-top:6px}
+.rule{height:1px;background:linear-gradient(90deg,rgba(201,162,39,0),rgba(201,162,39,.72),rgba(201,162,39,0));margin:clamp(8px,1.3vh,15px) 0}
+.sbody{text-align:right}
+.lead{font-size:clamp(13px,1.24vw,17px);line-height:2.05;color:#DFD9CB;margin:0}
+p.body{font-size:clamp(12.2px,1.12vw,15.2px);line-height:2.1;color:#CFC9BA;margin:0 0 .7em}
+p.body:last-child{margin-bottom:0}
+p.body b{color:#F3E3B4;font-weight:700}
+
+/* ============ cover ============ */
+.cover .slide-inner{display:flex;flex-direction:column;gap:clamp(8px,1.5vh,18px);height:100%}
+.cover-top{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.orgmark{display:flex;align-items:center;gap:10px}
+.orgmark img{width:clamp(34px,3.1vw,44px);height:auto;display:block;border-radius:9px;box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.18)}
+.orgmark span{font-weight:800;font-size:clamp(9.5px,.92vw,12px);letter-spacing:1.6px;color:#DCD6C8;line-height:1.3}
+.orgmark small{display:block;font-weight:600;font-size:clamp(8.5px,.78vw,10px);letter-spacing:2.4px;color:#C9A227}
+.mymark{text-align:center}
+.brandmark{display:inline-block;font-family:'Aref Ruqaa',serif;font-weight:700;line-height:1.25;white-space:nowrap}
+.brandmark.lg{font-size:clamp(21px,2.3vw,31px)}
+.brandmark.sm{font-size:14px;letter-spacing:.4px}
+.brandmark.xs{font-size:11.5px}
+.bm-rule{display:block;height:1px;margin-top:5px;background:linear-gradient(90deg,rgba(201,162,39,0),rgba(201,162,39,.85),rgba(201,162,39,0))}
+.cover-head{text-align:center}
+.cover-title{font-size:clamp(23px,3.5vw,46px);line-height:1.34;margin:0 auto;max-width:20ch;filter:drop-shadow(0 10px 26px rgba(0,0,0,.55))}
+.cover-sub{margin:clamp(6px,1.1vh,12px) auto 0;max-width:64ch;font-size:clamp(11.5px,1.12vw,15px);line-height:1.95;color:#D9D3C4;font-weight:600}
+.cover-cards{display:grid;grid-template-columns:.74fr 1.26fr;gap:clamp(10px,1.6vw,22px);margin-top:clamp(2px,.6vh,8px);flex:1 1 auto;min-height:0}
+.pcard{
+  margin:0;display:flex;flex-direction:column;height:100%;min-height:0;
+  border:1px solid rgba(201,162,39,.42);border-radius:16px;overflow:hidden;
+  background:linear-gradient(200deg,#0E1729 0%,#0A1020 60%,#080D1A 100%);
+  box-shadow:0 26px 60px -40px rgba(0,0,0,.95);
+}
+.pcard .ph{position:relative;flex:1 1 auto;min-height:0;overflow:hidden;background:#0A1020}
+.pcard .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.only-narrow{display:none}
+.pcard .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:42%;background:linear-gradient(180deg,rgba(10,16,32,0) 0%,rgba(10,16,32,.82) 78%,#0A1020 100%)}
+.pcard figcaption{padding:clamp(8px,1.1vw,14px) clamp(10px,1.2vw,16px) clamp(10px,1.2vw,15px);text-align:center}
+.pcard b{display:block;font-family:'Aref Ruqaa',serif;font-size:clamp(14px,1.5vw,20px);font-weight:700;color:#F3E3B4;line-height:1.5}
+.pcard span{display:block;margin-top:4px;font-size:clamp(9.6px,.9vw,12.2px);line-height:1.75;color:#BFB9AB;font-weight:600}
+.pcard span em{font-style:normal;color:#9FB08C;display:block;font-size:.94em;letter-spacing:.3px}
+.cover .pcard.portrait .ph img{object-position:50% 10%}
+.cover .pcard.wide .ph{background:#080D1A}
+.cover .pcard.wide .ph img{object-fit:contain;object-position:50% 50%}
+.cover-foot{text-align:center;font-size:clamp(9.5px,.95vw,12.5px);font-weight:700;color:#B9B3A5;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.cover-foot .dot{width:4px;height:4px;border-radius:50%;background:#C9A227;display:inline-block}
+
+/* ============ content bits ============ */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(10px,1.6vh,18px)}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(201,162,39,.40);border-radius:999px;padding:7px 14px;font-size:clamp(10px,.95vw,12.6px);font-weight:700;color:#E8E1D1;background:rgba(201,162,39,.07)}
+.chip i{font-style:normal;color:#C9A227;font-weight:800}
+.infocard{
+  border:1px solid rgba(201,162,39,.32);border-radius:14px;overflow:hidden;
+  background:linear-gradient(200deg,rgba(15,24,43,.92),rgba(8,13,26,.92));
+}
+.infocard .irow{display:flex;flex-direction:column;gap:3px;padding:clamp(10px,1.5vh,16px) clamp(12px,1.4vw,18px);border-bottom:1px solid rgba(201,162,39,.16)}
+.infocard .irow:last-child{border-bottom:0}
+.infocard .ik{font-size:clamp(9.5px,.86vw,11.5px);font-weight:800;letter-spacing:2.4px;color:#C9A227}
+.infocard .iv{font-size:clamp(11.5px,1.06vw,14.5px);font-weight:700;color:#EFEADF;line-height:1.7}
+.infocard .iv em{display:block;font-style:normal;font-size:.86em;color:#A9A396;font-weight:600}
+.two-col{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(14px,2.2vw,32px);align-items:center}
+.shot{margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(201,162,39,.34);box-shadow:0 26px 60px -44px #000;background:#0A1020}
+.shot img{width:100%;display:block}
+.shot figcaption{padding:9px 12px;font-size:clamp(9px,.85vw,11.5px);color:#A9A396;font-weight:600;text-align:center;line-height:1.6}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(9px,1.2vw,15px);margin-top:clamp(8px,1.4vh,16px)}
+.bcard{
+  display:flex;flex-direction:column;justify-content:center;
+  border:1px solid rgba(201,162,39,.30);border-radius:13px;
+  padding:clamp(11px,1.4vh,17px) clamp(12px,1.3vw,18px);
+  background:linear-gradient(200deg,rgba(15,24,43,.9),rgba(8,13,26,.9));
+  font-size:clamp(11px,1.02vw,13.4px);line-height:1.9;color:#D3CDBE;font-weight:600;text-align:right;
+  min-height:clamp(66px,10vh,104px);
+}
+.bcard b{display:block;color:#F3E3B4;font-family:'Aref Ruqaa',serif;font-size:clamp(12.5px,1.2vw,16px);margin-bottom:3px;font-weight:700}
+.bcard .n{display:inline-flex;align-items:center;justify-content:center;width:23px;height:23px;border-radius:50%;border:1px solid rgba(201,162,39,.6);color:#E8CE8C;font-size:11px;font-weight:800;margin-inline-end:7px;vertical-align:middle}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.2vw,15px);margin:clamp(4px,1vh,12px) 0 clamp(10px,1.6vh,18px)}
+.stat{text-align:center;border:1px solid rgba(201,162,39,.30);border-radius:13px;padding:clamp(9px,1.3vh,16px) 6px;background:rgba(201,162,39,.05)}
+.stat b{display:block;font-family:'Aref Ruqaa',serif;font-size:clamp(19px,2.3vw,30px);line-height:1.2}
+.stat span{display:block;margin-top:4px;font-size:clamp(9.5px,.86vw,11.6px);color:#B9B3A5;font-weight:700}
+.axes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.2vw,14px);margin-top:clamp(8px,1.4vh,16px)}
+.axis{border:1px solid rgba(201,162,39,.30);border-radius:13px;padding:clamp(10px,1.3vh,16px) 10px;text-align:center;background:linear-gradient(200deg,rgba(15,24,43,.9),rgba(8,13,26,.9))}
+.axis b{display:block;font-family:'Aref Ruqaa',serif;font-size:clamp(12.5px,1.2vw,16.5px);color:#F3E3B4;font-weight:700}
+.axis span{display:block;margin-top:3px;font-size:clamp(9px,.82vw,11px);color:#A9A396;font-weight:700;line-height:1.7}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(8px,1.3vh,14px)}
+.links a{color:#E8CE8C;text-decoration:none;font-weight:700;font-size:clamp(9.5px,.9vw,12px);border:1px solid rgba(201,162,39,.36);border-radius:999px;padding:6px 13px;background:rgba(201,162,39,.06)}
+.links a:hover{background:rgba(201,162,39,.16)}
+.org-banner{margin:0 0 clamp(8px,1.2vh,14px);border-radius:13px;overflow:hidden;border:1px solid rgba(201,162,39,.30);max-height:21vh}
+.org-banner{background:#080D1A;display:flex;align-items:center;justify-content:center}
+.org-banner img{width:100%;height:auto;max-height:100%;object-fit:contain;display:block}
+
+/* ============ closing ============ */
+.close .slide-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,1.8vh,22px);text-align:center;height:100%}
+.close-title{font-size:clamp(24px,3.7vw,50px);line-height:1.34;max-width:18ch}
+.close-rule{width:74px;height:1px;background:linear-gradient(90deg,transparent,#C9A227,transparent)}
+.close-sub{font-size:clamp(12px,1.15vw,16px);color:#D9D3C4;line-height:2;max-width:56ch;font-weight:600;margin:0}
+.sign{display:flex;align-items:center;gap:clamp(12px,2vw,26px);justify-content:center;margin-top:clamp(4px,.8vh,10px);flex-wrap:wrap}
+.sign img{width:clamp(88px,9vw,118px);height:auto;display:block}
+.sign .org{display:flex;align-items:center;gap:9px}
+.sign .org img{width:clamp(34px,3.2vw,46px);border-radius:9px;box-shadow:0 8px 20px rgba(0,0,0,.5)}
+.sign .org span{font-size:clamp(9px,.85vw,11.5px);letter-spacing:1.2px;font-weight:800;color:#CFC9BA;line-height:1.35;white-space:nowrap}
+.sign .vrule{width:1px;height:38px;background:linear-gradient(180deg,transparent,rgba(201,162,39,.7),transparent)}
+.sig-name{font-family:'Aref Ruqaa',serif;font-size:clamp(14px,1.5vw,20px);color:#F3E3B4;line-height:1.6}
+.sig-role{font-size:clamp(9.5px,.9vw,12px);color:#A9A396;font-weight:700}
+.backlink{font-size:clamp(9.5px,.9vw,12px);color:#8F8878;text-decoration:none;font-weight:700}
+.backlink:hover{color:#C9A227}
+
+.deckmark{
+  position:absolute;inset:0 0 auto 0;z-index:6;display:flex;align-items:center;justify-content:space-between;
+  padding:clamp(12px,2.2vh,22px) clamp(16px,3vw,48px);pointer-events:none;
+  opacity:.72;transition:opacity .35s ease;
+}
+.deck.on-cover .deckmark{opacity:0}
+.deckmark .dm-org{display:flex;align-items:center;gap:8px}
+.deckmark .dm-org img{width:26px;height:auto;border-radius:6px;display:block}
+.deckmark .dm-org span{font-size:9.5px;letter-spacing:1.6px;font-weight:800;color:#CFC9BA}
+.deckmark .dm-mine{opacity:.9}
+@media (max-width:760px){.deckmark{display:none}}
+
+/* ============ controls ============ */
+.bar{
+  flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.6vw,18px);
+  padding:clamp(8px,1.2vh,16px) 14px calc(clamp(8px,1.2vh,16px) + env(safe-area-inset-bottom));
+  border-top:1px solid rgba(201,162,39,.16);
+  background:linear-gradient(180deg,rgba(7,11,20,0),rgba(7,11,20,.85));
+}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;font-family:'Cairo',sans-serif;font-weight:800;
+  font-size:clamp(12px,1.05vw,15px);color:#F0DFB4;background:rgba(255,255,255,.04);
+  border:1px solid rgba(185,139,62,.55);border-radius:999px;
+  padding:clamp(8px,.95vh,11px) clamp(14px,1.6vw,22px);cursor:pointer;transition:.18s;
+}
+.btn:hover:not(:disabled){background:rgba(185,139,62,.16);border-color:#C79A45}
+.btn:disabled{opacity:.30;cursor:default}
+.btn svg{width:15px;height:15px}
+.count{font-weight:800;font-size:clamp(12px,1.05vw,15px);color:#C79A45;min-width:78px;text-align:center}
+.dots{display:flex;gap:6px;align-items:center;justify-content:center;padding:0 4px}
+.dots button{width:7px;height:7px;border-radius:50%;border:0;padding:0;cursor:pointer;background:rgba(201,162,39,.30);transition:.2s}
+.dots button.on{background:#C9A227;transform:scale(1.28)}
+
+@media (min-width:1000px){
+  .slide-inner{max-width:1160px}
+  .panel{padding:clamp(26px,3.6vh,46px) clamp(26px,3.4vw,56px)}
+  .lead{font-size:19.5px;line-height:2.1}
+  p.body{font-size:16.8px;line-height:2.15}
+  .shead h2{font-size:33px}
+  .bcard{font-size:14.5px;min-height:112px}
+  .bcard b{font-size:17px}
+  .stat b{font-size:34px}
+  .stat span{font-size:12.4px}
+  .axis b{font-size:18px}
+  .axis span{font-size:11.8px}
+  .links a{font-size:12.6px;padding:7px 15px}
+  .infocard .iv{font-size:15.5px}
+  .org-banner{max-height:26vh}
+}
+@media (max-width:760px){
+  .two-col{grid-template-columns:1fr;gap:12px}
+  .cards2{grid-template-columns:1fr}
+  .bcard{min-height:0}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .axes{grid-template-columns:1fr}
+  .dots{display:none}
+  .panel{border-radius:16px}
+  .cover-cards{grid-template-columns:1fr;gap:8px;flex:0 0 auto}
+  .cover .slide-inner{justify-content:space-between;gap:10px}
+  .cover .pcard{height:auto;min-height:0}
+  .cover .pcard .ph{flex:0 0 auto;min-height:0}
+  .cover .pcard.portrait{flex-direction:row;align-items:stretch}
+  .cover .pcard.portrait .ph{flex:0 0 36%;min-height:132px}
+  .cover .pcard.portrait figcaption{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;text-align:right;padding:8px 12px}
+  .cover .pcard.wide .ph{aspect-ratio:2.26/1}
+  .cover .pcard .only-narrow{display:none}
+  .cover-title{font-size:clamp(20px,6.1vw,27px);max-width:26ch}
+  .cover-sub{font-size:clamp(10px,2.9vw,12.5px);line-height:1.75;margin-top:6px}
+  .cover-foot{font-size:9.5px;gap:7px}
+  .cover .pcard figcaption{padding:7px 8px 10px}
+  .cover .pcard b{font-size:12.5px}
+  .cover .pcard span{font-size:8.8px;line-height:1.65}
+  .org-banner{max-height:18vh}
+}
+@media (max-width:420px){
+  .pcard span em{display:none}
+}
+@media (prefers-reduced-motion:reduce){.slide.is-active{animation:none}}
+</style>
+</head>
+<body>
+<div class="deck on-cover" id="deck">
+  <div class="deckmark" aria-hidden="true">
+    <div class="dm-org"><img src="serag-logo.png" alt=""><span>Refugee Alliance International</span></div>
+    <span class="brandmark sm gold dm-mine">مرسي الجزار</span>
+  </div>
+  <div class="stage" id="stage">
+
+    <!-- ============ 1 · الغلاف ============ -->
+    <section class="slide cover is-active" aria-label="الغلاف">
+      <div class="slide-inner">
+        <div class="cover-top">
+          <div class="orgmark">
+            <img src="serag-logo.png" alt="شعار مؤسسة تحالف اللاجئين العالمي">
+            <div>
+              <span>Refugee Alliance International</span>
+              <small>مؤسسة تحالف اللاجئين العالمي</small>
+            </div>
+          </div>
+          <div class="mymark">
+            <span class="brandmark lg gold">مرسي الجزار</span>
+            <span class="bm-rule"></span>
+          </div>
+        </div>
+
+        <div class="cover-head">
+          <div class="kicker" style="justify-content:center;display:flex">عرض تقديمي</div>
+          <h1 class="cover-title gold">نحو آفاق أوسع لدعم الأشقاء الفلسطينيين</h1>
+          <p class="cover-sub">بدعوة كريمة من أ. سراج مطر — مرسي الجزار يشارك في فعالية «تحالف اللاجئين العالمي» لتعزيز الشراكة الطبية والإنسانية</p>
+        </div>
+
+        <div class="cover-cards">
+          <figure class="pcard portrait">
+            <div class="ph"><img src="serag-portrait.jpg" alt="أ. سراج مطر — مدير البرامج في مصر وغزة بمؤسسة تحالف اللاجئين العالمي"></div>
+            <figcaption>
+              <b>أ. سراج مطر</b>
+              <span>مدير البرامج في مصر وغزة بمؤسسة تحالف اللاجئين العالمي
+                <em class="lat">Director of Programs in Egypt &amp; Gaza</em>
+              </span>
+            </figcaption>
+          </figure>
+          <figure class="pcard wide">
+            <div class="ph">
+              <img class="only-wide" src="news-banner.jpg" alt="مؤسسة تحالف اللاجئين العالمي — الدعم الطبي وتعليم الأطفال والتنمية المستدامة">
+              <span class="only-narrow"><img src="serag-logo.png" alt="شعار مؤسسة تحالف اللاجئين العالمي"></span>
+            </div>
+            <figcaption>
+              <b>مؤسسة تحالف اللاجئين العالمي</b>
+              <span>منظمة أمريكية غير ربحية <bdi class="lat">501(c)(3)</bdi> في راندولف بنيويورك — الدعم الطبي، وتعليم الأطفال، والتنمية المستدامة
+                <em>Refugee Alliance International</em>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="cover-foot">
+          <span>الخميس ١٠ ديسمبر ٢٠٢٦</span><span class="dot"></span>
+          <span><bdi class="lat">VeryNile HQ</bdi> — البحر الأعظم، مقابل معمل المختبر</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2 · الدعوة ============ -->
+    <section class="slide" aria-label="الدعوة">
+      <div class="slide-inner panel">
+        <div class="shead">
+          <div class="kicker">الدعوة</div>
+          <h2 class="gold">بدعوة كريمة من الأستاذ سراج مطر</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="sbody two-col" style="align-items:start">
+          <p class="lead">بدعوة كريمة من الأستاذ سراج مطر، مدير البرامج في مصر وغزة <span class="lat">(Director of Programs in Egypt &amp; Gaza)</span> بمؤسسة تحالف اللاجئين العالمي <span class="lat">(Refugee Alliance International)</span>، يشارك الأستاذ مرسي الجزار، خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية والحاصل على ماجستير إدارة الأعمال <span class="lat">(MBA)</span>، في فعالية المؤسسة المقررة الخميس ١٠ ديسمبر ٢٠٢٦، في إطار دعم أواصر التعاون المشترك وتبادل الخبرات.</p>
+          <div class="infocard">
+            <div class="irow"><span class="ik">التاريخ</span><span class="iv">الخميس ١٠ ديسمبر ٢٠٢٦</span></div>
+            <div class="irow"><span class="ik">الوقت</span><span class="iv">من ٢:٠٠ ظهراً إلى ٦:٠٠ مساءً</span></div>
+            <div class="irow"><span class="ik">المكان</span><span class="iv"><bdi class="lat">VeryNile HQ</bdi><em>البحر الأعظم، مقابل معمل المختبر</em></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3 · سياق التعاون ============ -->
+    <section class="slide" aria-label="سياق التعاون">
+      <div class="slide-inner panel">
+        <div class="shead">
+          <div class="kicker">سياق التعاون</div>
+          <h2 class="gold">ليست المشاركة الأولى</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="sbody two-col">
+          <div>
+            <p class="body">ولا تُعد هذه المشاركة الأولى من نوعها؛ إذ سبقها خلال العام الماضي تعاون مثمر بين الجانبين أُثر عن تقديم الرعاية الطبية وعلاج العديد من المرضى والمصابين الفلسطينيين النازحين إلى مصر جراء الحرب على غزة منذ السابع من أكتوبر، وذلك في مختلف التخصصات الطبية بالتنسيق مع نخبة من الاستشاريين والمستشفيات ومراكز الأشعة ومعامل التحاليل.</p>
+            <p class="body">ويأتي إلقاء المقرر استكمالاً لهذه المسيرة الإنسانية المشتركة لمد يد العون للأشقاء الفلسطينيين دائماً وأبداً، مع خالص الأمنيات للجميع بموفور الصحة والعافية.</p>
+          </div>
+          <figure class="shot">
+            <img src="serag-with-morsy.jpg" alt="أ. مرسي الجزار وأ. سراج مطر">
+            <figcaption>أ. مرسي الجزار وأ. سراج مطر — فعالية تحالف اللاجئين العالمي</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4 · المبادرات ============ -->
+    <section class="slide" aria-label="مبادرات المؤسسة">
+      <div class="slide-inner panel">
+        <div class="shead">
+          <div class="kicker">مبادرات المؤسسة</div>
+          <h2 class="gold">جهود تتقاطع مع مبادرات المؤسسة</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="sbody">
+          <p class="body">وتتقاطع هذه الجهود بوضوح مع أبرز المبادرات الإنسانية والطبية التي تقودها مؤسسة تحالف اللاجئين العالمي، ومنها:</p>
+          <div class="cards2">
+            <div class="bcard"><b><span class="n">١</span>المناصرة والدعم الطبي</b>حملات المناصرة والدعم الطبي للمُخيّمين طبيباً في غزة.</div>
+            <div class="bcard"><b><span class="n">٢</span>العلاج بالفن</b>العلاج بالفن للمُخيّمين طبيباً.</div>
+            <div class="bcard"><b><span class="n">٣</span>قوافل المساعدات</b>دعم غزة عبر قوافل المساعدات.</div>
+            <div class="bcard"><b><span class="n">٤</span>برامج مجتمعية وتنموية</b>برامج تعليمية ورياضية وشتوية ورمضانية للاجئين والنازحين من الصدمات في الشرق الأوسط، مثل مبادرات محمد عايدة.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5 · الخبرة ============ -->
+    <section class="slide" aria-label="الخبرة">
+      <div class="slide-inner panel">
+        <div class="shead">
+          <div class="kicker">الخبرة</div>
+          <h2 class="gold">خبرة تمتد لأكثر من ١٥ عاماً</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="sbody">
+          <div class="stats">
+            <div class="stat"><b class="gold">+١٥</b><span>عاماً في الرعاية الصحية وإدارة الأزمات</span></div>
+            <div class="stat"><b class="gold">+١٥٬٠٠٠</b><span>كادر مدرَّب في القطاع الصحي</span></div>
+            <div class="stat"><b class="gold">دولي</b><span>دعم نفسي اجتماعي معتمد دولياً</span></div>
+          </div>
+          <p class="body">وتستند هذه المشاركة إلى خبرة تمتد لأكثر من ١٥ عاماً في الرعاية الصحية وإدارة الأزمات والاستغاثات الطبية والدعم النفسي الاجتماعي المعتمد دولياً، فضلاً عن التنسيق المؤسسي بين الجهات الطبية وتدريب أكثر من ١٥٬٠٠٠ كادر في القطاع الصحي.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6 · عن المؤسسة ============ -->
+    <section class="slide" aria-label="عن المؤسسة">
+      <div class="slide-inner panel">
+        <div class="shead orgh" style="display:flex;align-items:center;gap:clamp(10px,1.4vw,18px);flex-wrap:wrap">
+          <img src="serag-logo.png" alt="شعار مؤسسة تحالف اللاجئين العالمي" style="width:clamp(38px,3.6vw,58px);height:auto;display:block;border-radius:10px;box-shadow:0 8px 22px rgba(0,0,0,.5)">
+          <div>
+            <div class="kicker" style="letter-spacing:2px">عن المؤسسة</div>
+            <h2 class="gold" style="font-size:clamp(18px,2.1vw,28px)">مؤسسة تحالف اللاجئين العالمي</h2>
+            <div style="font-size:clamp(9px,.8vw,11px);letter-spacing:2.2px;color:#8E9A85;font-weight:700;margin-top:2px">REFUGEE ALLIANCE INTERNATIONAL</div>
+          </div>
+        </div>
+        <div class="rule"></div>
+        <div class="sbody">
+          <p class="body">مؤسسة تحالف اللاجئين العالمي <span class="lat">(Refugee Alliance International)</span> منظمة أمريكية غير ربحية بصفة <bdi class="lat">501(c)(3)</bdi>، رقمها الضريبي <bdi class="lat">EIN 92-1329656</bdi>، ومقرها في راندولف بولاية نيويورك، وتعمل في ثلاثة محاور رئيسية بهدف تمكين اللاجئين والنازحين من الصدمات في الشرق الأوسط لبناء مستقبل آمن ومستدام.</p>
+          <div class="axes">
+            <div class="axis"><b>الدعم الطبي</b><span>الرعاية والعلاج والدعم للمرضى والمصابين</span></div>
+            <div class="axis"><b>تعليم الأطفال</b><span>برامج تعليمية للاجئين والنازحين</span></div>
+            <div class="axis"><b>التنمية المستدامة</b><span>برامج مجتمعية وتنموية ورياضية وشتوية ورمضانية</span></div>
+          </div>
+          <div class="links">
+            <a href="https://refugee-alliance.org/" target="_blank" rel="noopener noreferrer"><span class="lat">refugee-alliance.org</span></a>
+            <a href="https://refugee-alliance.org/team" target="_blank" rel="noopener noreferrer"><span class="lat">refugee-alliance.org/team</span></a>
+            <a href="https://refugee-alliance.org/donation" target="_blank" rel="noopener noreferrer"><span class="lat">refugee-alliance.org/donation</span></a>
+            <a href="mailto:info@refugee-alliance.org"><span class="lat">info@refugee-alliance.org</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7 · الخاتمة ============ -->
+    <section class="slide close" aria-label="الخاتمة">
+      <div class="slide-inner">
+        <h2 class="close-title gold">نحو آفاق أوسع لدعم الأشقاء الفلسطينيين</h2>
+        <span class="close-rule"></span>
+        <p class="close-sub">مد يد العون للأشقاء الفلسطينيين دائماً وأبداً، مع خالص الأمنيات للجميع بموفور الصحة والعافية.</p>
+        <div class="sign">
+          <span class="brandmark lg gold">مرسي الجزار</span>
+          <span class="vrule"></span>
+          <div class="org">
+            <img src="serag-logo.png" alt="شعار مؤسسة تحالف اللاجئين العالمي">
+            <span class="lat">Refugee Alliance International</span>
+          </div>
+        </div>
+        <div class="sig-role">خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية — ماجستير إدارة الأعمال</div>
+        <a class="backlink" href="index.html#news">← العودة إلى الصفحة</a>
+      </div>
+    </section>
+
+  </div>
+
+  <nav class="bar" aria-label="التحكم في العرض">
+    <button class="btn" type="button" id="prev" aria-label="السابق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      السابقة
+    </button>
+    <span class="count" id="count" aria-live="polite">١ / ٧</span>
+    <div class="dots" id="dots"></div>
+    <button class="btn" type="button" id="next" aria-label="التالي">
+      التالية
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+  </nav>
+</div>
+
+<script>
+(function(){
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var prev = document.getElementById('prev');
+  var next = document.getElementById('next');
+  var count = document.getElementById('count');
+  var dotsBox = document.getElementById('dots');
+  var i = 0;
+  function ar(n){ return String(n).replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  slides.forEach(function(s, k){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'الشريحة ' + ar(k + 1));
+    b.addEventListener('click', function(){ show(k); });
+    dotsBox.appendChild(b);
+  });
+  var dots = Array.prototype.slice.call(dotsBox.children);
+  function show(n){
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach(function(s, k){ s.classList.toggle('is-active', k === i); if (k === i) s.scrollTop = 0; });
+    dots.forEach(function(d, k){ d.classList.toggle('on', k === i); });
+    count.textContent = ar(i + 1) + ' / ' + ar(slides.length);
+    prev.disabled = (i === 0);
+    next.disabled = (i === slides.length - 1);
+    document.getElementById('deck').classList.toggle('on-cover', i === 0);
+    if (history.replaceState) history.replaceState(null, '', '#' + (i + 1));
+  }
+  prev.addEventListener('click', function(){ show(i - 1); });
+  next.addEventListener('click', function(){ show(i + 1); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight') { show(i - 1); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft') { show(i + 1); e.preventDefault(); }
+    else if (e.key === 'Home') { show(0); }
+    else if (e.key === 'End') { show(slides.length - 1); }
+  });
+  var x0 = null, y0 = null;
+  document.addEventListener('touchstart', function(e){
+    if (!e.touches || e.touches.length !== 1) return;
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+  }, {passive:true});
+  document.addEventListener('touchend', function(e){
+    if (x0 === null) return;
+    var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
+    x0 = null;
+    if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    if (dx > 0) show(i - 1); else show(i + 1);
+  }, {passive:true});
+  var start = parseInt((location.hash || '').replace('#',''), 10);
+  show(isNaN(start) ? 0 : start - 1);
+})();
+</script>
+</body>
+</html>
