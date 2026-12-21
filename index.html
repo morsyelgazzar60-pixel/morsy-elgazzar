@@ -6773,5 +6773,120 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   color:#A9B8C6 !important; font-family:'Cairo',sans-serif !important; font-weight:600 !important;
 }
 </style>
+
+<style>
+/* ===== testimonials: one-per-screen viewer ===== */
+#testimonials .sec-sub{display:none !important}
+#testimonials .tv-wrap{position:relative; margin-top:8px}
+#testimonials .tv-track{
+  display:grid !important;
+  grid-template-columns:1fr !important;
+  gap:0 !important;
+  position:relative;
+  align-items:stretch;
+  min-height:420px;
+}
+#testimonials .tv-track .testi-card{
+  grid-area:1 / 1;
+  display:none;
+  min-height:0 !important;
+  margin:0 !important;
+}
+#testimonials .tv-track .tv-slide{grid-area:1 / 1; display:none; margin:0 !important}
+#testimonials .tv-track .tv-slide.is-active{display:block !important; animation:tvFade .34s ease both}
+#testimonials .tv-track .tv-slide .testi-hero{margin:0 !important; padding:18px 18px 16px !important; border-radius:22px}
+#testimonials .tv-track .tv-slide .testi-hero img{max-height:52vh; width:auto; max-width:100%; margin:0 auto; border-radius:12px}
+#testimonials .tv-track .tv-slide .testi-hero-cap{margin-top:14px !important; gap:6px !important}
+#testimonials .tv-track .testi-card.is-active{
+  display:flex !important;
+  flex-direction:column;
+  animation:tvFade .34s ease both;
+}
+@keyframes tvFade{from{opacity:0; transform:translateY(10px)}to{opacity:1; transform:none}}
+#testimonials .tv-bar{
+  display:flex; align-items:center; justify-content:center; gap:14px;
+  margin:22px auto 0; flex-wrap:wrap;
+}
+#testimonials .tv-btn{
+  display:inline-flex; align-items:center; gap:8px;
+  font-family:'Cairo',sans-serif; font-weight:800; font-size:15px;
+  color:#F0DFB4; background:rgba(255,255,255,.04);
+  border:1px solid rgba(185,139,62,.55); border-radius:999px;
+  padding:11px 22px; cursor:pointer; transition:.18s;
+}
+#testimonials .tv-btn:hover:not(:disabled){background:rgba(185,139,62,.16); border-color:#C79A45}
+#testimonials .tv-btn:disabled{opacity:.32; cursor:default}
+#testimonials .tv-count{
+  font-family:'Cairo',sans-serif; font-weight:800; font-size:15px;
+  color:#C79A45; min-width:86px; text-align:center; letter-spacing:.02em;
+}
+@media (max-width:640px){
+  #testimonials .tv-track{min-height:320px}
+  #testimonials .tv-btn{font-size:14px; padding:10px 16px}
+  #testimonials .tv-count{min-width:70px}
+}
+</style>
+
+<script>
+(function(){
+  var grid = document.querySelector('#testimonials .testi-grid');
+  if(!grid) return;
+  grid.classList.add('tv-track');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.testi-card'));
+  if(!cards.length) return;
+  var slides = [];
+  var hero = document.querySelector('#testimonials .testi-hero');
+  if(hero){
+    var hd = document.createElement('div');
+    hd.className = 'tv-slide';
+    hero.parentNode.insertBefore(hd, hero);
+    hd.appendChild(hero);
+    grid.appendChild(hd);
+    slides.push(hd);
+  }
+  slides = slides.concat(cards);
+  var wrap = document.createElement('div');
+  wrap.className = 'tv-wrap';
+  grid.parentNode.insertBefore(wrap, grid);
+  wrap.appendChild(grid);
+  var bar = document.createElement('div');
+  bar.className = 'tv-bar';
+  bar.innerHTML = '<button type="button" class="tv-btn tv-prev" aria-label="الشهادة السابقة">السابقة</button>' +
+                  '<span class="tv-count" aria-live="polite"></span>' +
+                  '<button type="button" class="tv-btn tv-next" aria-label="الشهادة التالية">التالية</button>';
+  wrap.appendChild(bar);
+  var prev = bar.querySelector('.tv-prev'), next = bar.querySelector('.tv-next'), count = bar.querySelector('.tv-count');
+  var i = 0;
+  function ar(n){ return String(n).replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function show(n){
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach(function(c, k){ c.classList.toggle('is-active', k === i); });
+    count.textContent = ar(i + 1) + ' / ' + ar(slides.length);
+    prev.disabled = (i === 0);
+    next.disabled = (i === slides.length - 1);
+  }
+  prev.addEventListener('click', function(){ if(i > 0) show(i - 1); });
+  next.addEventListener('click', function(){ if(i < slides.length - 1) show(i + 1); });
+  document.addEventListener('keydown', function(e){
+    var r = wrap.getBoundingClientRect();
+    if(r.bottom < 0 || r.top > (window.innerHeight || 0)) return;   // only when the viewer is on screen
+    if(e.key === 'ArrowRight'){ if(i > 0){ show(i - 1); e.preventDefault(); } }
+    else if(e.key === 'ArrowLeft'){ if(i < cards.length - 1){ show(i + 1); e.preventDefault(); } }
+  });
+  var x0 = null, y0 = null;
+  wrap.addEventListener('touchstart', function(e){
+    if(!e.touches || e.touches.length !== 1) return;
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+  }, {passive:true});
+  wrap.addEventListener('touchend', function(e){
+    if(x0 === null) return;
+    var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
+    x0 = null;
+    if(Math.abs(dx) < 45 || Math.abs(dy) > Math.abs(dx)) return;
+    if(dx > 0){ if(i > 0) show(i - 1); } else { if(i < slides.length - 1) show(i + 1); }
+  }, {passive:true});
+  show(0);
+})();
+</script>
 </body>
 </html>
