@@ -142,19 +142,47 @@
     .step h3{font-size:17px;}
     .step p{font-size:14.5px;}
   }
-</style>
-</head>
-<body>
 
-<header class="top">
-  <a class="brand" href="index.html" aria-label="مرسي الجزار — الصفحة الرئيسية">
-    <span class="dot" aria-hidden="true"></span>
-    <span class="nm">مرسي الجزار</span>
-  </a>
-  <a class="back" href="index.html">الصفحة الرئيسية</a>
-</header>
+  /* ---------- v2 additions ---------- */
+  .dateline{margin:9px 0 0; font-family:'Cairo',sans-serif; font-weight:800; font-size:12px;
+    letter-spacing:1.4px; color:#EBD9AE; text-shadow:0 2px 12px rgba(0,0,0,.95);}
+  .band{padding:28px 0 34px; border-top:1px solid var(--line-soft);}
+  .band.alt{background:radial-gradient(100% 60% at 50% 0%, rgba(201,162,39,.08) 0%, rgba(201,162,39,0) 62%);}
+  .lead{margin:10px 0 0; font-size:14px; line-height:1.85; color:var(--muted); text-align:center;}
+  .bullets{list-style:none; margin:16px 0 0; padding:0; display:grid; gap:9px;}
+  .bullets li{position:relative; padding-inline-start:20px; font-size:14px; line-height:1.8; color:var(--muted);}
+  .bullets li::before{content:""; position:absolute; inset-inline-start:2px; top:11px; width:7px; height:7px;
+    border-radius:50%; background:linear-gradient(180deg,#F0DFB4,#C9A227);}
+  .bullets b{color:var(--cream); font-weight:800;}
+  .chips{display:flex; flex-wrap:wrap; gap:7px; margin:14px 0 0; padding:0; list-style:none;}
+  .chips li{font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px; color:var(--cream);
+    padding:6px 11px; border-radius:999px; border:1px solid var(--line); background:rgba(233,214,170,.05);}
+  .blk{margin:11px 0 0; padding:13px 14px; border-radius:15px; border:1px solid var(--line-soft);
+    background:linear-gradient(180deg,rgba(233,214,170,.045),rgba(233,214,170,.012));}
+  .blk h3{margin:0; font-family:'Cairo',sans-serif; font-weight:800; font-size:14.5px; color:var(--gold);}
+  .blk p{margin:5px 0 0; font-size:13.5px; line-height:1.85; color:var(--muted);}
+  .note{margin:14px 0 0; padding:11px 13px; border-radius:12px; border:1px solid var(--line-soft);
+    border-inline-start:3px solid var(--gold-2); background:rgba(201,162,39,.05);
+    font-size:12.8px; line-height:1.85; color:var(--muted);}
+  .note b{color:var(--cream);}
+  details.acc{margin:9px 0 0; border:1px solid var(--line-soft); border-radius:13px;
+    background:rgba(233,214,170,.03); padding:0 13px;}
+  details.acc summary{cursor:pointer; list-style:none; padding:12px 0; font-family:'Cairo',sans-serif;
+    font-weight:800; font-size:14px; color:var(--cream);}
+  details.acc summary::-webkit-details-marker{display:none;}
+  details.acc summary::after{content:"+"; float:left; color:var(--gold); font-weight:900;}
+  details.acc[open] summary::after{content:"-";}
+  details.acc p{margin:0 0 12px; font-size:13.5px; line-height:1.85; color:var(--muted);}
+  .links{margin:12px 0 0; padding:0; list-style:none; display:grid; gap:9px;}
+  .links li{font-size:12.5px; line-height:1.7; color:var(--muted);}
+  .links a{color:var(--gold); text-decoration:none; word-break:break-all;}
+  .links span{color:var(--dim);}
+  .cta2{display:grid; gap:9px; margin:16px 0 0;}
+  .cta2 a{display:flex; align-items:center; justify-content:space-between; gap:10px; text-decoration:none;
+    padding:12px 14px; border-radius:13px; border:1px solid var(--line); background:rgba(233,214,170,.05);
+    font-family:'Cairo',sans-serif; font-weight:800; font-size:14px; color:var(--cream);}
+  .cta2 a small{font-weight:700; font-size:11.5px; color:var(--dim);}
 
-<!-- ============ الشاشة الأولى: الغلاف ============ -->
 <style>
 .cover.m2{--wm:#F5F1E8; position:relative; height:calc(100dvh - 52px); min-height:620px; overflow:hidden; container-type:inline-size;
   display:flex; flex-direction:column; background:#070A14; isolation:isolate;
@@ -221,6 +249,19 @@
 .m2-frame{position:absolute; inset:8px; border:1px solid rgba(201,162,39,.34); border-radius:14px;
   pointer-events:none; z-index:9;}
 </style>
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="مرسي الجزار — الصفحة الرئيسية">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="nm">مرسي الجزار</span>
+  </a>
+  <a class="back" href="index.html">الصفحة الرئيسية</a>
+</header>
+
+<!-- ============ الشاشة الأولى: الغلاف ============ -->
 <section class="cover m2" id="screen1">
   <div class="m2-split">
     <div class="m2-panel">
@@ -248,39 +289,40 @@
 
 <div class="ribbon" aria-hidden="true"></div>
 
-<!-- ============ الشاشة الثانية ============ -->
+<!-- ============ الشاشة الثانية: خطوات التسجيل ============ -->
 <section class="screen2" id="screen2">
   <div class="wrap">
     <p class="s2-kick">خطوات التسجيل</p>
-    <h2>فتحت وزارة الصحة باب التسجيل الإلكتروني</h2>
+    <h2>التسجيل على منصة «سلامتك» في ٤ خطوات</h2>
+    <p class="lead">التسجيل مفتوح للمنشآت من يوم البيان، وبيتم أونلاين بالكامل.</p>
 
     <ol class="steps">
       <li class="step">
         <span class="num" aria-hidden="true">١</span>
         <div>
-          <h3>المنشأة تسجل وتعلن أسعارها مخفضة</h3>
-          <p>بحد أدنى ١٠٪ على أقل قائمة أسعار معتمدة عندها.</p>
+          <h3>البيانات الأساسية</h3>
+          <p>اسم الجهة كما هو مكتوب في الترخيص، نوع الجهة (حكومي أو خاص)، التصنيف والتخصص، اسم المالك وتليفونه، تليفون الجهة، البريد الإلكتروني، المحافظة، والعنوان.</p>
         </div>
       </li>
       <li class="step">
         <span class="num" aria-hidden="true">٢</span>
         <div>
-          <h3>المواطن يشوف السعر قبل ما يتحرك</h3>
-          <p>ويختار من الخدمات والباقات المعروضة.</p>
+          <h3>بيانات الترخيص</h3>
+          <p>نوع الترخيص (دائم أو مؤقت)، النقابة، رقم البطاقة الضريبية، والسجل التجاري. بعض أنواع الجهات ترخيصها ساري مدى الحياة فمش مطلوب إدخال بيانات الترخيص.</p>
         </div>
       </li>
       <li class="step">
         <span class="num" aria-hidden="true">٣</span>
         <div>
-          <h3>الوزارة توزّع الطلبات</h3>
-          <p>على الجهات المشاركة المسجلة على المنصة.</p>
+          <h3>بيانات المدير المسؤول</h3>
+          <p>بيانات المدير المسؤول عن المنشأة.</p>
         </div>
       </li>
       <li class="step">
         <span class="num" aria-hidden="true">٤</span>
         <div>
-          <h3>المنظومة للمواطنين خلال ٢٠٢٧</h3>
-          <p>واللي سجل بدري يظهر من أول يوم.</p>
+          <h3>مراجعة وإرسال الطلب</h3>
+          <p>لا يمكن تعديل الطلب بعد إرساله. احتفظ بكود الطلب (يبدأ بـ HIO) للاستعلام عن حالته.</p>
         </div>
       </li>
     </ol>
@@ -290,11 +332,125 @@
       <p class="cta-url"><a href="https://salamtak.mohp.gov.eg" target="_blank" rel="noopener noreferrer">salamtak.mohp.gov.eg</a></p>
     </div>
 
-    <div class="meta">
-      <b>للاستفسار:</b> <span class="tel" dir="ltr">٠٢٢٢٧٦٨٩١٠</span>
+    <div class="note"><b>بعد الموافقة:</b> بتستلم بيانات دخول «الجهات المتعاقدة»، ومنها تضيف الفروع والأسعار وترفع المستندات المطلوبة.</div>
+  </div>
+</section>
+
+<!-- ============ الخبر في سطور ============ -->
+<section class="band alt" id="news">
+  <div class="wrap">
+    <p class="s2-kick">الخبر</p>
+    <h2>«سلامتك» في ٥ سطور</h2>
+    <ul class="bullets">
+      <li><b>منظومة وزارة الصحة والسكان</b> لإتاحة خدمات القطاع الطبي الخاص بأسعار مخفضة ومعلنة لمن يعالج على نفقته.</li>
+      <li><b>مستقلة عن التأمين الصحي والعلاج على نفقة الدولة</b>، وليست بديلًا عنهما ولا تمس الحق فيهما.</li>
+      <li><b>التسجيل للمنشآت مفتوح الآن</b>، وإتاحة المنظومة للمواطنين خلال عام ٢٠٢٧.</li>
+      <li><b>كل جهة تحدد نسبة خصمها بنفسها</b>، وتُحسب على أساس أقل قائمة أسعار معتمدة لديها.</li>
+      <li><b>لا رسوم معلنة للتسجيل، ولا آخر موعد معلن</b>، والوزارة بتقول إن اللي يسجل بدري يظهر من أول يوم.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ مين يسجل ============ -->
+<section class="band" id="who">
+  <div class="wrap">
+    <p class="s2-kick">مين يسجل</p>
+    <h2>المنشآت اللي دعت الوزارة للتسجيل</h2>
+    <ul class="chips">
+      <li>المستشفيات</li><li>المراكز الطبية</li><li>العيادات</li><li>الصيدليات</li>
+      <li>المعامل</li><li>مراكز الأشعة</li><li>مستشفيات العلاج الاقتصادي</li>
+    </ul>
+    <div class="blk">
+      <h3>وتصنيفات إضافية موجودة على المنصة</h3>
+      <p>عيادة طبية خاصة · عيادات تخصصية · مركز طبي تخصصي · مركز تخصصي (أشعة) · مركز تخصصي (كلى) · مستشفى خاص · دار نقاهة · معمل تحاليل · صيدلية · محل بصريات · الأجهزة السمعية · الأطراف الصناعية والأجهزة التعويضية.</p>
+    </div>
+    <div class="note">تصنيفات زي دار النقاهة ومحل البصريات والأجهزة السمعية والأطراف الصناعية مش مذكورة في بيان الوزارة الصحفي، لكنها موجودة في نموذج التسجيل نفسه، فالتسجيل متاح لها.</div>
+  </div>
+</section>
+
+<!-- ============ الأوراق والبيانات ============ -->
+<section class="band alt" id="papers">
+  <div class="wrap">
+    <p class="s2-kick">التحضير</p>
+    <h2>الأوراق والبيانات اللي تجهزها قبل التسجيل</h2>
+    <div class="blk">
+      <h3>١ — بيانات المنشأة</h3>
+      <p>اسم الجهة كما في الترخيص، النوع، التصنيف، التخصص، المحافظة، العنوان، تليفون الجهة، تليفون المالك، البريد الإلكتروني.</p>
+    </div>
+    <div class="blk">
+      <h3>٢ — الترخيص والسجلات</h3>
+      <p>نوع الترخيص، النقابة التابع لها، رقم البطاقة الضريبية، السجل التجاري، وبيانات المدير المسؤول.</p>
+    </div>
+    <div class="blk">
+      <h3>٣ — الأسعار (بعد استلام بيانات الدخول)</h3>
+      <p>ملف بيانات الخدمات بصيغة Excel، وقائمتان للأسعار: قائمة ٢٠٢٧ لكل الخدمات بما فيها غير الطبية (التجميل والأسنان والعلاج الطبيعي وغيرها)، وقائمة أسعار التعامل مع الجهات المتعاقدة (النقابات والشركات).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ الأسعار والخصم ============ -->
+<section class="band" id="prices">
+  <div class="wrap">
+    <p class="s2-kick">الأسعار</p>
+    <h2>الخصم بيتحسب إزاي</h2>
+    <ul class="bullets">
+      <li>كل جهة تحدد نسبة الخصم المناسبة لها عند التسجيل.</li>
+      <li>الخصم يُحسب على <b>أقل قائمة أسعار معتمدة</b> عند المنشأة.</li>
+      <li>الأسعار المخفضة <b>معلنة</b> للمواطن قبل ما يتحرك، وبيختار من الخدمات والباقات.</li>
+      <li>مراجعة الأسعار مع المنظومة <b>سنويًا</b> لضمان استمرار الخدمة.</li>
+    </ul>
+    <div class="note"><b>الحد الأدنى ١٠٪:</b> ورد في خطاب الوزارة اللي نشرته «الوطن» يوم ١٩ ديسمبر، ومش منشور في البيان الرسمي، فبيتقال «بحسب خطاب الوزارة» لحد ما الوزارة تعلنه بنفسها.</div>
+    <div class="blk">
+      <h3>الصيدليات</h3>
+      <p>الخصم يشمل المستلزمات والأجهزة الطبية (قياس الضغط والسكر ومستلزمات الرعاية المنزلية) ومستحضرات التجميل والعناية والخدمات المدفوعة، ولا يسري على الأدوية المسعّرة جبريًا الملتزمة بأسعار هيئة الدواء المصرية.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ المنظومة للمواطن ============ -->
+<section class="band alt" id="citizen">
+  <div class="wrap">
+    <p class="s2-kick">للمواطن</p>
+    <h2>المنظومة هتوفر إيه في ٢٠٢٧</h2>
+    <ul class="bullets">
+      <li>خدمات وباقات بأسعار مخفضة ومعلنة تحت إشراف الوزارة.</li>
+      <li>توزيع الطلبات على الجهات المشاركة في كل المحافظات.</li>
+      <li>توثيق بيانات الأطباء (الأسماء والتخصصات والشهادات) ومراجعة تراخيص المنشآت.</li>
+      <li>الرعاية المنزلية والتطبيب عن بُعد وفق ضوابط منظمة.</li>
+      <li>ملف صحي موحد لكل مواطن، والطبيب يطلع عليه بموافقته، بما يقلل تكرار الفحوصات والتحاليل والأشعة.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ أسئلة شائعة ============ -->
+<section class="band" id="faq">
+  <div class="wrap">
+    <p class="s2-kick">أسئلة شائعة</p>
+    <h2>اللي بيتكرر على المنشآت</h2>
+    <details class="acc" open><summary>هل التسجيل إلزامي؟</summary><p>البيان الرسمي «دعوة» للتسجيل، ومفيش أي نص رسمي منشور بيقول إنه إلزامي.</p></details>
+    <details class="acc" open><summary>آخر ميعاد للتسجيل إمتى؟</summary><p>مفيش آخر موعد معلن. الوزارة بتقول إن التسجيل المبكر هو اللي يضمن إدراج الجهة وخدماتها قبل إتاحة المنظومة للمواطنين خلال ٢٠٢٧.</p></details>
+    <details class="acc" open><summary>في رسوم على التسجيل؟</summary><p>مفيش أي رسوم معلنة، ونموذج التسجيل على المنصة مفيهوش أي خطوة دفع.</p></details>
+    <details class="acc" open><summary>العيادة الصغيرة أو المعمل أو الصيدلية يسجلوا؟</summary><p>آه، التصنيفات على المنصة فيها عيادة طبية خاصة وعيادات تخصصية ومعمل تحاليل وصيدلية ومركز أشعة وغيرها.</p></details>
+    <details class="acc" open><summary>نسبة الخصم كام؟</summary><p>كل جهة تحددها بنفسها على أساس أقل قائمة أسعار معتمدة لديها. الحد الأدنى ١٠٪ ورد في خطاب الوزارة المنشور صحفيًا، ولسه الوزارة ما أعلنتوش في بيانها.</p></details>
+    <details class="acc" open><summary>هل «سلامتك» بديل التأمين الصحي؟</summary><p>لا. الوزارة أكدت إنها منظومة مستقلة عن التأمين الصحي والعلاج على نفقة الدولة، ومش بديل عنهما ولا تمس الحق فيهما.</p></details>
+    <details class="acc" open><summary>أعرف حالة طلبي إزاي؟</summary><p>بكود الطلب اللي ظهر لك بعد الإرسال، من صفحة «الاستعلام عن حالة طلب» على المنصة، أو بالخط الساخن ٠٢٢٢٧٦٨٩١٠.</p></details>
+  </div>
+</section>
+
+<!-- ============ قنوات التواصل ============ -->
+<section class="band alt" id="contact">
+  <div class="wrap">
+    <p class="s2-kick">قنوات رسمية</p>
+    <h2>التسجيل والاستفسار</h2>
+    <div class="cta2">
+      <a href="https://salamtak.mohp.gov.eg" target="_blank" rel="noopener noreferrer">التسجيل على المنصة <small>salamtak.mohp.gov.eg</small></a>
+      <a href="https://salamtak.mohp.gov.eg/ApplicationStatus.aspx" target="_blank" rel="noopener noreferrer">الاستعلام عن حالة طلب <small>ApplicationStatus</small></a>
+      <a href="https://salamtak.mohp.gov.eg/Login.aspx" target="_blank" rel="noopener noreferrer">دخول الجهات المتعاقدة <small>Login</small></a>
+      <a href="tel:0222768910">الخط الساخن <small dir="ltr">٠٢٢٢٧٦٨٩١٠</small></a>
+      <a href="mailto:info.salamtak@mohp.gov.eg">البريد الإلكتروني <small>info.salamtak@mohp.gov.eg</small></a>
     </div>
 
-    <div class="sign">
+    <div class="sign" style="margin-top:20px">
       <span class="lbl">للتواصل</span>
       <span class="nm">مرسي الجزار</span>
       <span class="role">خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية</span>
@@ -302,14 +458,30 @@
       <span class="tel" dir="ltr">٠١٠٢٨٣٢٢٠٠٢</span>
     </div>
 
-    <p class="src">المصدر: بيان وزارة الصحة والسكان — ١٩ ديسمبر ٢٠٢٦.</p>
+    <p class="src">المصادر: بيان وزارة الصحة والسكان — السبت ١٩ ديسمبر ٢٠٢٦، ونموذج التسجيل على منصة سلامتك، وخطاب الوزارة كما نشرته «الوطن» ١٩ ديسمبر ٢٠٢٦. آخر تحديث: ٢١ ديسمبر ٢٠٢٦.</p>
 
     <p class="foot"><a href="index.html">← رجوع إلى صفحة مرسي الجزار</a></p>
   </div>
 </section>
 
+<!-- ============ المصادر ============ -->
+<section class="band" id="sources">
+  <div class="wrap">
+    <p class="s2-kick">المصادر</p>
+    <h2>كل اللي نُشر — بالتواريخ واللينكات</h2>
+    <ul class="links">
+      <li><span>البيان الرسمي (١٩/١٢/٢٠٢٦):</span> <a href="https://www.youm7.com/story/2026/12/19/%C2%AB%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%C2%BB-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9/7661231" target="_blank" rel="noopener noreferrer">اليوم السابع</a> · <a href="https://www.almasryalyoum.com/news/details/4442647" target="_blank" rel="noopener noreferrer">المصري اليوم</a> · <a href="https://www.elbalad.news/7223322" target="_blank" rel="noopener noreferrer">صدى البلد</a> · <a href="https://www.alwafd.news/6029217" target="_blank" rel="noopener noreferrer">الوفد</a> · <a href="https://www.gomhuriaonline.com/5071179" target="_blank" rel="noopener noreferrer">الجمهورية</a></li>
+      <li><span>خطاب الوزارة وقائمتا الأسعار والخصم ١٠٪ (١٩/١٢/٢٠٢٦):</span> <a href="https://www.elwatannews.com/news/details/8420220" target="_blank" rel="noopener noreferrer">الوطن</a></li>
+      <li><span>منصة التسجيل الرسمية:</span> <a href="https://salamtak.mohp.gov.eg" target="_blank" rel="noopener noreferrer">salamtak.mohp.gov.eg</a></li>
+      <li><span>تعميم المديريات (٢١/١٢/٢٠٢٦):</span> <a href="https://www.almasryalyoum.com/news/details/4444330" target="_blank" rel="noopener noreferrer">صحة قنا — المصري اليوم</a></li>
+      <li><span>خلفية المشروع (١٤/١٢/٢٠٢٦):</span> <a href="https://www.shorouknews.com/news/view.aspx?cdate=14122026&amp;id=f1eae01d-f055-4ed3-ae70-05b7af7e9fa0" target="_blank" rel="noopener noreferrer">الشروق</a></li>
+      <li><span>أصل الاسم — الرعاية المنزلية (١٠/٦/٢٠٢٥):</span> <a href="https://www.newsroom.info/77970" target="_blank" rel="noopener noreferrer">مجلس الوزراء</a></li>
+    </ul>
+    <div class="note"><b>تنبيه:</b> الصفحة دي ملخص لمصادر رسمية ومنشورة، والملزم هو ما يصدر من وزارة الصحة والسكان ومن المنصة. حتى ٢١ ديسمبر ٢٠٢٦ مفيش إعلان رسمي بآخر موعد للتسجيل ولا برسوم.</div>
+  </div>
+</section>
+
 <script>
-  // زر «اضغط هنا» ينزل للشاشة التانية بهدوء (والرابط نفسه يعمل لو الجافاسكريبت مقفول)
   document.querySelectorAll('a[href^="#screen2"]').forEach(function(a){
     a.addEventListener('click', function(e){
       var t = document.getElementById('screen2');
