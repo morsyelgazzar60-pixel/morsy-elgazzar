@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>من كلماته — مرسي الجزار</title>
+<meta name="description" content="«من كلماته» — ست كلمات مختارة من صفحة أ. مرسي الجزار، خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية، في عرض يتنقل صفحة صفحة.">
+<meta name="theme-color" content="#07080A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;900&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#07080A; --navy:#0A1E29; --panel:#0d1013;
+    --gold:#B98B3E; --gold-l:#E4CB86; --ivory:#F5F1E8; --dim:#C9C1AE; --mute:#8E8878;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    margin:0; background:var(--bg); color:var(--ivory);
+    font-family:'Tajawal',sans-serif; line-height:1.7;
+    overflow:hidden; overscroll-behavior:none;
+    display:flex; flex-direction:column; height:100dvh;
+    -webkit-tap-highlight-color:transparent;
+  }
+  a{color:var(--gold-l);}
+
+  /* ---------- top bar ---------- */
+  .top{
+    flex:none; display:flex; align-items:center; justify-content:space-between; gap:12px;
+    padding:10px 16px; background:rgba(7,8,10,.96);
+    border-bottom:1px solid rgba(185,139,62,.30); position:relative; z-index:5;
+  }
+  .top .back{font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px; text-decoration:none; color:var(--gold-l); white-space:nowrap;}
+  .top .tt{font-family:'Aref Ruqaa',serif; font-size:16px; color:var(--gold-l); line-height:1;}
+  .top .cnt{font-family:'Cairo',sans-serif; font-weight:800; font-size:12px; color:#B9B2A2; min-width:58px; text-align:left; white-space:nowrap;}
+
+  /* ---------- stage ---------- */
+  .stage{
+    flex:1 1 auto; min-height:0; position:relative; overflow:hidden; touch-action:pan-y;
+    background:radial-gradient(72% 58% at 50% 50%, rgba(185,139,62,.10) 0%, rgba(10,30,41,.42) 58%, rgba(7,8,10,0) 100%);
+  }
+  .slide{
+    position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    padding:14px 14px 6px; opacity:0; pointer-events:none;
+    transition:opacity .38s ease, transform .38s cubic-bezier(.22,.61,.36,1);
+    will-change:opacity, transform;
+  }
+  .slide.is-active{opacity:1; transform:none !important; pointer-events:auto; z-index:2;}
+
+  /* ---------- cover ---------- */
+  .cover{background:
+      radial-gradient(120% 78% at 50% 34%, rgba(185,139,62,.16) 0%, rgba(10,30,41,.55) 46%, rgba(7,8,10,0) 76%),
+      linear-gradient(180deg,#07080A 0%, #0A1E29 52%, #07080A 100%);}
+  .cover::before{
+    content:""; position:absolute; inset:0;
+    background:repeating-linear-gradient(90deg, rgba(255,255,255,.022) 0 1px, transparent 1px 64px);
+    pointer-events:none;
+  }
+  .frame{position:absolute; inset:12px; border:1px solid rgba(185,139,62,.42); pointer-events:none;}
+  .frame::after{content:""; position:absolute; inset:7px; border:1px solid rgba(185,139,62,.16);}
+  .cover-in{
+    position:relative; z-index:2; text-align:center; max-width:720px; width:100%;
+    padding:22px 18px; display:flex; flex-direction:column; align-items:center;
+    max-height:100%; overflow-y:auto;
+  }
+  .kick{
+    font-family:'Cairo',sans-serif; font-weight:800; font-size:11.5px; letter-spacing:4px;
+    color:var(--gold); margin:0 0 12px; text-transform:none;
+  }
+  .title{
+    font-family:'Aref Ruqaa',serif; font-weight:700; margin:0;
+    font-size:clamp(46px,12.5vw,116px); line-height:1.12; color:var(--gold-l);
+    text-shadow:0 2px 40px rgba(185,139,62,.28);
+  }
+  .orn{display:flex; align-items:center; gap:10px; margin:14px 0 6px;}
+  .orn span{display:block; width:clamp(38px,12vw,76px); height:1px; background:linear-gradient(90deg,transparent,rgba(185,139,62,.85));}
+  .orn span:last-child{background:linear-gradient(90deg,rgba(185,139,62,.85),transparent);}
+  .orn i{width:7px; height:7px; background:var(--gold); transform:rotate(45deg); display:block; box-shadow:0 0 0 3px rgba(185,139,62,.14);}
+  .who{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(20px,5.2vw,30px); color:var(--ivory); margin:6px 0 2px; line-height:1.5;}
+  .role{font-family:'Cairo',sans-serif; font-weight:600; font-size:clamp(11.5px,3.1vw,14px); color:var(--dim); margin:0; max-width:30ch;}
+  .mba{font-family:'Cairo',sans-serif; font-weight:700; font-size:clamp(10.5px,2.8vw,12px); color:var(--mute); letter-spacing:.4px; margin:4px 0 0;}
+  .start{
+    margin-top:22px; font-family:'Cairo',sans-serif; font-weight:800; font-size:13.5px; letter-spacing:.4px;
+    color:var(--gold-l); background:transparent; border:1px solid rgba(185,139,62,.75);
+    padding:10px 26px; border-radius:999px; cursor:pointer; transition:background .2s, color .2s, border-color .2s;
+  }
+  .start:hover,.start:focus-visible{background:var(--gold); color:#100B04; border-color:var(--gold); outline:none;}
+  .hint{margin:12px 0 0; font-family:'Cairo',sans-serif; font-size:11.5px; color:#7E7969;}
+  .cover-foot{
+    margin-top:18px; font-family:'Cairo',sans-serif; font-size:11px; letter-spacing:1.6px; color:#6E6A5C;
+  }
+
+  /* ---------- quote card ---------- */
+  .card{
+    --matroom:84px;
+    margin:0 auto; width:min(100%,520px); max-height:100%;
+    display:flex; flex-direction:column; background:var(--panel);
+    border:1px solid rgba(185,139,62,.34); padding:9px 9px 0;
+    box-shadow:0 34px 70px -46px rgba(0,0,0,.95);
+  }
+  .pic{display:block; width:100%;}
+  .pic img{
+    display:block; margin:0 auto; width:auto; height:auto;
+    max-width:100%; max-height:calc(var(--avail,80dvh) - var(--matroom));
+    object-fit:contain;
+  }
+  .card figcaption{
+    flex:none; display:flex; align-items:baseline; justify-content:center; gap:7px;
+    padding:9px 4px 10px; font-family:'Cairo',sans-serif; font-size:11.5px; color:var(--mute);
+  }
+  .card figcaption .num{font-family:'Aref Ruqaa',serif; font-size:14px; color:var(--gold-l);}
+  .card figcaption .of{font-size:10.5px; color:#6E6A5C;}
+
+  /* ---------- nav ---------- */
+  .bar{
+    flex:none; display:flex; align-items:center; justify-content:space-between; gap:14px;
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(7,8,10,.96); border-top:1px solid rgba(185,139,62,.22); position:relative; z-index:5;
+  }
+  .arrow{
+    flex:none; width:44px; height:44px; display:grid; place-items:center;
+    background:transparent; color:var(--gold-l); border:1px solid rgba(185,139,62,.55); border-radius:50%;
+    font-family:'Tajawal',sans-serif; font-size:26px; line-height:1; padding:0 0 4px; cursor:pointer;
+    transition:background .18s, color .18s, opacity .18s;
+  }
+  .arrow:hover:not(:disabled),.arrow:focus-visible{background:rgba(185,139,62,.16); outline:none;}
+  .arrow:disabled{opacity:.28; cursor:default;}
+  .dots{display:flex; align-items:center; justify-content:center; gap:8px; flex:1 1 auto; min-width:0;}
+  .dot{
+    width:7px; height:7px; border-radius:999px; border:0; padding:0; cursor:pointer;
+    background:rgba(201,193,174,.32); transition:width .25s, background .25s;
+  }
+  .dot.on{width:22px; background:var(--gold-l);}
+
+  @media (min-width:900px){
+    .bar{border-top:0; background:transparent; padding:0; height:0; overflow:visible;}
+    .arrow{position:fixed; top:calc(50% + 12px); transform:translateY(-50%); width:52px; height:52px; font-size:30px;
+      background:rgba(7,8,10,.6); backdrop-filter:blur(2px); z-index:6;}
+    .arrow.prev{right:22px;} .arrow.next{left:22px;}
+    .dots{position:fixed; bottom:20px; left:50%; transform:translateX(-50%); z-index:6; gap:10px;}
+    .slide{padding:26px 92px 52px;}
+    .card{width:min(100%,600px); padding:11px 11px 0; --matroom:132px;}
+    .cover-in{padding:30px 24px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .slide{transition:opacity .001s linear;}
+    .dot{transition:none;}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="index.html">← الصفحة الرئيسية</a>
+  <span class="tt">من كلماته</span>
+  <span class="cnt" id="topCount">الغلاف</span>
+</header>
+
+<main class="stage" id="stage">
+  <section class="slide cover is-active" data-i="0" aria-label="الغلاف">
+    <div class="frame" aria-hidden="true"></div>
+    <div class="cover-in">
+      <p class="kick">مختارات</p>
+      <h1 class="title">من كلماته</h1>
+      <div class="orn" aria-hidden="true"><span></span><i></i><span></span></div>
+      <p class="who">مرسي الجزار</p>
+      <p class="role">خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية</p>
+      <p class="mba">ماجستير إدارة الأعمال</p>
+      <button class="start" id="startBtn" type="button">ابدأ التصفح</button>
+      <p class="hint">اسحب يمين وشمال، أو استخدم الأسهم</p>
+      <p class="cover-foot">ست كلمات مختارة</p>
+    </div>
+  </section>
+  <section class="slide" data-i="1" aria-label="كلمة ١">
+    <figure class="card">
+      <div class="pic"><img src="quotes/quote-1.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="لماذا يجب عليّ أن أتأقلم، وأنا يمكنني أن أتميّز!"></div>
+      <figcaption><span class="num">كلمة ١</span><span class="of">/ ٦</span></figcaption>
+    </figure>
+  </section>
+  <section class="slide" data-i="2" aria-label="كلمة ٢">
+    <figure class="card">
+      <div class="pic"><img src="quotes/quote-2.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="أحذر أن تكون أهدافك مجرد أمنيات !!"></div>
+      <figcaption><span class="num">كلمة ٢</span><span class="of">/ ٦</span></figcaption>
+    </figure>
+  </section>
+  <section class="slide" data-i="3" aria-label="كلمة ٣">
+    <figure class="card">
+      <div class="pic"><img src="quotes/quote-3.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="شكوى العميل هي فرصتك الأخيرة لتوضيح أقصى درجات الخبرة المتخصصة في عملك والمتاحة لدى المؤسسة."></div>
+      <figcaption><span class="num">كلمة ٣</span><span class="of">/ ٦</span></figcaption>
+    </figure>
+  </section>
+  <section class="slide" data-i="4" aria-label="كلمة ٤">
+    <figure class="card">
+      <div class="pic"><img src="quotes/quote-4.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="كافِ الشاكين ولا تعتبرهم مشاكسين، بل هم مشاركون، واجعل الشكوى فرصة للاقتراب منهم ومحو المرارة التي يشعرون بها تجاهك."></div>
+      <figcaption><span class="num">كلمة ٤</span><span class="of">/ ٦</span></figcaption>
+    </figure>
+  </section>
+  <section class="slide" data-i="5" aria-label="كلمة ٥">
+    <figure class="card">
+      <div class="pic"><img src="quotes/quote-5.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="الناس ثلاثة أنواع: في ناس تتصنع الحدث، وفي ناس تتأثر بالحدث، وفي ناس تسأل: ما الذي حدث؟"></div>
+      <figcaption><span class="num">كلمة ٥</span><span class="of">/ ٦</span></figcaption>
+    </figure>
+  </section>
+  <section class="slide" data-i="6" aria-label="كلمة ٦">
+    <figure class="card">
+      <div class="pic"><img src="quotes/quote-6.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="لو لقيت شخص بيصالحك.. حتى لو أنت اللي غلطان، الشخص ده ولا أهبل ولا مدلوق، ده أنت غالي أوي عنده، لدرجة إنه بيجي على كرامته عشانك! بس لو حصل منك ما لا يتوقعه، هيخليك طول حياتك بالنسبة له هوااا.. مش موجووود أصلاً"></div>
+      <figcaption><span class="num">كلمة ٦</span><span class="of">/ ٦</span></figcaption>
+    </figure>
+  </section>
+</main>
+
+<nav class="bar" aria-label="التنقل بين الصفحات">
+  <button class="arrow prev" id="prevBtn" type="button" aria-label="السابق">›</button>
+  <div class="dots" id="dots"></div>
+  <button class="arrow next" id="nextBtn" type="button" aria-label="التالي">‹</button>
+</nav>
+
+<script>
+(function(){
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var stage  = document.getElementById('stage');
+  var dotsBox= document.getElementById('dots');
+  var topCount=document.getElementById('topCount');
+  var prevBtn=document.getElementById('prevBtn');
+  var nextBtn=document.getElementById('nextBtn');
+  var startBtn=document.getElementById('startBtn');
+  var idx = 0, n = slides.length;
+
+  var AR = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  function ar(x){ return String(x).split('').map(function(c){ return /[0-9]/.test(c) ? AR[+c] : c; }).join(''); }
+
+  var dots = [];
+  slides.forEach(function(s,i){
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'dot';
+    b.setAttribute('aria-label', i === 0 ? 'الغلاف' : 'كلمة ' + ar(i));
+    b.addEventListener('click', function(){ go(i); });
+    dotsBox.appendChild(b); dots.push(b);
+  });
+
+  function paint(){
+    slides.forEach(function(s,i){
+      s.classList.toggle('is-active', i === idx);
+      if (i !== idx) s.style.transform = i < idx ? 'translateX(26px)' : 'translateX(-26px)';
+      else s.style.transform = '';
+      s.setAttribute('aria-hidden', i === idx ? 'false' : 'true');
+    });
+    dots.forEach(function(d,i){ d.classList.toggle('on', i === idx); });
+    topCount.textContent = idx === 0 ? 'الغلاف' : ar(idx) + ' / ' + ar(n - 1);
+    prevBtn.disabled = idx === 0;
+    nextBtn.disabled = idx === n - 1;
+  }
+
+  function go(i){
+    i = Math.max(0, Math.min(n - 1, i));
+    if (i === idx) return;
+    idx = i; paint();
+    try { history.replaceState(null, '', idx === 0 ? location.pathname + location.search : '#p' + idx); } catch(e){}
+  }
+
+  prevBtn.addEventListener('click', function(){ go(idx - 1); });
+  nextBtn.addEventListener('click', function(){ go(idx + 1); });
+  startBtn.addEventListener('click', function(){ go(1); });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft') { go(idx + 1); e.preventDefault(); }
+    else if (e.key === 'ArrowRight') { go(idx - 1); e.preventDefault(); }
+    else if (e.key === 'Home') { go(0); }
+    else if (e.key === 'End') { go(n - 1); }
+  });
+
+  var sx = 0, sy = 0, tracking = false;
+  stage.addEventListener('pointerdown', function(e){
+    if (e.target.closest('button,a')) return;
+    tracking = true; sx = e.clientX; sy = e.clientY;
+  });
+  stage.addEventListener('pointerup', function(e){
+    if (!tracking) return; tracking = false;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.3) go(idx + (dx < 0 ? 1 : -1));
+  });
+  stage.addEventListener('pointercancel', function(){ tracking = false; });
+
+  function fit(){
+    document.documentElement.style.setProperty('--avail', stage.clientHeight + 'px');
+  }
+  window.addEventListener('resize', fit);
+  window.addEventListener('orientationchange', fit);
+  fit();
+
+  var m = /^#p([0-9]+)$/.exec(location.hash);
+  if (m) idx = Math.max(0, Math.min(n - 1, parseInt(m[1], 10)));
+  paint();
+})();
+</script>
+</body>
+</html>
