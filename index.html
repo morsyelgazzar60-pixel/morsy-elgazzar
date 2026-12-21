@@ -2577,18 +2577,18 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     <div class="latevid-grid">
       <figure class="latevid-card">
         <video class="latevid-el" controls playsinline preload="metadata"
-               poster="video-late-poster.webp" width="720" height="1280"
+               poster="video-late-poster.webp?v=2" width="720" height="1280"
                aria-label="مجرد أنك تأخرت لا يعني أنك خسرت">
-          <source src="video-late-720.mp4" type="video/mp4">
+          <source src="video-late-720.mp4?v=2" type="video/mp4">
           متصفحك لا يدعم تشغيل الفيديو.
         </video>
         <figcaption class="latevid-src">المصدر: Prof_abdellatii</figcaption>
       </figure>
       <figure class="latevid-card">
         <video class="latevid-el" controls playsinline preload="metadata"
-               poster="video-silence-poster.webp" width="720" height="1280"
+               poster="video-silence-poster.webp?v=2" width="720" height="1280"
                aria-label="مش كل استفزاز محتاج رد — الصمت هو القوة الحقيقية">
-          <source src="video-silence-720.mp4" type="video/mp4">
+          <source src="video-silence-720.mp4?v=2" type="video/mp4">
           متصفحك لا يدعم تشغيل الفيديو.
         </video>
       </figure>
@@ -2596,6 +2596,18 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   </div>
 </section>
 
+
+<script>
+/* أي كارت فيديو مش بيتحمّل يشيل نفسه بدل ما يبان مربع أسود */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.latevid-card'), function(card){
+    var v=card.querySelector('video'); if(!v) return;
+    function hide(){ card.style.display='none'; }
+    v.addEventListener('error', hide);
+    Array.prototype.forEach.call(v.querySelectorAll('source'), function(s){ s.addEventListener('error', hide); });
+  });
+})();
+</script>
 
 <!-- ================= TIMELINE ================= -->
 <section class="timeline-sec" id="timeline">
