@@ -210,6 +210,8 @@
   background:linear-gradient(180deg,rgba(10,16,32,0) 0%,rgba(10,16,32,.35) 35%,#0A1020 100%);}
 .m2-photo::after{content:""; position:absolute; top:0; right:0; bottom:0; width:22%; z-index:2; pointer-events:none;
   background:linear-gradient(270deg,#0A1020 0%,rgba(10,16,32,.99) 16%,rgba(10,16,32,.9) 34%,rgba(10,16,32,.66) 54%,rgba(10,16,32,.34) 74%,rgba(10,16,32,.08) 90%,rgba(10,16,32,0) 100%);}
+.m2-nm{margin:0 0 3px; font-family:'Cairo',sans-serif; font-weight:800; font-size:14px; letter-spacing:1.5px;
+  color:#E8CE8C; line-height:1.2;}
 .m2-kick{margin:0 0 4px; font-family:'Cairo',sans-serif; font-weight:800; font-size:10.5px; letter-spacing:3.4px; color:#E8CE8C;}
 .m2-t{margin:0; font-family:'Aref Ruqaa',serif; font-weight:700; font-size:72px; line-height:1.0;
   background:linear-gradient(178deg,
@@ -221,7 +223,8 @@
   -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent;
   filter:drop-shadow(0 3px 0 rgba(96,62,10,.30)) drop-shadow(0 14px 30px rgba(0,0,0,.85)); padding:0 2px;}
 .m2-s{margin:8px 0 0; font-family:'Cairo',sans-serif; font-weight:700;
-  font-size:clamp(10px,3.2cqw,19px); line-height:1.62; color:#CFC9BA; text-align:right;}
+  font-size:clamp(10px,3.2cqw,19px); line-height:1.62; color:#CFC9BA;
+  align-self:flex-end; width:max-content; max-width:100%; text-align:center;}
 .m2-s span{display:block; white-space:nowrap;}
 .m2-rule{display:block; width:44px; height:1px; margin:11px auto 9px;
   background:linear-gradient(90deg,rgba(201,162,39,0),#C9A227,rgba(201,162,39,0));}
@@ -242,6 +245,7 @@
 .m2-black{background:#070A14; padding:11px 14px 15px; display:flex; justify-content:center;}
 .m2-btn{margin:0; font-size:14px; padding:10px 24px;}
 @media (min-width:720px){
+  .m2-nm{font-size:16px; letter-spacing:2px;}
   .m2-kick{font-size:12px; letter-spacing:4px;}
   .m2-t{font-size:96px;}
   .m2-s{line-height:1.7;}
@@ -275,6 +279,7 @@
 <section class="cover m2" id="screen1">
   <div class="m2-split">
     <div class="m2-panel">
+      <p class="m2-nm">مرسي الجزار</p>
       <p class="m2-kick">منصة سلامتك</p>
       <h1 class="m2-t">سلامتك</h1>
       <p class="m2-s"><span>وزارة الصحة تفتح باب التسجيل</span><span>للمنشآت الطبية الخاصة</span></p>
