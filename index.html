@@ -2598,6 +2598,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
           متصفحك لا يدعم تشغيل الفيديو.
         </video>
         <figcaption class="latevid-src">المصدر: صفحته على إنستجرام</figcaption>
+        <div class="vid-share">
+          <button class="vs-b" type="button" data-u="video-jalees.html" data-t="جليس مسن — جهاز تنمية المشروعات">شير</button>
+          <button class="vs-b" type="button" data-u="video-jalees.html" data-act="copy">نسخ اللينك</button>
+        </div>
       </figure>
       <figure class="latevid-card">
         <video class="latevid-el" controls playsinline preload="metadata"
@@ -2607,6 +2611,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
           متصفحك لا يدعم تشغيل الفيديو.
         </video>
         <figcaption class="latevid-src">المصدر: Prof_abdellatii</figcaption>
+        <div class="vid-share">
+          <button class="vs-b" type="button" data-u="video-late.html" data-t="مجرد أنك تأخرت لا يعني أنك خسرت">شير</button>
+          <button class="vs-b" type="button" data-u="video-late.html" data-act="copy">نسخ اللينك</button>
+        </div>
       </figure>
       <figure class="latevid-card">
         <video class="latevid-el" controls playsinline preload="metadata"
@@ -2615,6 +2623,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
           <source src="video-silence-720.mp4?v=4" type="video/mp4">
           متصفحك لا يدعم تشغيل الفيديو.
         </video>
+        <div class="vid-share">
+          <button class="vs-b" type="button" data-u="video-silence.html" data-t="مش كل استفزاز محتاج رد — الصمت هو القوة الحقيقية">شير</button>
+          <button class="vs-b" type="button" data-u="video-silence.html" data-act="copy">نسخ اللينك</button>
+        </div>
       </figure>
     </div>
   </div>
@@ -2622,6 +2634,31 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 
 
 <script>
+/* شير لكل فيديو: صفحة مستقلة + نسخ اللينك */
+(function(){
+  function abs(u){ try { return new URL(u, location.href).href; } catch(e){ return u; } }
+  function toast(m){ var d=document.createElement('div'); d.className='vs-toast'; d.textContent=m;
+    document.body.appendChild(d); requestAnimationFrame(function(){ d.classList.add('on'); });
+    setTimeout(function(){ d.classList.remove('on'); setTimeout(function(){ if(d.parentNode) d.parentNode.removeChild(d); },300); },1900); }
+  function copy(url){
+    function done(){ toast('اتنسخ لينك الفيديو'); }
+    function fb(){ var t=document.createElement('textarea'); t.value=url; t.setAttribute('readonly','');
+      t.style.position='fixed'; t.style.top='-1000px'; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('انسخ اللينك: '+url); }
+      document.body.removeChild(t); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, fb);
+    else fb();
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('.vs-b') : null; if(!b) return;
+    var url = abs(b.getAttribute('data-u'));
+    var title = b.getAttribute('data-t') || document.title;
+    if (b.getAttribute('data-act') === 'copy') { copy(url); return; }
+    if (navigator.share) { navigator.share({ title:title, text:title, url:url }).catch(function(){}); }
+    else { window.open('https://wa.me/?text=' + encodeURIComponent(title + '\n' + url), '_blank'); }
+  });
+})();
+
 /* أي كارت فيديو مش بيتحمّل يشيل نفسه بدل ما يبان مربع أسود */
 (function(){
   Array.prototype.forEach.call(document.querySelectorAll('.latevid-card'), function(card){
@@ -6602,6 +6639,18 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 .latevid-el{width:100%; max-width:340px; height:auto; display:block; background:#0B0B0B;
   border:1px solid var(--line); border-radius:18px; box-shadow:0 14px 30px rgba(36,28,20,.14);}
 .latevid-src{font-size:12px; line-height:1.6; color:var(--muted); opacity:.88; letter-spacing:.2px; text-align:center;}
+.vid-share{display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:1px;}
+.vs-b{font-family:inherit; font-size:12px; font-weight:700; letter-spacing:.2px; cursor:pointer;
+  padding:7px 16px; border-radius:999px; border:1px solid rgba(201,162,39,.6);
+  background:rgba(201,162,39,.12); color:#7a5c10; display:inline-flex; align-items:center; gap:6px;
+  -webkit-tap-highlight-color:transparent;}
+.vs-b:hover{background:rgba(201,162,39,.22);}
+.vs-b[data-act="copy"]{border-color:rgba(0,0,0,.16); background:rgba(0,0,0,.035); color:#5d5548;}
+.vs-toast{position:fixed; left:0; right:0; bottom:26px; margin:auto; width:max-content; max-width:88%;
+  background:#241c14; color:#F0D98A; font-size:13px; padding:10px 18px; border-radius:999px;
+  opacity:0; transform:translateY(8px); transition:.25s; z-index:99999; pointer-events:none;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);}
+.vs-toast.on{opacity:1; transform:none;}
 @media(max-width:760px){
   .latevid-grid{grid-template-columns:minmax(0,1fr); gap:22px;}
   .latevid-el{max-width:340px;}
