@@ -3237,6 +3237,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 <!-- ================= TESTIMONIALS ================= -->
 <section class="testi-sec" id="testimonials">
   <div class="wrap">
+    <div class="testi-brand">
+      <span class="tb-name">مرسي الجزار</span>
+      <span class="tb-rule"></span>
+    </div>
     <div class="kicker">شهادات</div>
     <h2 class="sec-title reveal">شهادات شكر وتقدير</h2>
     <p class="sec-sub reveal">كلمات حقيقية من زملاء ومتدربين وأصدقاء، كما كتبوها بأنفسهم.</p>
@@ -6698,6 +6702,61 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   .qcover-name{ font-size:20px !important; margin:0 0 6px !important; }
   .qcover-role{ font-size:14px !important; }
   .qcover-deg{ font-size:12.5px !important; }
+}
+</style>
+
+<style>
+/* ===== testimonials: new family (navy + gold, same as «من كلماتـه» card) ===== */
+#testimonials{
+  background:radial-gradient(120% 90% at 85% 0%, #123049 0%, #0A1E29 52%, #071620 100%) !important;
+  border-top:1px solid rgba(185,139,62,.45);
+  border-bottom:1px solid rgba(185,139,62,.45);
+  position:relative;
+}
+#testimonials .wrap{position:relative}
+#testimonials .testi-brand{
+  display:flex; flex-direction:column; align-items:flex-end; gap:10px;
+  margin:0 0 26px auto; max-width:320px; text-align:right;
+}
+#testimonials .tb-name{
+  font-family:'Aref Ruqaa','El Messiri',serif; font-weight:700;
+  font-size:clamp(26px,4.4vw,40px); line-height:1.2; color:#C79A45;
+  text-shadow:0 4px 20px rgba(0,0,0,.5);
+}
+#testimonials .tb-rule{width:96px; height:2px; background:linear-gradient(90deg,rgba(185,139,62,0),#B98B3E)}
+#testimonials .kicker{color:#C79A45 !important; font-family:'Cairo',sans-serif; font-weight:800; letter-spacing:.06em}
+#testimonials .sec-title{
+  font-family:'Aref Ruqaa','El Messiri',serif !important; font-weight:700 !important;
+  color:#F7F2E7 !important; text-shadow:0 6px 26px rgba(0,0,0,.5);
+}
+#testimonials .sec-sub{color:#B9C7D4 !important}
+#testimonials .testi-hero{
+  border:1px solid rgba(185,139,62,.5) !important; border-radius:6px !important;
+  overflow:hidden; background:#08151f !important;
+}
+#testimonials .testi-hero-cap{background:linear-gradient(180deg,rgba(6,18,26,.0),rgba(6,18,26,.92)) !important}
+#testimonials .testi-hero-cap h3{font-family:'Aref Ruqaa',serif !important; color:#F7F2E7 !important}
+#testimonials .th-role{color:#C79A45 !important}
+#testimonials .th-dua{color:#D8CBB0 !important}
+#testimonials .testi-card{
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015)) !important;
+  border:1px solid rgba(185,139,62,.42) !important;
+  border-radius:4px !important;
+  box-shadow:0 22px 40px -30px rgba(0,0,0,.9) !important;
+  padding:26px 24px 24px !important;
+}
+#testimonials .testi-mark{color:rgba(199,154,69,.55) !important; font-family:'Aref Ruqaa',serif !important}
+#testimonials .testi-text{
+  font-family:'Aref Ruqaa',serif !important; font-weight:700 !important;
+  font-size:clamp(19px,2.1vw,24px) !important; line-height:1.85 !important;
+  color:#F7F2E7 !important;
+}
+#testimonials .testi-name{
+  font-family:'Cairo',sans-serif !important; font-weight:800 !important;
+  color:#C79A45 !important; font-size:15px !important; margin-top:14px !important;
+}
+#testimonials .testi-title,#testimonials .testi-src{
+  color:#A9B8C6 !important; font-family:'Cairo',sans-serif !important; font-weight:600 !important;
 }
 </style>
 </body>
