@@ -204,16 +204,22 @@
     toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
   }
   function copyText(txt){
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(txt);
-    }
     return new Promise(function(res, rej){
+      var done = false;
+      function finish(ok){ if (done) return; done = true; ok ? res() : rej(new Error('copy failed')); }
+      setTimeout(function(){ finish(false); }, 900);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function(){ finish(true); }, function(){ finish(false); });
+        return;
+      }
       try {
         var ta = document.createElement('textarea');
-        ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
-        document.body.appendChild(ta); ta.select(); document.execCommand('copy');
-        document.body.removeChild(ta); res();
-      } catch (err) { rej(err); }
+        ta.value = txt; ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.focus(); ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        finish(!!ok);
+      } catch (err) { finish(false); }
     });
   }
   shareBtn.addEventListener('click', function(){
@@ -223,7 +229,7 @@
       navigator.share({ title: title, text: title, url: url }).catch(function(){ /* user cancelled */ });
     } else {
       copyText(url).then(function(){ say('تم نسخ لينك الصورة'); })
-                   .catch(function(){ say('انسخ اللينك: ' + url); });
+                   .catch(function(){ say('لينك الصورة: ' + url); });
     }
   });
 })();
