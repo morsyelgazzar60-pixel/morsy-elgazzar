@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شكر وتقدير — باب التقدير | مرسي الجزار</title>
+<meta name="description" content="باب شكر وتقدير: كلمات حقيقية من زملاء ومتدربين وأصدقاء كتبوها بأنفسهم عن مرسي الجزار.">
+<meta name="theme-color" content="#0E1729">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&family=Reem+Kufi:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E1729; --navy:#16294A; --navy-2:#1E3557;
+    --paper:#F7F2E8; --paper-2:#FFFDF8;
+    --copper:#B5713C; --copper-2:#D9A06A; --cream:#F6EFE1; --muted:#6B6152;
+    --hair:rgba(181,113,60,.42);
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--ink);color:#1B2233;font-family:'Tajawal',system-ui,sans-serif;line-height:1.95;}
+  a{color:inherit;}
+  /* bar */
+  .top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:9px clamp(14px,3vw,34px);background:rgba(14,23,41,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(217,160,106,.24);}
+  .top .brand{display:flex;align-items:center;gap:10px;}
+  .top .lg{height:30px;width:auto;display:block;}
+  .top .tt{font-family:'Reem Kufi',sans-serif;font-size:clamp(17px,2.1vw,24px);font-weight:700;color:var(--copper-2);
+    padding-right:10px;border-right:1px solid rgba(217,160,106,.3);line-height:1.6;}
+  .top .back{font-family:'Cairo',sans-serif;font-weight:700;font-size:12.5px;text-decoration:none;color:var(--copper-2);
+    border:1px solid rgba(217,160,106,.42);border-radius:999px;padding:6px 15px;white-space:nowrap;}
+  .top .back:hover{background:var(--copper);color:#141C2E;border-color:var(--copper);}
+  /* gate */
+  .gate{position:relative;overflow:hidden;min-height:calc(100vh - 52px);display:flex;align-items:center;
+    padding:clamp(36px,5vw,70px) clamp(16px,4vw,48px);
+    background:
+      radial-gradient(ellipse 70% 60% at 50% -10%, rgba(181,113,60,.22), transparent 70%),
+      radial-gradient(ellipse 60% 50% at 85% 110%, rgba(30,53,87,.9), transparent 70%),
+      linear-gradient(180deg,#0E1729,#101E36 60%,#0B1425);}
+  .gate::before{content:"شكر";position:absolute;left:-4%;top:2%;font-family:'Reem Kufi',sans-serif;font-weight:700;
+    font-size:clamp(140px,26vw,380px);line-height:1;color:rgba(217,160,106,.05);pointer-events:none;user-select:none;}
+  .gate-in{position:relative;width:100%;max-width:1080px;margin:0 auto;text-align:center;}
+  .kick{font-family:'Cairo',sans-serif;font-weight:800;font-size:11.5px;letter-spacing:7px;color:var(--copper-2);margin:0 0 16px;}
+  .gate h1{font-family:'Reem Kufi',sans-serif;font-weight:700;margin:0;color:var(--cream);
+    font-size:clamp(46px,8.4vw,116px);line-height:1.16;letter-spacing:0;}
+  .gate h1 em{font-style:normal;color:var(--copper-2);}
+  .rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:24px auto 22px;max-width:300px;}
+  .rule i{height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--copper),transparent);}
+  .rule b{width:9px;height:9px;transform:rotate(45deg);background:var(--copper-2);display:block;}
+  .gate .sub{font-family:'Cairo',sans-serif;font-weight:600;font-size:clamp(14.5px,1.7vw,18px);color:rgba(246,239,225,.9);
+    max-width:620px;margin:0 auto;line-height:2.05;}
+  .gate .sig{margin:26px 0 0;font-family:'Cairo',sans-serif;font-weight:800;font-size:12.5px;color:var(--copper-2);
+    display:flex;align-items:center;justify-content:center;gap:10px;}
+  .gate .sig i{display:block;width:28px;height:1px;background:var(--copper);}
+  .scroll{display:flex;width:max-content;flex-direction:column;align-items:center;gap:8px;margin:34px auto 0;
+    font-family:'Cairo',sans-serif;font-weight:700;font-size:12px;letter-spacing:2px;color:rgba(246,239,225,.55);text-decoration:none;}
+  .scroll span{display:block;width:1px;height:28px;background:linear-gradient(180deg,var(--copper),transparent);}
+  /* paper body */
+  .body{background:var(--paper);background-image:
+      radial-gradient(ellipse at 50% -6%,#FFFDF8 0%,rgba(255,253,248,0) 60%),
+      repeating-linear-gradient(45deg,rgba(181,113,60,.045) 0 1px,transparent 1px 24px);}
+  /* featured */
+  .feat{max-width:1080px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(14px,4vw,40px) 0;}
+  .feat-k{font-family:'Cairo',sans-serif;font-weight:800;font-size:11px;letter-spacing:6px;color:var(--copper);margin:0 0 18px;text-align:center;}
+  .fcard{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:0;align-items:stretch;background:var(--paper-2);
+    border:1px solid var(--hair);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -46px rgba(27,34,51,.6);}
+  .fcard .ph{position:relative;min-height:240px;background:#0E1729;display:flex;align-items:center;}
+  .fcard .ph img{display:block;width:100%;height:auto;}
+  .fcard .tx{padding:clamp(24px,3.4vw,42px);display:flex;flex-direction:column;justify-content:center;}
+  .fcard .lbl{font-family:'Cairo',sans-serif;font-weight:800;font-size:12px;letter-spacing:3px;color:var(--copper);margin:0 0 10px;}
+  .fcard h2{font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:clamp(26px,3.4vw,40px);color:#16294A;margin:0;}
+  .fcard .role{font-family:'Cairo',sans-serif;font-weight:700;font-size:14px;color:var(--muted);margin:8px 0 0;}
+  .fcard .dua{font-family:'Reem Kufi',sans-serif;font-size:clamp(16px,2vw,20px);color:var(--copper);margin:16px 0 0;
+    padding-top:16px;border-top:1px solid var(--hair);}
+  /* grid */
+  .grid-wrap{max-width:1080px;margin:0 auto;padding:clamp(34px,4.5vw,54px) clamp(14px,4vw,40px) clamp(46px,6vw,76px);}
+  .grid{display:grid;align-items:start;gap:clamp(14px,1.8vw,20px);grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
+  .tc{position:relative;background:var(--paper-2);border:1px solid rgba(181,113,60,.3);border-radius:16px;
+    padding:26px 22px 20px;display:flex;flex-direction:column;
+    box-shadow:0 16px 34px -30px rgba(27,34,51,.55);transition:.22s;}
+  .tc:hover{transform:translateY(-2px);border-color:rgba(181,113,60,.6);box-shadow:0 24px 40px -30px rgba(27,34,51,.6);}
+  .tc .mk{position:absolute;top:6px;left:16px;font-family:Georgia,serif;font-size:44px;line-height:1;color:rgba(181,113,60,.28);}
+  .tc .q{margin:0;font-size:14.5px;line-height:1.95;color:#2A2F3D;}
+  .tc .who{margin-top:16px;padding-top:12px;border-top:1px solid rgba(181,113,60,.28);}
+  .tc .n{font-family:'Cairo',sans-serif;font-weight:800;font-size:13.5px;color:#16294A;margin:0;}
+  .tc .r{font-family:'Cairo',sans-serif;font-weight:600;font-size:11.5px;color:var(--muted);margin:3px 0 0;line-height:1.7;}
+  .tc .s{font-family:'Cairo',sans-serif;font-weight:700;font-size:10.5px;letter-spacing:.6px;color:var(--copper);margin:6px 0 0;}
+  /* foot */
+  footer{background:#0B1425;padding:26px 18px 40px;text-align:center;}
+  footer .l{width:min(520px,80%);height:1px;margin:0 auto 18px;background:linear-gradient(90deg,transparent,rgba(217,160,106,.4),transparent);}
+  footer p{margin:0;font-family:'Cairo',sans-serif;font-weight:600;font-size:11.5px;color:rgba(246,239,225,.65);}
+  footer a{color:var(--copper-2);text-decoration:none;border-bottom:1px solid rgba(217,160,106,.35);}
+  footer .s{margin-top:6px;font-size:11px;color:rgba(246,239,225,.45);}
+  @media(max-width:760px){
+    .fcard{grid-template-columns:1fr;}
+    .fcard .ph{min-height:230px;max-height:300px;}
+    .top .tt{font-size:17px;}
+    .top .lg{height:22px;}
+    .top .back{font-size:11px;padding:5px 10px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="brand">
+    <img class="lg" src="logo-morsy-white.png" alt="مرسي الجزار">
+    <span class="tt">شكر وتقدير</span>
+  </div>
+  <a class="back" href="index.html">&larr; الرئيسية</a>
+</div>
+
+<header class="gate">
+  <div class="gate-in">
+    <p class="kick">باب التقدير</p>
+    <h1>شكر <em>وتقدير</em></h1>
+    <div class="rule"><i></i><b></b><i></i></div>
+    <p class="sub">كلمات حقيقية من زملاء ومتدربين وأصدقاء، كما كتبوها بأنفسهم.</p>
+    <p class="sig"><i></i>مرسي الجزار<i></i></p>
+    <a class="scroll" href="#words"><span></span>الكلمات</a>
+  </div>
+</header>
+
+<div class="body">
+  <section class="feat">
+    <div class="fcard">
+      <div class="ph"><img src="adel-saad.jpg" alt="د. عادل سعد"></div>
+      <div class="tx">
+        <p class="lbl">أستاذي ومعلمي القدير</p>
+        <h2>د. عادل سعد</h2>
+        <p class="role">مستشار التدريب</p>
+        <p class="dua">رحمه الله</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid-wrap" id="words">
+    <div class="grid">
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">اشكرك جزيل الشكر، فعلاً قطاع يعمل بجدارة وضمير ومهنية عالية. بارك الله فيك وفي كل من يعمل في هذا القطاع.</p><div class="who"><p class="n">أ.د. شريف مجاور</p><p class="r">أستاذ الباطنة والجهاز الهضمي والكبد<br>كلية الطب، جامعة القاهرة</p><p class="s">رسالة واتساب</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">طول عمره مجدع وصاحب واجب</p><div class="who"><p class="n">أحمد روبي عز الدين</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">المحترم الخلوق الخدوم، ربنا يبارك فيه ويحفظه من كل سوء</p><div class="who"><p class="n">أسامة الحبشي</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">لا يتوانى ولا يتأخر عن خدمة الزملاء في جميع أنحاء الجمهورية</p><div class="who"><p class="n">أحمد شحاته ناجي</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">عن تجربة شخصية: شخص محترم جدًا وخدوم لأبعد الحدود</p><div class="who"><p class="n">محمد كمال محمد</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">شخصية محترمة جدًا وخدوم عن تجربة معايا</p><div class="who"><p class="n">سامي شنا</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">شخصية في قمة الذوق والجدعنة</p><div class="who"><p class="n">محمد صلاح</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">من أحسن الناس ومش بيتأخر على حد في أي طلب</p><div class="who"><p class="n">محمد كمال</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">لا يدخر جهدًا لخدمة الزملاء</p><div class="who"><p class="n">صابر جابر</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">راجل محترم وبيخدم الناس كلها</p><div class="who"><p class="n">أحمد شعيب</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">المحترم الخلوق القلب الطيب</p><div class="who"><p class="n">الخليفه محمود البقري</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">شكر واجب من القلب لإنسانية أ. مرسي الجزار، على اتصاله الشخصي بي واطمئنانه على صحتي، وطلبه بعرضي على أفضل الأطباء المختصين بالقاهرة وعمل الجراحة الخاصة بي بمعهد ناصر. له مني ومن رجال إسعاف الزقازيق وافر الاحترام والتقدير.</p><div class="who"><p class="n">علي الجنيني</p><p class="s">منشور على فيسبوك — 31 مارس 2017</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">سعدت بلقائك أمس، كما تسعدني صداقتك، وأشكرك على كل شيء جميل تعلمته منك ومنحتني إياه شكراً من القلب… شكراً لمن فتح أمامي طريق الأمل وسبيل النجاح، وتعلمت منك كيف يكون التفاني والإخلاص في العمل، ومعك آمنت أنه لا مستحيل في سبيل الإبداع والتميز.</p><div class="who"><p class="n">باسم رشدي</p><p class="s">رسالة على ماسنجر — 15 فبراير</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">أنثر لك جل شكري ووافر تقديري على مجهوداتك الطبية وعملك الدؤوب وخدمتك لأخواننا المرضى… ومن لا يشكر الناس لا يشكر الله، فشكراً لك أخي الكريم.</p><div class="who"><p class="n">محمد أبويبه</p><p class="s">منشور على فيسبوك — 24 أبريل 2016</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">منذ أن أصبت بوعكة صحية لم يتركني ولم يفارقني حتى ذهبت إلى المنزل وكمل المسيرة، وحتى اليوم اتصاله بي في الصباح ليطمئن علي. جزاه الله عنا خيراً.</p><div class="who"><p class="n">محمود جاد علي</p><p class="s">منشور على فيسبوك</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">هذه الشخصية التي شرفت بمقابلتها والحديث معها، الذي لا يتأخر عن متابعة أحوال زملائه من المدير وحتى أحدث عامل، الحريص على تقديم خدماته باحترافية وصبر وبشاشة لا تفارق وجهه.</p><div class="who"><p class="n">عمرو الكيلاني</p><p class="s">منشور على فيسبوك</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">كلمة حق: لو المدير والمشرف والحكومة وحتى الرئاسة اتعاملوا بعقلية أستاذ مرسي الجزار، والله هنبقى من الدول الأولى على مستوى العالم في التعليم والصحة وكل شيء. شكراً لك أستاذ مرسي، وربنا يجعله في ميزان حسناتك.</p><div class="who"><p class="n">سامح زكريا</p><p class="s">تعليق على فيسبوك</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">شكراً جزيلاً أستاذ مرسي الجزار، المسعف العظيم والمدرب الرائع، صاحب الرسالة الأخلاقية العظيمة «التوعية الإسعافية للجماهير». بجد استفدت كثيراً من معلوماتك وخبراتك، فأنت تجمع بين العلم والخبرة والمهارة والضمير المهني.</p><div class="who"><p class="n">صلاح عناني</p><p class="s">19 فبراير 2017</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">أولاً بشكرك على مجهودك عشان توصل وتتواصل معنا، وثانياً أحييك على أدائك الرائع في توصيل المعلومة بخصوص موضوع الصندوق. وده مصداقاً للقول: من لم يشكر الناس لم يشكر الله.</p><div class="who"><p class="n">سليمان علي</p><p class="s">إسعاف رشيد — محافظة البحيرة</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">فعلاً أ. مرسي مش بس من النوادر في الهيئة، إنما هو من الشخصيات النادرة في مصر كلها، بارك الله فيه، وألف مليون حمد الله على سلامتك يا محترم.</p><div class="who"><p class="n">محمد النجار</p><p class="s">تعليق على فيسبوك</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">ولا ننسى المجهود الرائع من أ. مرسي الجزار في هذا المجال الحيوي. #نقدره ونحترمه</p><div class="who"><p class="n">عبد الله حلاوة</p><p class="s">تعليق على صفحة إسعاف كفر الشيخ</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">فعلاً دوره ممتازة جداً، وشكراً للقائمين والمدربين لوحدة الدعم، كل الشكر.</p><div class="who"><p class="n">محمد الصاوي</p><p class="s">تعليق على فيسبوك</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">بكل مشاعر الود والارتياح النفسي والرضا عن الدورة والقائمين عليها، ربنا يوفقكم.</p><div class="who"><p class="n">أبو عادل سليم العمدة</p><p class="s">تعليق على فيسبوك</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">بدأت المحاضرة بكلمات الأستاذ مرسي مقدمه أكثر من رائعة حقاً… وفخورين أيضاً أن الشيء ده موجود في مصر حقاً.</p><div class="who"><p class="n">أحد المتدربين</p><p class="s">رسالة من مساعد أخصائي حضر دورة الدعم النفسي</p></div></article>
+      <article class="tc"><span class="mk">&rdquo;</span><p class="q">شكراً يا ريس… شكراً شكراً شكراً، إن لقينا حد يرد علينا في الإسعاف.</p><div class="who"><p class="n">أحد العاملين بهيئة الإسعاف المصرية</p><p class="s">رسالة واتساب</p></div></article>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="l"></div>
+  <p><a href="index.html">morsyelgazzar60-pixel.github.io/morsy-elgazzar</a></p>
+  <p class="s">مرسي الجزار — شكر وتقدير</p>
+</footer>
+
+</body>
+</html>
