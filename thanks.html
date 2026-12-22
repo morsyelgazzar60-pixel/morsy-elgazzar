@@ -64,38 +64,64 @@
   .body{background:var(--paper);background-image:
       radial-gradient(ellipse at 50% -6%,#FFFDF8 0%,rgba(255,253,248,0) 60%),
       repeating-linear-gradient(45deg,rgba(181,113,60,.045) 0 1px,transparent 1px 24px);}
-  /* featured */
+  /* featured — sareena slide */
   .feat{max-width:1080px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(14px,4vw,40px) 0;}
   .feat-k{font-family:'Cairo',sans-serif;font-weight:800;font-size:11px;letter-spacing:6px;color:var(--copper);margin:0 0 18px;text-align:center;}
-  .fcard{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:0;align-items:stretch;background:var(--paper-2);
-    border:1px solid var(--hair);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -46px rgba(27,34,51,.6);}
-  .fcard .ph{position:relative;min-height:240px;background:#0E1729;display:flex;align-items:center;}
-  .fcard .ph img{display:block;width:100%;height:auto;}
-  .fcard .tx{padding:clamp(24px,3.4vw,42px);display:flex;flex-direction:column;justify-content:center;}
-  .fcard .lbl{font-family:'Cairo',sans-serif;font-weight:800;font-size:12px;letter-spacing:3px;color:var(--copper);margin:0 0 10px;}
-  .fcard h2{font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:clamp(26px,3.4vw,40px);color:#16294A;margin:0;}
-  .fcard .role{font-family:'Cairo',sans-serif;font-weight:700;font-size:14px;color:var(--muted);margin:8px 0 0;}
-  .fcard .dua{font-family:'Reem Kufi',sans-serif;font-size:clamp(16px,2vw,20px);color:var(--copper);margin:16px 0 0;
-    padding-top:16px;border-top:1px solid var(--hair);}
+  .fcard{position:relative;display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:0;align-items:stretch;
+    border:1px solid rgba(217,160,106,.4);border-radius:3px;overflow:hidden;
+    background:
+      radial-gradient(ellipse 90% 80% at 12% 0%,rgba(181,113,60,.26),transparent 62%),
+      repeating-linear-gradient(115deg,rgba(217,160,106,.05) 0 2px,transparent 2px 16px),
+      linear-gradient(160deg,#152B47,#0E1E36 60%,#0A1526);
+    box-shadow:0 34px 60px -46px rgba(0,0,0,.9);}
+  .fcard::after{content:"";position:absolute;inset:8px;border:1px solid rgba(217,160,106,.16);pointer-events:none;border-radius:1px;}
+  .fcard .ph{position:relative;min-height:330px;}
+  .fcard .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:44% 5%;
+    -webkit-mask-image:linear-gradient(to left,#000 0%,#000 62%,rgba(0,0,0,.45) 84%,transparent 100%);
+    mask-image:linear-gradient(to left,#000 0%,#000 62%,rgba(0,0,0,.45) 84%,transparent 100%);}
+  .fcard .tx{position:relative;z-index:2;padding:clamp(26px,3.6vw,46px) clamp(22px,3.4vw,42px);display:flex;
+    flex-direction:column;justify-content:center;text-align:right;}
+  .fcard .lbl{font-family:'Cairo',sans-serif;font-weight:800;font-size:11.5px;letter-spacing:4px;color:var(--copper-2);margin:0 0 12px;}
+  .fcard h2{font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,44px);color:var(--cream);margin:0;line-height:1.3;}
+  .fcard .role{font-family:'Cairo',sans-serif;font-weight:700;font-size:13.5px;color:rgba(246,239,225,.72);margin:8px 0 0;}
+  .fcard .dua{font-family:'Reem Kufi',sans-serif;font-size:clamp(15px,1.9vw,19px);color:var(--copper-2);margin:16px 0 0;
+    padding-top:16px;border-top:1px solid rgba(217,160,106,.28);}
   /* grid */
   .grid-wrap{max-width:1080px;margin:0 auto;padding:clamp(34px,4.5vw,54px) clamp(14px,4vw,40px) clamp(46px,6vw,76px);}
-  .grid{display:grid;align-items:start;gap:clamp(14px,1.8vw,20px);grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
-  .tc{position:relative;background:var(--paper-2);border:1px solid rgba(181,113,60,.3);border-radius:16px;
-    padding:26px 22px 20px;display:flex;flex-direction:column;
-    box-shadow:0 16px 34px -30px rgba(27,34,51,.55);transition:.22s;}
-  .tc:hover{transform:translateY(-2px);border-color:rgba(181,113,60,.6);box-shadow:0 24px 40px -30px rgba(27,34,51,.6);}
-  .tc .mk{position:absolute;top:6px;left:16px;font-family:Georgia,serif;font-size:44px;line-height:1;color:rgba(181,113,60,.28);}
-  .tc .q{margin:0;font-size:14.5px;line-height:1.95;color:#2A2F3D;}
-  .tc .who{margin-top:16px;padding-top:12px;border-top:1px solid rgba(181,113,60,.28);display:flex;align-items:center;gap:11px;}
-  .tc .av{width:42px;height:42px;flex:0 0 42px;border-radius:50%;object-fit:cover;border:1px solid rgba(181,113,60,.5);box-shadow:0 6px 14px -10px rgba(27,34,51,.8);}
-  .tc .whoin{min-width:0;}
+  .grid{display:grid;align-items:start;gap:clamp(16px,2vw,24px);grid-template-columns:repeat(auto-fill,minmax(300px,1fr));}
+  /* certificate card — dark sareena slide */
+  .tc{position:relative;display:flex;flex-direction:column;
+    padding:clamp(24px,2.8vw,32px) clamp(20px,2.4vw,26px) clamp(18px,2.2vw,22px);
+    border:1px solid rgba(217,160,106,.34);border-radius:3px;
+    background:
+      radial-gradient(ellipse 110% 80% at 100% 0%,rgba(181,113,60,.22),transparent 62%),
+      repeating-linear-gradient(115deg,rgba(217,160,106,.045) 0 2px,transparent 2px 15px),
+      linear-gradient(165deg,#162C49 0%,#101F38 55%,#0B1728 100%);
+    box-shadow:0 24px 42px -34px rgba(0,0,0,.85),inset 0 1px 0 rgba(246,239,225,.07);
+    transition:.22s;}
+  .tc:hover{transform:translateY(-2px);border-color:rgba(217,160,106,.62);
+    box-shadow:0 32px 50px -32px rgba(0,0,0,.9),inset 0 1px 0 rgba(246,239,225,.1);}
+  .tc::before{content:"";position:absolute;inset:7px;border:1px solid rgba(217,160,106,.15);
+    border-radius:1px;pointer-events:none;}
+  .tc::after{content:"";position:absolute;top:-4px;left:50%;transform:translateX(-50%) rotate(45deg);
+    width:8px;height:8px;background:var(--copper-2);opacity:.9;pointer-events:none;}
+  .tc .mk{position:absolute;top:12px;right:16px;font-family:Georgia,serif;font-size:64px;line-height:.8;
+    color:rgba(217,160,106,.2);pointer-events:none;}
+  .tc .av{float:left;width:58px;height:58px;border-radius:50%;object-fit:cover;margin:4px 0 10px 14px;
+    border:1px solid rgba(217,160,106,.7);
+    box-shadow:0 10px 20px -12px #000,0 0 0 4px rgba(11,23,40,.92);}
+  .tc .q{position:relative;z-index:1;margin:0;font-size:clamp(16.5px,1.65vw,19.5px);line-height:1.95;
+    color:#F8F1E4;font-weight:500;}
+  .tc .who{display:block;margin-top:18px;padding-top:14px;border-top:1px solid rgba(217,160,106,.24);}
+  .tc .whoin{display:block;}
+  .tc .n{font-family:'Reem Kufi',sans-serif;font-weight:600;font-size:15.5px;color:#E9C89E;margin:0;line-height:1.6;}
+  .tc .r{font-family:'Cairo',sans-serif;font-weight:600;font-size:11.5px;color:rgba(246,239,225,.62);margin:4px 0 0;line-height:1.7;}
+  .tc .s{font-family:'Cairo',sans-serif;font-weight:700;font-size:10px;letter-spacing:1.2px;
+    color:rgba(217,160,106,.85);margin:6px 0 0;}
   .fb-wrap{max-width:1080px;margin:0 auto;padding:0 clamp(14px,4vw,40px) clamp(46px,6vw,76px);}
   .fb-head{display:flex;align-items:center;gap:14px;margin:0 0 clamp(18px,2.6vw,26px);}
   .fb-head .fb-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(181,113,60,.5),transparent);}
   .fb-head .feat-k{margin:0;white-space:nowrap;}
-  .tc .n{font-family:'Cairo',sans-serif;font-weight:800;font-size:13.5px;color:#16294A;margin:0;}
-  .tc .r{font-family:'Cairo',sans-serif;font-weight:600;font-size:11.5px;color:var(--muted);margin:3px 0 0;line-height:1.7;}
-  .tc .s{font-family:'Cairo',sans-serif;font-weight:700;font-size:10.5px;letter-spacing:.6px;color:var(--copper);margin:6px 0 0;}
   /* foot */
   footer{background:#0B1425;padding:26px 18px 40px;text-align:center;}
   footer .l{width:min(520px,80%);height:1px;margin:0 auto 18px;background:linear-gradient(90deg,transparent,rgba(217,160,106,.4),transparent);}
@@ -147,7 +173,7 @@
 <div class="body">
   <section class="feat">
     <div class="fcard">
-      <div class="ph"><img src="adel-saad.jpg" alt="د. عادل سعد"></div>
+      <div class="ph"><img src="adel-saad-portrait.jpg" alt="د. عادل سعد"></div>
       <div class="tx">
         <p class="lbl">أستاذي ومعلمي القدير</p>
         <h2>د. عادل سعد</h2>
@@ -160,14 +186,14 @@
   <div class="grid-wrap" id="words">
     <div class="grid">
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">اشكرك جزيل الشكر، فعلاً قطاع يعمل بجدارة وضمير ومهنية عالية. بارك الله فيك وفي كل من يعمل في هذا القطاع.</p><div class="who"><p class="n">أ.د. شريف مجاور</p><p class="r">أستاذ الباطنة والجهاز الهضمي والكبد<br>كلية الطب، جامعة القاهرة</p><p class="s">رسالة واتساب</p></div></article>
-      <article class="tc"><span class="mk">&rdquo;</span><p class="q">استاذ Morsy Gazzar ميتخيرش عنك يا محترم طول عمره مجدع وصاحب واجب</p><div class="who"><img class="av" src="fb-ahmed-roubi.jpg" alt=""><div class="whoin"><p class="n">Ahmed Roubi Ezz Elden</p><p class="s">تعليق على فيسبوك</p></div></div></article>
+      <article class="tc"><img class="av" src="fb-ahmed-roubi.jpg" alt=""><span class="mk">&rdquo;</span><p class="q">استاذ Morsy Gazzar ميتخيرش عنك يا محترم طول عمره مجدع وصاحب واجب</p><div class="who"><div class="whoin"><p class="n">Ahmed Roubi Ezz Elden</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">المحترم الخلوق الخدوم ربنا يبارك فيه ويحفظه من كل سوء وأدام الله عليه الصحه والعافيه وطوله العمر</p><div class="who"><div class="whoin"><p class="n">Osama Elhabashy</p><p class="s">تعليق على فيسبوك</p></div></div></article>
-      <article class="tc"><span class="mk">&rdquo;</span><p class="q">المحترم المخلوق ربنا يبارك في عمره ا مرسي الجزار لا يتواني ولا يتأخر عن خدمة الزملاء في جميع أنحاء الجمهورية جزاه الله خير الجزاء وربنا يبارك في اولاده ويحفظه من كل سوء آمين يارب العالمين</p><div class="who"><img class="av" src="fb-ahmed-shahata.jpg" alt=""><div class="whoin"><p class="n">احمد شحاته ناجي</p><p class="s">تعليق على فيسبوك</p></div></div></article>
+      <article class="tc"><img class="av" src="fb-ahmed-shahata.jpg" alt=""><span class="mk">&rdquo;</span><p class="q">المحترم المخلوق ربنا يبارك في عمره ا مرسي الجزار لا يتواني ولا يتأخر عن خدمة الزملاء في جميع أنحاء الجمهورية جزاه الله خير الجزاء وربنا يبارك في اولاده ويحفظه من كل سوء آمين يارب العالمين</p><div class="who"><div class="whoin"><p class="n">احمد شحاته ناجي</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">الاستاذ مرسي الجزار عن تجربه شخصيه معاه شخص محترم جدا جدا وخدموم لابعد الحدود ربنا يبارك في عمره ويحفظه بحفظه اللهم آمين يارب العالمين</p><div class="who"><div class="whoin"><p class="n">Mohammed Kamal Mohammed</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">ا. مرسي شخصيه محترمة جدا وخدموم عن تجربة معايا والله</p><div class="who"><div class="whoin"><p class="n">سامي شتا</p><p class="s">تعليق على فيسبوك</p></div></div></article>
-      <article class="tc"><span class="mk">&rdquo;</span><p class="q">ربنا يبارك فيه فعلا شخصيه فى قمه الزوق والجدعنه</p><div class="who"><img class="av" src="fb-mohamed-salah.jpg" alt=""><div class="whoin"><p class="n">Mohamed Salah</p><p class="s">تعليق على فيسبوك</p></div></div></article>
+      <article class="tc"><img class="av" src="fb-mohamed-salah.jpg" alt=""><span class="mk">&rdquo;</span><p class="q">ربنا يبارك فيه فعلا شخصيه فى قمه الزوق والجدعنه</p><div class="who"><div class="whoin"><p class="n">Mohamed Salah</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">ربنا يبارك فيه من أحسن الناس ومش بيتاخر على حد في اي طليب</p><div class="who"><div class="whoin"><p class="n">محمد كمال</p><p class="s">تعليق على فيسبوك</p></div></div></article>
-      <article class="tc"><span class="mk">&rdquo;</span><p class="q">كل الاحترام والتقدير الغالي الذي لايدخر جهد لخدمة الزملاء</p><div class="who"><img class="av" src="fb-saber-jaber.jpg" alt=""><div class="whoin"><p class="n">صابر جابر</p><p class="s">تعليق على فيسبوك</p></div></div></article>
+      <article class="tc"><img class="av" src="fb-saber-jaber.jpg" alt=""><span class="mk">&rdquo;</span><p class="q">كل الاحترام والتقدير الغالي الذي لايدخر جهد لخدمة الزملاء</p><div class="who"><div class="whoin"><p class="n">صابر جابر</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">راجل محترم ويبخدم الناس كلها</p><div class="who"><div class="whoin"><p class="n">احمدشعيب</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">المحترم الخلوق القلب الطيب</p><div class="who"><div class="whoin"><p class="n">الخليفه محمود محمد البقري</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">شكر واجب من القلب لإنسانية أ. مرسي الجزار، على اتصاله الشخصي بي واطمئنانه على صحتي، وطلبه بعرضي على أفضل الأطباء المختصين بالقاهرة وعمل الجراحة الخاصة بي بمعهد ناصر. له مني ومن رجال إسعاف الزقازيق وافر الاحترام والتقدير.</p><div class="who"><p class="n">علي الجنيني</p><p class="s">منشور على فيسبوك — 31 مارس 2017</p></div></article>
@@ -193,9 +219,9 @@
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">شخصيه محترمه ربنا يبارك فيه ويكون عون لك الزملاء</p><div class="who"><div class="whoin"><p class="n">Bahaa Saleh</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">ربنا يسترها ويك يا استاذ مرسي محترم</p><div class="who"><div class="whoin"><p class="n">إسماعيل القرعى</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">الاستاذ مرسي من الشخصيات المحترمه جدا مش بيتاخر مع اي حد</p><div class="who"><div class="whoin"><p class="n">سيد فرغلي ابو شنب</p><p class="s">تعليق على فيسبوك</p></div></div></article>
-      <article class="tc"><span class="mk">&rdquo;</span><p class="q">ربنا يباركه ويجازيه كل خير المحترم بزياده</p><div class="who"><img class="av" src="fb-aly-gad.jpg" alt=""><div class="whoin"><p class="n">Aly Gad</p><p class="s">تعليق على فيسبوك</p></div></div></article>
-      <article class="tc"><span class="mk">&rdquo;</span><p class="q">ا مرسي من الشخصيات المحترمه ال بتخدم اي حد ومش بيتاخر عن حد ربنا يبارك في عمرة ويجعل عمله في ميزان حسناته</p><div class="who"><img class="av" src="fb-mohamed-elattar.jpg" alt=""><div class="whoin"><p class="n">محمد العطار</p><p class="s">تعليق على فيسبوك</p></div></div></article>
-      <article class="tc"><span class="mk">&rdquo;</span><p class="q">راجل محترم جدا وبيحب زملاؤه</p><div class="who"><img class="av" src="fb-mohamed-elmeshad.jpg" alt=""><div class="whoin"><p class="n">Mohamed Elmeshad</p><p class="s">تعليق على فيسبوك</p></div></div></article>
+      <article class="tc"><img class="av" src="fb-aly-gad.jpg" alt=""><span class="mk">&rdquo;</span><p class="q">ربنا يباركه ويجازيه كل خير المحترم بزياده</p><div class="who"><div class="whoin"><p class="n">Aly Gad</p><p class="s">تعليق على فيسبوك</p></div></div></article>
+      <article class="tc"><img class="av" src="fb-mohamed-elattar.jpg" alt=""><span class="mk">&rdquo;</span><p class="q">ا مرسي من الشخصيات المحترمه ال بتخدم اي حد ومش بيتاخر عن حد ربنا يبارك في عمرة ويجعل عمله في ميزان حسناته</p><div class="who"><div class="whoin"><p class="n">محمد العطار</p><p class="s">تعليق على فيسبوك</p></div></div></article>
+      <article class="tc"><img class="av" src="fb-mohamed-elmeshad.jpg" alt=""><span class="mk">&rdquo;</span><p class="q">راجل محترم جدا وبيحب زملاؤه</p><div class="who"><div class="whoin"><p class="n">Mohamed Elmeshad</p><p class="s">تعليق على فيسبوك</p></div></div></article>
       <article class="tc"><span class="mk">&rdquo;</span><p class="q">ربنا يبارك فيه شخصيه محترمه</p><div class="who"><div class="whoin"><p class="n">راضي ابوشنب</p><p class="s">تعليق على فيسبوك</p></div></div></article>
     </div>
   </section>
