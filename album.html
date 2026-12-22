@@ -52,14 +52,15 @@
 
   /* صفحة الذكرى */
   #mem { display:none; }
-  .stage.mem-mode { display:flex; align-items:center; justify-content:center; overflow:auto; background:#0A1E29;
+  .stage.mem-mode { display:flex; align-items:flex-start; justify-content:center; overflow:auto; background:#0A1E29;
     scrollbar-width:none; -ms-overflow-style:none; }
   .stage.mem-mode::-webkit-scrollbar { width:0; height:0; display:none; }
+  .stage.mem-mode #mem { margin:auto; }
   .stage.mem-mode img#plate { display:none; }
   .stage.mem-mode .fail { display:none !important; }
   .stage.mem-mode #mem { display:flex; }
 
-  .mem { flex-direction:column; gap:.85em; width:100%; max-width:940px; margin:0 auto;
+  .mem { flex-direction:column; gap:.85em; width:100%; max-width:940px; margin:auto;
     font-size:clamp(11.5px, 1.9vh, 18px); line-height:1.6; }
   .mem-card { background:#F7F3EA; border:1px solid #E6DCC7; border-radius:12px; padding:1.05em 1.1em .8em; }
   .mem-title { font-family:'Cairo',sans-serif; font-weight:800; font-size:1.28em; color:var(--navy);
