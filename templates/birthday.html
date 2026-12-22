@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تهنئة عيد ميلاد — قالب | مرسي الجزار</title>
+<meta name="description" content="قالب تهنئة عيد ميلاد بهوية الصفحة: غامق وذهبي، لوجو وعلم مصر، وتوقيع مرسي الجزار.">
+<meta name="theme-color" content="#07080A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;900&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{--night:#07080A;--card:#0B0D0F;--gold:#C9A227;--gold-soft:#E4CB86;--cream:#F2E7C9;
+    --body:#EDE7DA;--muted:#B9B2A2;--dim:#8E8878;--line:rgba(201,162,39,.32);}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--night);color:var(--body);font-family:'Tajawal',system-ui,sans-serif;
+    line-height:1.9;min-height:100vh;position:relative;overflow-x:hidden;}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.10;
+    background-image:repeating-linear-gradient(45deg,rgba(201,162,39,.5) 0 1px,transparent 1px 36px),
+      repeating-linear-gradient(-45deg,rgba(201,162,39,.5) 0 1px,transparent 1px 36px);}
+  a{color:var(--gold-soft);}
+  .top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:10px 14px;border-bottom:1px solid rgba(201,162,39,.35);background:rgba(7,8,10,.9);}
+  .top .back{font-family:'Cairo',sans-serif;font-weight:700;font-size:12.5px;text-decoration:none;
+    border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--gold-soft);white-space:nowrap;}
+  .top .tt{font-family:'Aref Ruqaa',serif;font-size:15px;color:var(--gold-soft);}
+  .top .lg{height:32px;width:auto;display:block;border-radius:5px;background:#fff;padding:2px 4px;}
+  .wrap{position:relative;z-index:2;max-width:840px;margin:0 auto;padding:26px 14px 46px;}
+  .card{position:relative;border-radius:20px;padding:2px;
+    background:linear-gradient(150deg,#8C6F22,var(--gold-soft) 30%,var(--gold) 55%,#8C6F22 80%,var(--gold-soft));
+    box-shadow:0 34px 80px -52px rgba(201,162,39,.7);}
+  .card-in{position:relative;border-radius:18px;overflow:hidden;text-align:center;padding:52px 24px 44px;
+    background:radial-gradient(circle at 50% -14%,rgba(201,162,39,.18),transparent 52%),
+      linear-gradient(180deg,#0C0E10 0%,#0A0B0D 60%,#0C0E10 100%);}
+  .card-in::after{content:"";position:absolute;inset:11px;border:1px solid rgba(201,162,39,.2);border-radius:12px;pointer-events:none;}
+  .marks{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:22px;}
+  .flag{width:58px;} .flag svg{display:block;width:100%;height:auto;}
+  .marks .lg2{height:40px;width:auto;display:block;border-radius:6px;background:#fff;padding:3px 5px;}
+  .kick{font-family:'Cairo',sans-serif;font-weight:700;font-size:clamp(11px,3vw,12.5px);letter-spacing:5px;
+    color:var(--gold-soft);margin:0 0 16px;opacity:.95;}
+  h1{font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(30px,7.6vw,52px);line-height:1.3;
+    color:#FFFDF7;margin:0 0 6px;text-shadow:0 3px 34px rgba(0,0,0,.6);}
+  .orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 22px;max-width:320px;}
+  .orn i{display:block;height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+  .orn b{display:block;width:8px;height:8px;transform:rotate(45deg);background:var(--gold-soft);box-shadow:0 0 16px rgba(201,162,39,.8);}
+  .nm{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(23px,5.8vw,34px);line-height:1.7;
+    color:var(--gold-soft);margin:0 0 8px;}
+  .role{font-family:'Cairo',sans-serif;font-weight:700;font-size:clamp(12.5px,3.4vw,15px);color:#DED6C4;margin:0 0 6px;}
+  .date{font-family:'Cairo',sans-serif;font-weight:700;font-size:clamp(11.5px,3.1vw,13px);letter-spacing:1.2px;
+    color:var(--muted);margin:0;}
+  .line{font-size:clamp(14.5px,4vw,17px);line-height:2.2;color:#FBF6E8;max-width:600px;margin:22px auto 0;}
+  .dua{font-size:clamp(15px,4.1vw,17.5px);line-height:2.2;color:#FBF6E8;max-width:600px;margin:24px auto 0;}
+  .sign{margin:34px auto 0;padding-top:22px;border-top:1px solid rgba(201,162,39,.3);max-width:440px;}
+  .sign .s1{display:block;font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(22px,5.6vw,28px);color:var(--gold-soft);line-height:1.6;}
+  .sign .s2{display:block;font-family:'Cairo',sans-serif;font-weight:600;font-size:clamp(11px,3.1vw,12.5px);color:var(--muted);line-height:1.9;}
+  .wm{position:absolute;left:14px;bottom:14px;width:58px;height:58px;border-radius:50%;object-fit:cover;
+    opacity:.34;filter:grayscale(.35) contrast(1.05);border:1px solid rgba(201,162,39,.5);z-index:2;}
+  .badge{position:absolute;right:16px;top:14px;z-index:4;font-family:'Cairo',sans-serif;font-weight:800;font-size:10px;
+    letter-spacing:2px;color:#0A0B0D;background:var(--gold-soft);border-radius:999px;padding:3px 10px;}
+  .note{font-family:'Cairo',sans-serif;font-size:11.5px;color:var(--dim);text-align:center;margin:16px auto 0;max-width:620px;}
+  .pair{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:0 auto;}
+  .pair .nm{margin:0;} .pair .amp{font-family:'Aref Ruqaa',serif;color:var(--gold);font-size:clamp(20px,5vw,28px);}
+  @media (max-width:520px){ .card-in{padding:40px 16px 36px;} .wm{width:46px;height:46px;left:10px;bottom:10px;} }
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="back" href="../greetings.html">&larr; رجوع</a>
+  <span class="tt">خالص التهاني</span>
+  <img class="lg" src="../logo-morsy-full.png" alt="مرسي الجزار">
+</div>
+<div class="wrap">
+<div class="card"><div class="card-in">
+<span class="badge">نموذج</span><img class="wm" src="../morsy-testi.webp" alt="مرسي الجزار">
+<div class="marks"><span class="flag" role="img" aria-label="علم جمهورية مصر العربية">
+<svg viewBox="0 0 96 64" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="fRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E02531"/><stop offset=".55" stop-color="#C4151F"/><stop offset="1" stop-color="#8E0B14"/></linearGradient>
+<linearGradient id="fWhite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#E8E1D0"/></linearGradient>
+<linearGradient id="fBlack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232323"/><stop offset="1" stop-color="#050505"/></linearGradient>
+<linearGradient id="fGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0DCA6"/><stop offset=".5" stop-color="#C9A227"/><stop offset="1" stop-color="#8C6F22"/></linearGradient>
+</defs><rect width="96" height="21.33" fill="url(#fRed)"/><rect y="21.33" width="96" height="21.33" fill="url(#fWhite)"/>
+<rect y="42.66" width="96" height="21.34" fill="url(#fBlack)"/>
+<g fill="url(#fGold)"><path d="M48 24.4c1.9 0 3.4 1.5 3.4 3.4 0 1.6-1.1 2.9-2.6 3.3l.9 1.4h-3.4l.9-1.4c-1.5-.4-2.6-1.7-2.6-3.3 0-1.9 1.5-3.4 3.4-3.4z"/>
+<path d="M44.6 31.2c-3.4-.7-6.6-2.3-9-4.9 3.7.2 7.1 1.5 9.9 3.7z"/><path d="M51.4 31.2c3.4-.7 6.6-2.3 9-4.9-3.7.2-7.1 1.5-9.9 3.7z"/>
+<path d="M46.4 33.4h3.2l-.5 8.4h-2.2z"/><path d="M46.9 41.4h2.2l-.6 4.4h-1z"/></g>
+<rect x=".6" y=".6" width="94.8" height="62.8" fill="none" stroke="url(#fGold)" stroke-width="1.2"/></svg></span><img class="lg2" src="../logo-morsy-full.png" alt="مرسي الجزار"></div>
+<p class="kick">خالص التهاني</p>
+<h1>كل سنة وأنت طيب</h1>
+<div class="orn"><i></i><b></b><i></i></div>
+<p class="nm">—</p>
+<p class="role">— الوظيفة / الإدارة —</p>
+<p class="date">عيد الميلاد: — — ٢٠٢٦</p>
+<p class="line">عقبال مية سنة يا رب، سنة أحلى من اللي قبلها، وكلها صحة ونجاح وتوفيق.</p>
+<div class="sign"><span class="s1">مرسي الجزار</span><span class="s2">خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية</span></div>
+</div></div>
+<p class="note">نموذج — الاسم والبيانات تتحط من شيت العاملين، والناقص يظهر «—».</p>
+</div>
+</body>
+</html>
