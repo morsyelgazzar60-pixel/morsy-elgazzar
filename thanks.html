@@ -86,6 +86,41 @@
   .fcard .role{font-family:'Cairo',sans-serif;font-weight:700;font-size:13.5px;color:rgba(246,239,225,.72);margin:8px 0 0;}
   .fcard .dua{font-family:'Reem Kufi',sans-serif;font-size:clamp(15px,1.9vw,19px);color:var(--copper-2);margin:16px 0 0;
     padding-top:16px;border-top:1px solid rgba(217,160,106,.28);}
+
+  /* button to the full post */
+  .fcard .postbtn{margin:20px 0 0;align-self:flex-start;display:inline-flex;align-items:center;gap:9px;
+    font-family:'Cairo',sans-serif;font-weight:800;font-size:13px;letter-spacing:.5px;text-decoration:none;
+    color:#141C2E;background:linear-gradient(160deg,var(--copper-2),var(--copper));
+    border:1px solid rgba(246,239,225,.3);padding:9px 20px;border-radius:999px;
+    box-shadow:0 12px 24px -16px rgba(0,0,0,.95);transition:background .22s,transform .22s;}
+  .fcard .postbtn:hover{background:linear-gradient(160deg,#E9B784,var(--copper-2));transform:translateY(-1px);}
+  .fcard .postbtn .ico{font-size:12px;line-height:1;color:#3A2313;}
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;
+    background:radial-gradient(ellipse at 50% 38%,#0E2138 0%,#08111F 62%,#050A13 100%);
+    padding:clamp(10px,2.4vw,28px);}
+  .lb.on{display:flex;}
+  body.lbopen{overflow:hidden;}
+  .lb-in{position:relative;width:min(1100px,97vw);display:flex;flex-direction:column;gap:10px;}
+  .lb-top{display:flex;align-items:center;justify-content:space-between;gap:14px;}
+  .lb-hint{font-family:'Cairo',sans-serif;font-weight:700;font-size:12px;letter-spacing:1.5px;color:rgba(246,239,225,.62);margin:0;}
+  .lb-x{width:34px;height:34px;flex:none;display:grid;place-items:center;cursor:pointer;
+    font-family:'Cairo',sans-serif;font-size:15px;line-height:1;color:var(--cream);
+    background:rgba(217,160,106,.16);border:1px solid rgba(217,160,106,.55);border-radius:999px;transition:.2s;}
+  .lb-x:hover{background:var(--copper);color:#141C2E;border-color:var(--copper);}
+  .lb-scroll{width:100%;overflow:auto;-webkit-overflow-scrolling:touch;border:1px solid rgba(217,160,106,.5);
+    border-radius:2px;background:#0A1526;box-shadow:0 34px 80px -34px #000;}
+  .lb img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain;}
+  .lb-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+  .lb-foot a{font-family:'Cairo',sans-serif;font-weight:800;font-size:12.5px;text-decoration:none;
+    color:var(--copper-2);border-bottom:1px solid rgba(217,160,106,.45);padding-bottom:2px;}
+  .lb-foot a:hover{color:var(--cream);border-color:var(--cream);}
+  .lb-foot span{font-family:'Cairo',sans-serif;font-weight:700;font-size:11.5px;letter-spacing:1px;color:rgba(246,239,225,.45);}
+  @media (max-width:640px){
+    .lb-scroll img{min-width:620px;max-height:none;}
+    .lb-hint{font-size:11px;letter-spacing:.5px;}
+    .lb-foot{justify-content:center;text-align:center;}
+  }
   /* grid */
   .grid-wrap{max-width:1080px;margin:0 auto;padding:clamp(34px,4.5vw,54px) clamp(14px,4vw,40px) clamp(46px,6vw,76px);}
   .grid{display:grid;align-items:start;gap:clamp(16px,2vw,24px);grid-template-columns:repeat(auto-fill,minmax(300px,1fr));}
@@ -179,6 +214,7 @@
         <h2>د. عادل سعد</h2>
         <p class="role">مستشار التدريب</p>
         <p class="dua">رحمه الله</p>
+        <a class="postbtn" href="adel-saad.jpg" data-lb="adel-saad.jpg" aria-label="افتح بوست د. عادل سعد كامل"><span class="ico">&#8599;</span> اضغط هنا</a>
       </div>
     </div>
   </section>
@@ -232,6 +268,34 @@
   <p><a href="index.html">morsyelgazzar60-pixel.github.io/morsy-elgazzar</a></p>
   <p class="s">مرسي الجزار — شكر وتقدير</p>
 </footer>
+
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="بوست د. عادل سعد">
+  <div class="lb-in">
+    <div class="lb-top">
+      <p class="lb-hint">البوست كامل</p>
+      <button class="lb-x" id="lbx" aria-label="إغلاق">&times;</button>
+    </div>
+    <div class="lb-scroll"><img id="lbimg" src="adel-saad.jpg" alt="بوست د. عادل سعد كامل"></div>
+    <div class="lb-foot">
+      <a href="adel-saad.jpg" target="_blank" rel="noopener">افتح الصورة بحجمها الكامل &#8599;</a>
+      <span>اضغط في أي مكان للإغلاق</span>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var lb=document.getElementById('lb'), img=document.getElementById('lbimg'), x=document.getElementById('lbx');
+  function open(src){ img.src=src; lb.classList.add('on'); lb.setAttribute('aria-hidden','false'); document.body.classList.add('lbopen'); }
+  function close(){ lb.classList.remove('on'); lb.setAttribute('aria-hidden','true'); document.body.classList.remove('lbopen'); }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-lb]'),function(a){
+    a.addEventListener('click',function(e){ e.preventDefault(); open(a.getAttribute('data-lb')); });
+  });
+  x.addEventListener('click',close);
+  lb.addEventListener('click',function(e){ if(e.target===lb||e.target.classList.contains('lb-in')||e.target.classList.contains('lb-top')) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
 
 </body>
 </html>
