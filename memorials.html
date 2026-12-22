@@ -20,9 +20,10 @@
     border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap;}
   .top .tt{font-family:'Aref Ruqaa',serif;font-size:16px;color:var(--gold-soft);}
   .top .lg{height:32px;width:auto;display:block;border-radius:5px;background:#fff;padding:2px 4px;}
+  .hero-img{position:absolute; inset:0; z-index:0; background:url('memorial-bg.jpg') center 45%/cover no-repeat;
+    filter:blur(1.5px) brightness(.46) saturate(.8); transform:scale(1.05);}
   .hero{position:relative;overflow:hidden;text-align:center;padding:64px 18px 56px;
-    background:radial-gradient(ellipse at 50% 20%,rgba(201,162,39,.18),transparent 60%),
-      linear-gradient(180deg,#0C0E10 0%,#08090B 70%,#07080A 100%);border-bottom:1px solid var(--line);}
+    background:linear-gradient(180deg,rgba(6,7,9,.86) 0%,rgba(10,8,6,.9) 60%,rgba(7,8,10,.96) 100%);border-bottom:1px solid var(--line);}
   .hero::after{content:"";position:absolute;inset:12px;border:1px solid rgba(201,162,39,.16);border-radius:16px;pointer-events:none;}
   .marks{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px;}
   .flag{width:64px;} .flag svg{display:block;width:100%;height:auto;}
@@ -45,6 +46,7 @@
   .gc .rd{font-family:'Cairo',sans-serif;font-weight:800;font-size:12.5px;color:var(--gold-soft);}
   .foot{max-width:900px;margin:0 auto 40px;padding:0 18px;text-align:center;font-size:12.5px;color:var(--dim);}
   .foot a{text-decoration:none;font-family:'Cairo',sans-serif;font-weight:700;}
+  .hero > *:not(.hero-img){position:relative;z-index:2;}
   @media (max-width:520px){ .hero{padding:44px 14px 40px;} .grid{padding:18px 8px 34px;gap:12px;} }
 </style>
 </head>
@@ -55,6 +57,7 @@
   <img class="lg" src="logo-morsy-full.png" alt="مرسي الجزار">
 </div>
 <header class="hero">
+  <span class="hero-img" aria-hidden="true"></span>
   <div class="marks"><span class="flag" role="img" aria-label="علم جمهورية مصر العربية">
 <svg viewBox="0 0 96 64" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="fRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E02531"/><stop offset=".55" stop-color="#C4151F"/><stop offset="1" stop-color="#8E0B14"/></linearGradient>
