@@ -61,6 +61,9 @@
 
   .foot{max-width:900px;margin:34px auto 44px;padding:0 20px;text-align:center;color:#8E8878;font-size:13px;}
   .foot .credit{font-family:'Cairo',sans-serif;font-weight:700;color:#C9BFA6;font-size:13.5px;}
+  .foot .visitor-line{display:flex;width:fit-content;align-items:center;gap:8px;margin:14px auto 0;padding:5px 15px;border:1px solid rgba(201,162,39,.35);border-radius:999px;background:rgba(201,162,39,.07);font-size:11.5px;letter-spacing:.3px;color:#B9AE93;}
+  .foot .visitor-line[hidden]{display:none;}
+  .foot .visitor-line .vc-num{font-family:'Cairo',sans-serif;font-weight:700;color:#E4CB86;font-variant-numeric:tabular-nums;letter-spacing:0;}
   @media (max-width:560px){
     .cover{min-height:66vh;}
     .nav{width:40px;height:40px;font-size:19px;}
@@ -142,6 +145,10 @@
 
 <footer class="foot">
   <p class="credit">إعداد مرسي الجزار — خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية</p>
+  <div class="visitor-line" id="visitorLine" hidden>
+    <span>عدد الزوار</span>
+    <span class="vc-num" id="visitorNum">0</span>
+  </div>
   <p>الصور من أرشيف الصفحة — <a href="lectures.html">رجوع إلى المحاضرات والدورات</a></p>
 </footer>
 
@@ -232,6 +239,30 @@
                    .catch(function(){ say('لينك الصورة: ' + url); });
     }
   });
+})();
+</script>
+<script>
+/* visitor counter: same as the home page, external no-server counter */
+(function(){
+  var box = document.getElementById('visitorLine');
+  var num = document.getElementById('visitorNum');
+  if(!box || !num) return;
+  function show(v){
+    if(typeof v !== 'number' || !isFinite(v) || v <= 0) return;
+    num.textContent = v.toLocaleString('en-US');
+    box.hidden = false;
+  }
+  function fallback(){
+    window.__vcCb = function(d){ if(d && typeof d.site_pv === 'number') show(d.site_pv); };
+    var sc = document.createElement('script');
+    sc.src = 'https://busuanzi.ibruce.info/busuanzi?jsonpCallback=__vcCb';
+    sc.onerror = function(){};
+    document.body.appendChild(sc);
+  }
+  fetch('https://abacus.jasoncameron.dev/hit/morsyelgazzar60-pixel/morsy-elgazzar', {cache:'no-store'})
+    .then(function(r){ return r.ok ? r.json() : Promise.reject(new Error('http')); })
+    .then(function(d){ if(d && typeof d.value === 'number') show(d.value); else fallback(); })
+    .catch(fallback);
 })();
 </script>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
