@@ -32,9 +32,9 @@
     padding:10px 16px; background:rgba(6,7,10,.86); backdrop-filter:blur(10px);
     border-bottom:1px solid rgba(201,162,39,.22);}
   .top .lg{height:24px; width:auto; max-width:120px; object-fit:contain; display:block; opacity:.95;}
-  .top .tt{font-family:'Aref Ruqaa',serif; font-size:16px; color:var(--gold-l); flex:1; text-align:center;
-    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-  .top .back{font-family:'Cairo',sans-serif; font-weight:700; font-size:13px; text-decoration:none; color:var(--gold-l);
+  .top .tt{font-family:'Aref Ruqaa',serif; font-size:clamp(19px,2.3vw,26px); font-weight:700; color:var(--gold-l);
+    flex:1; text-align:center; white-space:nowrap; overflow:visible; line-height:1.5;}
+  .top .back{font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px; text-decoration:none; color:var(--gold-l);
     border:1px solid rgba(201,162,39,.42); border-radius:999px; padding:6px 14px; white-space:nowrap;}
 
   /* ===== HERO ===== */
@@ -47,7 +47,7 @@
   .hero::after{content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
     background:linear-gradient(270deg, rgba(6,7,10,.96) 0%, rgba(6,7,10,.88) 38%, rgba(6,7,10,.3) 66%, rgba(6,7,10,.1) 100%);}
   .hero-in{position:relative; z-index:2; width:100%; max-width:1240px; margin:0 auto; padding:64px 40px 52px; display:flex; justify-content:center;}
-  .hero-txt{max-width:min(84%,860px); margin:0; position:relative; z-index:3; text-align:right;}
+  .hero-txt{max-width:min(92%,1010px); margin:0; position:relative; z-index:3; text-align:right;}
   .hero-txt::before{content:""; position:absolute; top:6px; bottom:6px; right:-26px; width:1px;
     background:linear-gradient(180deg,transparent,rgba(201,162,39,.55),transparent);}
   .scroll-hint{display:inline-flex; align-items:center; gap:9px; margin-top:34px; font-family:'Cairo',sans-serif;
@@ -55,7 +55,7 @@
   .scroll-hint span{display:block; width:1px; height:26px; background:linear-gradient(180deg,var(--gold),transparent);}
   .kick{font-family:'Cairo',sans-serif; font-weight:800; font-size:12px; letter-spacing:6px; color:var(--gold); margin:0 0 20px;}
   .hero h1{font-family:'Aref Ruqaa',serif; font-weight:700; margin:0; color:#FFFDF5;
-    font-size:clamp(38px,6.6vw,80px); line-height:1.32; letter-spacing:0;
+    font-size:clamp(17px,4.2vw,62px); line-height:1.34; letter-spacing:0; white-space:nowrap;
     text-shadow:0 18px 50px rgba(0,0,0,.75);}
   .hero .rule{display:flex; align-items:center; gap:12px; margin:22px 0 20px; max-width:330px;}
   .hero .rule i{height:1px; flex:1; background:linear-gradient(90deg,var(--gold),transparent);}
@@ -137,6 +137,14 @@
       -webkit-mask-image:none; mask-image:none;}
     .story p{font-size:17.5px; line-height:2.05; text-align:right;}
   }
+  @media(max-width:560px){
+    .hero-in{padding:0 14px 40px;}
+    .hero h1{font-size:calc(7.6vw - 1px);}
+    .top{padding:9px 10px; gap:6px;}
+    .top .lg{height:20px; max-width:88px;}
+    .top .tt{font-size:18px;}
+    .top .back{font-size:11px; padding:5px 9px;}
+  }
 </style>
 </head>
 <body>
@@ -152,7 +160,7 @@
   <div class="hero-in">
     <div class="hero-txt">
       <p class="kick">ذكرى سنوية</p>
-      <h1>سامى عبدربه<br>عبدربه الدى</h1>
+      <h1>سامى عبدربه عبدربه الدى</h1>
       <div class="rule"><b></b><i></i></div>
       <p class="role">مسعف وسائق على سيارة إسعاف — فرع البحيرة، هيئة الإسعاف المصرية</p>
       <p class="dates"><b>٢٣ أغسطس ١٩٨٣</b> — <b>٢٢ ديسمبر ٢٠٢٠</b></p>
