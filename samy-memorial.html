@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سامى عبدربه عبدربه الدى — رحلوا وبقت ذكراهم | مرسي الجزار</title>
+<meta name="description" content="ذكرى الشهيد سامى عبدربه عبدربه الدى، سائق سيارة إسعاف طبية مجهزة بفرع البحيرة، لحق بأخيه الأكبر جمعه بعد شهرين — أخوان ضحّوا بأنفسهم وهم ينقذون المرضى المصابين بفيروس كورونا.">
+<meta name="theme-color" content="#07080A">
+<meta property="og:type" content="article">
+<meta property="og:title" content="سامى عبدربه عبدربه الدى — رحلوا وبقت ذكراهم">
+<meta property="og:image" content="samy-portrait.jpg">
+<meta property="og:locale" content="ar_EG">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#06070A; --night2:#0A0B0E; --panel:#0C0E11;
+    --gold:#C9A227; --gold-l:#E9D69A; --cream:#F4EAD2; --body:#E8E2D4;
+    --muted:#B7B0A0; --dim:#8A8474; --line:rgba(201,162,39,.30);
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth;}
+  body{margin:0; background:var(--night); color:var(--body);
+    font-family:'Tajawal',system-ui,sans-serif; line-height:2.05; font-size:18px;
+    background-image:radial-gradient(ellipse 90% 55% at 50% -10%, rgba(201,162,39,.10), transparent 62%);}
+  a{color:var(--gold-l);}
+  img{max-width:100%;}
+
+  /* ===== top bar ===== */
+  .top{position:sticky; top:0; z-index:30; display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding:10px 16px; background:rgba(6,7,10,.86); backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(201,162,39,.22);}
+  .top .lg{height:24px; width:auto; max-width:120px; object-fit:contain; display:block; opacity:.95;}
+  .top .tt{font-family:'Aref Ruqaa',serif; font-size:clamp(19px,2.3vw,26px); font-weight:700; color:var(--gold-l);
+    flex:1; text-align:center; white-space:nowrap; overflow:visible; line-height:1.5;}
+  .top .back{font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px; text-decoration:none; color:var(--gold-l);
+    border:1px solid rgba(201,162,39,.42); border-radius:999px; padding:6px 14px; white-space:nowrap;}
+
+  /* ===== HERO ===== */
+  .hero{position:relative; overflow:hidden; min-height:min(86vh,760px); display:flex; align-items:center;}
+  .hero-photo{position:absolute; top:0; bottom:0; left:0; width:min(40%,470px); z-index:0;}
+  .hero-photo img{height:100%; width:auto; position:absolute; top:0; left:0; display:block;
+    filter:grayscale(1) sepia(.62) hue-rotate(-8deg) saturate(1.35) contrast(1.1) brightness(.92);
+    -webkit-mask-image:linear-gradient(to right, #000 0%, #000 48%, rgba(0,0,0,.55) 76%, transparent 100%);
+    mask-image:linear-gradient(to right, #000 0%, #000 48%, rgba(0,0,0,.55) 76%, transparent 100%);}
+  .hero::after{content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+    background:linear-gradient(270deg, rgba(6,7,10,.96) 0%, rgba(6,7,10,.88) 38%, rgba(6,7,10,.3) 66%, rgba(6,7,10,.1) 100%);}
+  .hero-in{position:relative; z-index:2; width:100%; max-width:1240px; margin:0 auto; padding:64px 40px 52px; display:flex; justify-content:center;}
+  .hero-txt{max-width:min(92%,1010px); margin:0; position:relative; z-index:3; text-align:right;}
+  .hero-txt::before{content:""; position:absolute; top:6px; bottom:6px; right:-26px; width:1px;
+    background:linear-gradient(180deg,transparent,rgba(201,162,39,.55),transparent);}
+  .scroll-hint{display:inline-flex; align-items:center; gap:9px; margin-top:34px; font-family:'Cairo',sans-serif;
+    font-weight:700; font-size:12.5px; letter-spacing:2px; color:var(--dim); text-decoration:none;}
+  .scroll-hint span{display:block; width:1px; height:26px; background:linear-gradient(180deg,var(--gold),transparent);}
+  .kick{font-family:'Cairo',sans-serif; font-weight:800; font-size:12px; letter-spacing:6px; color:var(--gold); margin:0 0 20px;}
+  .hero h1{font-family:'Aref Ruqaa',serif; font-weight:700; margin:0; color:#FFFDF5;
+    font-size:clamp(17px,4.2vw,62px); line-height:1.34; letter-spacing:0; white-space:nowrap;
+    text-shadow:0 18px 50px rgba(0,0,0,.75);}
+  .hero .rule{display:flex; align-items:center; gap:12px; margin:22px 0 20px; max-width:330px;}
+  .hero .rule i{height:1px; flex:1; background:linear-gradient(90deg,var(--gold),transparent);}
+  .hero .rule b{width:8px; height:8px; transform:rotate(45deg); background:var(--gold); display:block;}
+  .hero .role{font-family:'Cairo',sans-serif; font-weight:700; font-size:clamp(15px,2.1vw,19px); color:var(--gold-l); margin:0 0 14px;}
+  .hero .dates{font-family:'Cairo',sans-serif; font-weight:600; font-size:clamp(13px,1.8vw,15.5px); color:var(--muted); margin:0;}
+  .hero .dates b{color:var(--cream); font-weight:800;}
+
+  /* ===== QUOTE BAND ===== */
+  .band{position:relative; padding:clamp(54px,8vw,104px) 26px; text-align:center;
+    border-top:1px solid rgba(201,162,39,.22); border-bottom:1px solid rgba(201,162,39,.22);
+    background:linear-gradient(180deg, rgba(201,162,39,.055), rgba(201,162,39,0) 60%),
+      radial-gradient(ellipse 70% 100% at 50% 0%, rgba(201,162,39,.10), transparent 70%);}
+  .band .qwho{font-family:'Cairo',sans-serif; font-weight:800; font-size:12px; letter-spacing:5px; color:var(--gold); margin:0 0 22px;}
+  .band blockquote{position:relative; margin:0 auto; max-width:960px;
+    font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(27px,4.6vw,54px); line-height:1.72;
+    background:linear-gradient(180deg,#FFF9E8,#E9D69A 52%,#C9A227);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;}
+    .band blockquote .cq{font-size:1.25em; line-height:1; padding:0 2px;}
+  .band blockquote::before{content:"”"; position:absolute; top:-46px; right:-6px; font-size:clamp(80px,10vw,140px);
+    color:rgba(201,162,39,.16); -webkit-text-fill-color:rgba(201,162,39,.16); line-height:1;}
+  .band .qfoot{margin:30px 0 0; font-family:'Cairo',sans-serif; font-weight:600; font-size:clamp(13px,1.7vw,15px); color:var(--dim);}
+  .band .qdua{margin:16px 0 0; font-family:'Amiri',serif; font-weight:700; font-size:clamp(15px,2vw,18.5px); line-height:1.9; color:#CDA45F; letter-spacing:.2px;}
+  .band .qlink{display:inline-flex; align-items:center; gap:9px; margin-top:16px; font-family:'Cairo',sans-serif; font-weight:700; font-size:clamp(13px,1.7vw,15.5px); color:var(--gold-l); text-decoration:none; border-bottom:1px solid rgba(201,162,39,.38); padding-bottom:4px; transition:color .25s ease, border-color .25s ease;}
+  .band .qlink:hover{color:#FFF7E2; border-color:var(--gold);}
+  .band .qlink i{font-style:normal; font-size:1.1em; line-height:1; transform:translateY(-1px);}
+  @media (max-width:520px){ .band .qlink{display:inline-block; line-height:1.9;} }
+
+  /* ===== STORY (text wraps around the photo) ===== */
+  .story-wrap{max-width:1180px; margin:0 auto; padding:clamp(48px,7vw,96px) 26px;}
+  .story{max-width:820px; margin:0 auto;}
+  .story .lead-photo{float:right; width:min(38%,340px); margin:6px 0 18px 34px; shape-outside:margin-box;}
+  .story .lead-photo img{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:50% 22%;
+    border:0; border-radius:0;
+    filter:grayscale(1) sepia(.62) hue-rotate(-8deg) saturate(1.35) contrast(1.1) brightness(.9);
+    -webkit-mask-image:radial-gradient(ellipse closest-side at 50% 48%, #000 60%, rgba(0,0,0,.5) 85%, transparent 100%);
+    mask-image:radial-gradient(ellipse closest-side at 50% 48%, #000 60%, rgba(0,0,0,.5) 85%, transparent 100%);}
+  .story p{margin:0 0 26px; font-size:clamp(18px,2.15vw,22px); line-height:2.15; color:var(--body);
+    text-align:justify; text-justify:inter-word; -webkit-hyphens:none;}
+  
+  .story .hl{font-family:'Amiri',serif; font-weight:700; font-size:1.08em; color:#F3DE9E;
+    line-height:1.9; padding:0 1px;}
+  .story .hl2{font-family:'Amiri',serif; font-weight:700; font-size:1.08em; color:var(--gold-l);
+    line-height:1.9; padding:0 1px;}
+  .story .h2{font-family:'Cairo',sans-serif; font-weight:900; font-size:clamp(19px,2.6vw,25px); color:var(--cream); margin:0 0 26px;}
+  .story .h2 span{color:var(--gold);}
+
+  /* ===== TIMELINE ===== */
+  .tl{max-width:900px; margin:0 auto; padding:0 26px clamp(50px,7vw,90px);}
+  .tl h3{font-family:'Cairo',sans-serif; font-weight:900; font-size:clamp(19px,2.6vw,25px); color:var(--cream); margin:0 0 34px; text-align:center;}
+  .tl-row{position:relative; display:flex; gap:22px; padding:0 0 34px 0; align-items:flex-start;}
+  .tl-row::before{content:""; position:absolute; top:14px; bottom:-2px; right:9px; width:1px;
+    background:linear-gradient(180deg,var(--gold),rgba(201,162,39,.15));}
+  .tl-row:last-child::before{display:none;}
+  .tl-dot{flex:0 0 auto; width:19px; height:19px; margin-top:6px; transform:rotate(45deg);
+    border:1px solid var(--gold); background:rgba(201,162,39,.18);}
+  .tl-body{flex:1 1 auto;}
+  .tl-date{font-family:'Cairo',sans-serif; font-weight:800; font-size:clamp(12.5px,1.7vw,14px); letter-spacing:2.4px; color:var(--gold); margin:0 0 6px;}
+  .tl-name{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(21px,3vw,29px); color:#FFFCF2; margin:0 0 4px; line-height:1.6;}
+  .tl-note{font-size:clamp(15px,1.9vw,17.5px); color:var(--muted); margin:0; line-height:1.95;}
+
+  /* ===== DUA + SIGN ===== */
+  .close{max-width:900px; margin:0 auto; padding:clamp(46px,6vw,80px) 26px clamp(60px,8vw,96px); text-align:center;
+    border-top:1px solid rgba(201,162,39,.22);}
+  .dua{font-family:'Amiri',serif; font-weight:700; font-size:clamp(21px,2.9vw,30px); line-height:2.1; color:#FBF4E2;
+    max-width:760px; margin:0 auto 40px;}
+  .sign{max-width:520px; margin:0 auto; padding-top:26px; border-top:1px solid rgba(201,162,39,.3);}
+  .sign .s1{display:block; font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(26px,3.6vw,34px); color:var(--gold-l); line-height:1.6;}
+  .sign .s2{display:block; font-family:'Cairo',sans-serif; font-weight:600; font-size:clamp(13px,1.8vw,15px); color:var(--muted); line-height:1.9; margin-top:4px;}
+  .foot{text-align:center; font-family:'Cairo',sans-serif; font-size:12.5px; color:var(--dim); padding:0 20px 44px;}
+  .foot a{text-decoration:none;}
+
+  @media (max-width:860px){
+    .hero{display:block; min-height:0; padding-top:0;}
+    .hero-photo{position:relative; inset:auto; width:100%; height:min(54vh,460px); overflow:hidden;}
+    .hero-photo img{position:absolute; top:0; left:50%; transform:translateX(-50%); height:100%; width:auto;
+      -webkit-mask-image:linear-gradient(to bottom, #000 0%, #000 62%, rgba(0,0,0,.5) 84%, transparent 100%);
+      mask-image:linear-gradient(to bottom, #000 0%, #000 62%, rgba(0,0,0,.5) 84%, transparent 100%);}
+    .hero::after{background:linear-gradient(180deg, rgba(6,7,10,0) 34%, rgba(6,7,10,.72) 74%, rgba(6,7,10,1) 100%);}
+    .hero-in{padding:0 20px 40px; margin-top:-14px; display:block;}
+    .hero-txt{max-width:100%; margin:0;}
+    .hero-txt::before{display:none;}
+    .story .lead-photo{float:none; width:100%; margin:0 0 24px;}
+    .story .lead-photo img{aspect-ratio:1/1; object-position:50% 18%;
+      -webkit-mask-image:none; mask-image:none;}
+    .story p{font-size:17.5px; line-height:2.05; text-align:right;}
+  }
+  @media(max-width:560px){
+    .hero-in{padding:0 14px 40px;}
+    .hero h1{font-size:calc(7.6vw - 1px);}
+    .top{padding:9px 10px; gap:6px;}
+    .top .lg{height:20px; max-width:88px;}
+    .top .tt{font-size:18px;}
+    .top .back{font-size:11px; padding:5px 9px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <img class="lg" src="logo-morsy-white.png" alt="مرسي الجزار" width="207" height="68">
+  <span class="tt">رحلوا وبقت ذكراهم</span>
+  <a class="back" href="memorials.html">&larr; الرئيسية</a>
+</div>
+
+<header class="hero">
+  <div class="hero-photo"><img src="samy-photo.jpg" alt="صورة الشهيد سامى عبدربه عبدربه الدى" width="1120" height="1120"></div>
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="kick">ذكرى سنوية</p>
+      <h1>سامى عبدربه عبدربه الدى</h1>
+      <div class="rule"><b></b><i></i></div>
+      <p class="role">سائق سيارة إسعاف طبية مجهزة — فرع البحيرة، هيئة الإسعاف المصرية</p>
+      <p class="dates"><b>٢٣ أغسطس ١٩٨٣</b> — <b>٢٢ ديسمبر ٢٠٢٠</b></p>
+      <a class="scroll-hint" href="#story"><span></span>اقرأ حكايته</a>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <p class="qwho">سامى عبدربه عبدربه الدى</p>
+  <blockquote>أخوه سبقه بشهرين — ضحّوا بأنفسهم وهم يُنقذون المرضى المصابين بفيروس كورونا<span class="cq">“</span></blockquote>
+  <p class="qfoot">جمعه، الشهيد الخامس عشر — ٢٢ أكتوبر ٢٠٢٠ · سامى، الشهيد العشرون — ٢٢ ديسمبر ٢٠٢٠</p>
+  <p class="qdua">رحمهما الله وأسكنهما فسيح جناته، ورزق أهلهما الصبر والسلوان</p>
+  <a class="qlink" href="index.html#shuhada">اطلع على تضحيات أبطال هيئة الإسعاف المصرية نتيجة الاصابة بفيروس كورونا <i>←</i></a>
+</section>
+
+<div class="story-wrap" id="story">
+  <article class="story">
+    <p class="h2">حكاية <span>أخوين</span></p>
+    <figure class="lead-photo"><img src="samy-photo.jpg" alt="سامى عبدربه عبدربه الدى" width="1120" height="1120"></figure>
+    <p class="first">في الثاني والعشرين من أكتوبر ٢٠٢٠ استُشهد <span class="hl">جمعه عبدربه عبدربه الدى</span>، أخوه الأكبر، بعد أن انتقلت إليه العدوى وهو يؤدي واجبه على سيارة الإسعاف. وبعد <span class="hl">شهرين بالضبط</span>، في الثاني والعشرين من ديسمبر من العام نفسه، لحق به سامى شهيدًا بالعدوى نفسها.</p>
+    <p>أخوان من أسرة واحدة، على خط إسعاف واحد: <span class="hl2">ضحّوا بأنفسهم وهم يُنقذون المرضى المصابين بفيروس كورونا</span>، في أيام كانت فيها الأنفاس معدودة وكثيرون يخشون الاقتراب.</p>
+    <p>كان سامى يعمل سائق سيارة إسعاف طبية مجهزة: ينقل المصابين، ويقف في الصف الأول، ولم يتوقف بعد رحيل أخيه، ولم يقل إن الدور انتهى عنده. عاد إلى السيارة، وواصل الليل بالنهار، حتى انتقلت إليه العدوى.</p>
+    <p>رحل عن سبعة وثلاثين عامًا، شهيدًا في المواجهة نفسها — <span class="hl">الشهيد العشرون</span> من شهداء الهيئة في مواجهة الجائحة — بعد أن أدى واجبه إلى آخره، من غير أن ينتظر شكرًا أو مقابلًا.</p>
+  </article>
+</div>
+
+<section class="tl">
+  <h3>خط الزمن</h3>
+  <div class="tl-row">
+    <span class="tl-dot" aria-hidden="true"></span>
+    <div class="tl-body">
+      <p class="tl-date">٢٢ أكتوبر ٢٠٢٠</p>
+      <p class="tl-name">جمعه عبدربه عبدربه الدى</p>
+      <p class="tl-note">الأخ الأكبر — الشهيد الخامس عشر من شهداء الهيئة</p>
+    </div>
+  </div>
+  <div class="tl-row">
+    <span class="tl-dot" aria-hidden="true"></span>
+    <div class="tl-body">
+      <p class="tl-date">٢٢ ديسمبر ٢٠٢٠</p>
+      <p class="tl-name">سامى عبدربه عبدربه الدى</p>
+      <p class="tl-note">الأخ الأصغر — الشهيد العشرون، بعد أخيه بشهرين</p>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <p class="dua">اللهم اغفر له وارحمه، وارزق أهله وأولاده الصبر والسلوان، واجعل قبره روضة من رياض الجنة، وجميع موتى المسلمين.</p>
+  <div class="sign">
+    <span class="s1">مرسي الجزار</span>
+    <span class="s2">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</span>
+  </div>
+</section>
+
+<footer class="foot"><a href="memorials.html">رحلوا وبقت ذكراهم</a> &nbsp;·&nbsp; صفحة تذكارية لشهداء هيئة الإسعاف المصرية</footer>
+
+</body>
+</html>
