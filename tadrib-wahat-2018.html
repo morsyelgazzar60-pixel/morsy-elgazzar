@@ -41,8 +41,12 @@
   .g-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px;}
   .g-head h2{font-family:'Cairo',sans-serif;font-weight:800;font-size:19px;margin:0;color:#F3E7C8;}
   .cnt{font-family:'Cairo',sans-serif;font-weight:800;font-size:13px;color:#B9B2A2;}
-  .stage{position:relative;background:#0D0F12;border:1px solid rgba(228,203,134,.22);border-radius:16px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45);}
-  .stage img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain;background:#0D0F12;}
+  .stage{position:relative;background:linear-gradient(180deg,#141210 0%,#0A0B0D 100%);border:1px solid rgba(201,162,39,.50);border-radius:20px;padding:10px;box-shadow:0 24px 60px -30px rgba(0,0,0,.85), inset 0 0 0 1px rgba(228,203,134,.10);}
+  .stage::after{content:"";position:absolute;inset:4px;border:1px solid rgba(201,162,39,.22);border-radius:17px;pointer-events:none;}
+  .stage-inner{position:relative;padding:6px;background:#FFFFFF;border-radius:14px;box-shadow:0 10px 26px -18px rgba(0,0,0,.9);}
+  .stage img{display:block;width:100%;height:auto;max-height:74vh;object-fit:contain;background:#0D0F12;border-radius:10px;}
+  .cap{font-family:'Cairo',sans-serif;font-weight:600;font-size:12.5px;color:#CBB27A;text-align:center;margin:10px 0 2px;letter-spacing:.2px;}
+  .cap span{color:#8E8878;font-weight:400;}
   .nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid rgba(228,203,134,.45);background:rgba(7,8,10,.6);color:#F3E7C8;font-size:22px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;user-select:none;}
   .nav:hover{background:rgba(201,162,39,.85);color:#141005;}
   .nav.prev{right:12px;}
@@ -99,7 +103,10 @@
     <div class="cnt" id="cnt">١ / ١٥</div>
   </div>
   <div class="stage">
-    <img id="shot" src="w01.webp" alt="تدريب الدعم النفسي — إسعاف طريق الواحات البحرية" width="960" height="720">
+    <div class="stage-inner">
+      <img id="shot" src="w01.webp" alt="تدريب الدعم النفسي — إسعاف طريق الواحات البحرية" width="960" height="720">
+    </div>
+    <p class="cap">تدريب الدعم النفسي للعاملين بهيئة الإسعاف المصرية <span>— أبريل ٢٠١٨</span></p>
     <button class="nav prev" id="prev" aria-label="الصورة السابقة">›</button>
     <button class="nav next" id="next" aria-label="الصورة التالية">‹</button>
   </div>
