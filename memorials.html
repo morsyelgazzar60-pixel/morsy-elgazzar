@@ -4,97 +4,156 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>رحلوا وبقت ذكراهم — باب الذكرى | مرسي الجزار</title>
-<meta name="description" content="باب الذكرى: صفحات ذكرى الشهداء والمتوفين من أبناء هيئة الإسعاف المصرية، بهوية الصفحة.">
+<meta name="description" content="باب الذكرى: صفحات ذكرى شهداء ومتوفّين من أبناء هيئة الإسعاف المصرية — صفحة سامى عبدربه عبدربه الدى وقوالب الذكرى.">
 <meta name="theme-color" content="#07080A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;900&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root{--night:#07080A;--gold:#C9A227;--gold-soft:#E4CB86;--cream:#F2E7C9;--body:#EDE7DA;--muted:#B9B2A2;--dim:#8E8878;--line:rgba(201,162,39,.32);}
+  :root{--night:#07080A;--night2:#0B0D0F;--gold:#C9A227;--gold-l:#E4CB86;--cream:#F5EDD8;--body:#EDE7DA;--muted:#B9B2A2;--dim:#8E8878;--line:rgba(201,162,39,.3);}
   *{box-sizing:border-box;}
-  body{margin:0;background:var(--night);color:var(--body);font-family:'Tajawal',system-ui,sans-serif;line-height:1.9;}
-  a{color:var(--gold-soft);}
-  .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;
-    padding:10px 14px;background:rgba(7,8,10,.94);border-bottom:1px solid rgba(201,162,39,.35);}
-  .top .back{font-family:'Cairo',sans-serif;font-weight:700;font-size:12.5px;text-decoration:none;color:var(--gold-soft);
-    border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap;}
-  .top .tt{font-family:'Aref Ruqaa',serif;font-size:16px;color:var(--gold-soft);}
-  .top .lg{height:32px;width:auto;display:block;border-radius:5px;background:#fff;padding:2px 4px;}
-  .hero-img{position:absolute; inset:0; z-index:0; background:url('memorial-bg.jpg') center 45%/cover no-repeat;
-    filter:blur(1.5px) brightness(.46) saturate(.8); transform:scale(1.05);}
-  .hero{position:relative;overflow:hidden;text-align:center;padding:64px 18px 56px;
-    background:linear-gradient(180deg,rgba(6,7,9,.86) 0%,rgba(10,8,6,.9) 60%,rgba(7,8,10,.96) 100%);border-bottom:1px solid var(--line);}
-  .hero::after{content:"";position:absolute;inset:12px;border:1px solid rgba(201,162,39,.16);border-radius:16px;pointer-events:none;}
-  .marks{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px;}
-  .flag{width:64px;} .flag svg{display:block;width:100%;height:auto;}
-  .marks .lg2{height:44px;width:auto;display:block;border-radius:6px;background:#fff;padding:3px 6px;}
-  .kick{font-family:'Cairo',sans-serif;font-weight:700;font-size:clamp(11px,3vw,12.5px);letter-spacing:5px;color:var(--gold-soft);margin:0 0 14px;}
-  h1{font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(32px,8vw,58px);line-height:1.3;color:#FFFDF7;margin:0;
-    text-shadow:0 4px 40px rgba(0,0,0,.7);}
-  .orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px auto 18px;max-width:320px;}
-  .orn i{display:block;height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
-  .orn b{display:block;width:9px;height:9px;transform:rotate(45deg);background:var(--gold-soft);box-shadow:0 0 18px rgba(201,162,39,.8);}
-  .sub{font-family:'Cairo',sans-serif;font-weight:600;font-size:clamp(12.5px,3.4vw,14.5px);color:var(--muted);margin:0;}
-  .grid{max-width:1000px;margin:0 auto;padding:26px 12px 46px;display:grid;gap:16px;
-    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
-  .gc{display:block;text-decoration:none;background:#0B0D0F;border:1px solid var(--line);border-radius:16px;
-    padding:26px 20px;transition:border-color .2s,transform .2s,box-shadow .2s;}
-  .gc:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 22px 50px -34px rgba(201,162,39,.7);}
-  .gc .t{font-family:'Cairo',sans-serif;font-weight:900;font-size:19px;color:var(--cream);margin:0 0 6px;line-height:1.6;}
-  .gc .r{font-family:'Cairo',sans-serif;font-weight:600;font-size:12.5px;color:var(--muted);margin:0 0 10px;line-height:1.9;}
-  .gc .d{font-family:'Cairo',sans-serif;font-weight:700;font-size:11.5px;letter-spacing:1px;color:var(--gold-soft);margin:0 0 16px;}
-  .gc .rd{font-family:'Cairo',sans-serif;font-weight:800;font-size:12.5px;color:var(--gold-soft);}
-  .foot{max-width:900px;margin:0 auto 40px;padding:0 18px;text-align:center;font-size:12.5px;color:var(--dim);}
-  .foot a{text-decoration:none;font-family:'Cairo',sans-serif;font-weight:700;}
-  .hero > *:not(.hero-img){position:relative;z-index:2;}
-  @media (max-width:520px){ .hero{padding:44px 14px 40px;} .grid{padding:18px 8px 34px;gap:12px;} }
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--night);color:var(--body);font-family:'Tajawal',system-ui,sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased;}
+  a{color:var(--gold-l);text-decoration:none;}
+
+  /* ===== TOP BAR ===== */
+  .top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:14px;
+    padding:9px 16px;background:rgba(7,8,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,39,.28);}
+  .top .lg{height:30px;width:auto;display:block;}
+  .top .tt{font-family:'Aref Ruqaa',serif;font-size:15px;color:var(--gold-l);white-space:nowrap;}
+  .top .back{font-family:'Cairo',sans-serif;font-weight:700;font-size:12px;color:var(--gold-l);
+    border:1px solid var(--line);border-radius:999px;padding:5px 13px;white-space:nowrap;}
+
+  /* ===== GATE HERO ===== */
+  .gate{position:relative;overflow:hidden;min-height:calc(100vh - 52px);display:flex;align-items:center;justify-content:center;
+    text-align:center;padding:clamp(60px,11vh,130px) 20px clamp(54px,9vh,100px);}
+  .gate .bg{position:absolute;inset:0;z-index:0;background:url('memorial-bg.jpg') center 42%/cover no-repeat;
+    filter:grayscale(.35) brightness(.62) saturate(.85) contrast(1.02);transform:scale(1.06);}
+  .gate .veil{position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:radial-gradient(ellipse 60% 56% at 50% 46%, rgba(6,7,10,.28) 0%, rgba(6,7,10,.72) 58%, rgba(6,7,10,.97) 100%),
+      linear-gradient(180deg, rgba(6,7,10,.72) 0%, rgba(8,7,6,.35) 38%, rgba(7,8,10,.97) 100%);}
+  .gate .in{position:relative;z-index:2;max-width:940px;}
+  .gate .kick{font-family:'Cairo',sans-serif;font-weight:800;font-size:11.5px;letter-spacing:6px;color:var(--gold);margin:0 0 22px;}
+  .gate h1{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(38px,7.4vw,84px);line-height:1.34;margin:0;
+    color:#FFFDF5;text-shadow:0 22px 60px rgba(0,0,0,.85);}
+  .orn{display:flex;align-items:center;justify-content:center;gap:13px;margin:26px auto 22px;max-width:300px;}
+  .orn i{display:block;height:1px;flex:1;background:linear-gradient(90deg,transparent,rgba(201,162,39,.85),transparent);}
+  .orn b{display:block;width:8px;height:8px;transform:rotate(45deg);background:var(--gold);box-shadow:0 0 20px rgba(201,162,39,.9);}
+  .gate .sub{font-family:'Cairo',sans-serif;font-weight:600;font-size:clamp(14.5px,3.8vw,18px);color:rgba(246,239,225,.94);margin:0 auto;max-width:640px;line-height:2.05;text-shadow:0 1px 12px rgba(0,0,0,.55);}
+  .gate .org{font-family:'Cairo',sans-serif;font-weight:700;font-size:11.5px;letter-spacing:2.5px;color:var(--dim);margin:26px 0 0;}
+  .hint{display:inline-flex;flex-direction:column;align-items:center;gap:8px;margin-top:38px;
+    font-family:'Cairo',sans-serif;font-weight:700;font-size:11.5px;letter-spacing:3px;color:var(--dim);}
+  .hint span{display:block;width:1px;height:34px;background:linear-gradient(180deg,var(--gold),transparent);}
+
+  /* ===== FEATURED MEMORIAL ===== */
+  .feat-wrap{max-width:1120px;margin:0 auto;padding:clamp(52px,8vw,86px) 18px clamp(20px,3vw,28px);}
+  .sect-k{font-family:'Cairo',sans-serif;font-weight:800;font-size:11.5px;letter-spacing:5px;color:var(--gold);margin:0 0 26px;text-align:center;}
+  .feat{position:relative;display:grid;grid-template-columns:1fr minmax(0,320px);gap:0;overflow:hidden;
+    border:1px solid var(--line);border-radius:20px;background:linear-gradient(120deg,#0A0C0E 0%,#0E1013 62%,#0A0C0E 100%);
+    transition:border-color .25s,box-shadow .25s,transform .25s;}
+  .feat:hover{border-color:rgba(201,162,39,.72);box-shadow:0 40px 80px -50px rgba(201,162,39,.65);transform:translateY(-3px);}
+  .feat .ph{position:relative;overflow:hidden;min-height:360px;grid-column:2;grid-row:1;}
+  .feat .ph img{position:absolute;top:0;left:50%;transform:translateX(-50%);height:100%;width:auto;
+    filter:grayscale(1) sepia(.62) hue-rotate(-8deg) saturate(1.3) contrast(1.08) brightness(.92);
+    -webkit-mask-image:linear-gradient(to right, transparent 0%, #000 22%, #000 78%, transparent 100%);
+    mask-image:linear-gradient(to right, transparent 0%, #000 22%, #000 78%, transparent 100%);}
+  .feat .tx{grid-column:1;grid-row:1;padding:clamp(26px,4vw,44px) clamp(24px,4vw,46px);display:flex;flex-direction:column;justify-content:center;text-align:right;}
+  .feat .k2{font-family:'Cairo',sans-serif;font-weight:800;font-size:11px;letter-spacing:4px;color:var(--gold);margin:0 0 14px;}
+  .feat .nm{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(26px,4.2vw,40px);line-height:1.45;color:#FFFDF5;margin:0 0 12px;}
+  .feat .rl{font-family:'Cairo',sans-serif;font-weight:700;font-size:clamp(13px,1.9vw,15px);color:var(--gold-l);margin:0 0 6px;}
+  .feat .dt{font-family:'Cairo',sans-serif;font-weight:600;font-size:12.5px;color:var(--muted);margin:0 0 24px;}
+  .feat .go{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-family:'Cairo',sans-serif;
+    font-weight:800;font-size:13px;color:var(--night);background:linear-gradient(135deg,var(--gold-l),var(--gold));
+    border-radius:999px;padding:11px 22px;}
+
+  /* ===== TEMPLATES ===== */
+  .tpl-wrap{max-width:1120px;margin:0 auto;padding:clamp(40px,6vw,64px) 18px clamp(56px,8vw,84px);}
+  .tpl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;}
+  .tpl{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:18px;padding:34px 26px 28px;
+    background:linear-gradient(160deg,#0A0C0E,#0D0F12);transition:border-color .25s,transform .25s,box-shadow .25s;text-align:right;}
+  .tpl:hover{border-color:rgba(201,162,39,.65);transform:translateY(-3px);box-shadow:0 34px 70px -50px rgba(201,162,39,.6);}
+  .tpl .no{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:46px;line-height:1;color:rgba(201,162,39,.28);margin:0 0 6px;}
+  .tpl .t{font-family:'Cairo',sans-serif;font-weight:900;font-size:19px;color:var(--cream);margin:0 0 8px;}
+  .tpl .r{font-family:'Cairo',sans-serif;font-weight:500;font-size:13px;color:var(--muted);margin:0 0 20px;line-height:1.95;}
+  .tpl .go{font-family:'Cairo',sans-serif;font-weight:800;font-size:12.5px;color:var(--gold-l);}
+
+  /* ===== FOOTER ===== */
+  .foot{max-width:900px;margin:0 auto;padding:0 18px 46px;text-align:center;border-top:1px solid rgba(201,162,39,.16);padding-top:26px;}
+  .foot p{margin:0;font-family:'Cairo',sans-serif;font-size:12px;color:var(--dim);line-height:2;}
+
+  @media (max-width:820px){
+    .feat{grid-template-columns:1fr;}
+    .feat .ph{grid-column:1;grid-row:1;min-height:290px;}
+    .feat .ph img{-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 100%);mask-image:linear-gradient(to bottom,#000 62%,transparent 100%);object-position:center 28%;}
+    .feat .tx{grid-column:1;grid-row:2;}
+    .feat .ph img{-webkit-mask-image:linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
+      mask-image:linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);}
+    .feat .tx{text-align:center;align-items:center;}
+    .feat .go{align-self:center;}
+  }
+  @media (max-width:520px){
+    .top .tt{display:none;}
+    .gate{min-height:auto;padding:72px 16px 64px;}
+    .tpl{padding:28px 20px 24px;}
+  }
 </style>
 </head>
 <body>
+
 <div class="top">
-  <a class="back" href="index.html">&larr; الصفحة الرئيسية</a>
+  <img class="lg" src="logo-morsy-white.png" alt="مرسي الجزار" width="207" height="68">
   <span class="tt">رحلوا وبقت ذكراهم</span>
-  <img class="lg" src="logo-morsy-full.png" alt="مرسي الجزار">
+  <a class="back" href="index.html">&larr; الرئيسية</a>
 </div>
-<header class="hero">
-  <span class="hero-img" aria-hidden="true"></span>
-  <div class="marks"><span class="flag" role="img" aria-label="علم جمهورية مصر العربية">
-<svg viewBox="0 0 96 64" aria-hidden="true" focusable="false"><defs>
-<linearGradient id="fRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E02531"/><stop offset=".55" stop-color="#C4151F"/><stop offset="1" stop-color="#8E0B14"/></linearGradient>
-<linearGradient id="fWhite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#E8E1D0"/></linearGradient>
-<linearGradient id="fBlack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232323"/><stop offset="1" stop-color="#050505"/></linearGradient>
-<linearGradient id="fGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0DCA6"/><stop offset=".5" stop-color="#C9A227"/><stop offset="1" stop-color="#8C6F22"/></linearGradient>
-</defs><rect width="96" height="21.33" fill="url(#fRed)"/><rect y="21.33" width="96" height="21.33" fill="url(#fWhite)"/>
-<rect y="42.66" width="96" height="21.34" fill="url(#fBlack)"/>
-<g fill="url(#fGold)"><path d="M48 24.4c1.9 0 3.4 1.5 3.4 3.4 0 1.6-1.1 2.9-2.6 3.3l.9 1.4h-3.4l.9-1.4c-1.5-.4-2.6-1.7-2.6-3.3 0-1.9 1.5-3.4 3.4-3.4z"/>
-<path d="M44.6 31.2c-3.4-.7-6.6-2.3-9-4.9 3.7.2 7.1 1.5 9.9 3.7z"/><path d="M51.4 31.2c3.4-.7 6.6-2.3 9-4.9-3.7.2-7.1 1.5-9.9 3.7z"/>
-<path d="M46.4 33.4h3.2l-.5 8.4h-2.2z"/><path d="M46.9 41.4h2.2l-.6 4.4h-1z"/></g>
-<rect x=".6" y=".6" width="94.8" height="62.8" fill="none" stroke="url(#fGold)" stroke-width="1.2"/></svg></span><img class="lg2" src="logo-morsy-full.png" alt="مرسي الجزار"></div>
-  <p class="kick">باب الذكرى</p>
-  <h1>رحلوا وبقت ذكراهم</h1>
-  <div class="orn"><i></i><b></b><i></i></div>
-  <p class="sub">صفحات ذكرى الشهداء والمتوفين — تُضاف تباعًا</p>
+
+<header class="gate">
+  <span class="bg" aria-hidden="true"></span>
+  <span class="veil" aria-hidden="true"></span>
+  <div class="in">
+    <p class="kick">باب الذكرى</p>
+    <h1>رحلوا وبقت ذكراهم</h1>
+    <div class="orn"><i></i><b></b><i></i></div>
+    <p class="sub">صفحات ذكرى لشهداء ومتوفّين من أبناء هيئة الإسعاف المصرية — نُبقي أسماءهم وحكاياتهم كما تستحق.</p>
+    <p class="org">هيئة الإسعاف المصرية</p>
+    <span class="hint">ادخل الباب<span></span></span>
+  </div>
 </header>
-<main class="grid">
-    <a class="gc" href="condolence-samy-abdelrabeh.html">
-      <p class="t">سامى عبدربه عبدربه الدى</p>
-      <p class="r">مسعف — هيئة الإسعاف المصرية · فرع البحيرة</p>
-      <p class="d">الاستشهاد: ٢٢ ديسمبر ٢٠٢٠</p>
-      <span class="rd">افتح &larr;</span>
-    </a>
-    <a class="gc" href="templates/martyrdom.html">
+
+<section class="feat-wrap">
+  <p class="sect-k">صفحة الذكرى</p>
+  <a class="feat" href="condolence-samy-abdelrabeh.html">
+    <span class="ph"><img src="samy-photo.jpg" alt="سامى عبدربه عبدربه الدى" width="1120" height="1120"></span>
+    <span class="tx">
+      <span class="k2">الشهيد العشرون · ٢٢ ديسمبر ٢٠٢٠</span>
+      <span class="nm">سامى عبدربه عبدربه الدى</span>
+      <span class="rl">مسعف وسائق على سيارة إسعاف — فرع البحيرة</span>
+      <span class="dt">لحق بأخيه جمعه بعد شهرين، في المواجهة نفسها</span>
+      <span class="go">افتح صفحة الذكرى &larr;</span>
+    </span>
+  </a>
+</section>
+
+<section class="tpl-wrap">
+  <p class="sect-k">قوالب جاهزة</p>
+  <div class="tpl-grid">
+    <a class="tpl" href="templates/martyrdom.html">
+      <p class="no">٠١</p>
       <p class="t">قالب ذكرى استشهاد</p>
-      <p class="r">نموذج جاهز للشهداء — الاسم والبيانات من شيت العاملين</p>
-      <p class="d">نموذج</p>
-      <span class="rd">افتح &larr;</span>
+      <p class="r">نموذج لصفحة شهيد — الاسم والبيانات تُملأ من شيت العاملين.</p>
+      <span class="go">افتح القالب &larr;</span>
     </a>
-    <a class="gc" href="templates/condolence.html">
+    <a class="tpl" href="templates/condolence.html">
+      <p class="no">٠٢</p>
       <p class="t">قالب ذكرى وفاة</p>
-      <p class="r">نموذج موحّد لذكرى الوفاة — بدون ذكر عدد السنين</p>
-      <p class="d">نموذج</p>
-      <span class="rd">افتح &larr;</span>
+      <p class="r">نموذج موحّد لذكرى الوفاة — بدون ذكر عدد السنين.</p>
+      <span class="go">افتح القالب &larr;</span>
     </a>
-</main>
-<footer class="foot"><p><a href="index.html">morsyelgazzar60-pixel.github.io/morsy-elgazzar</a></p></footer>
+  </div>
+</section>
+
+<footer class="foot">
+  <p>رحلوا وبقت ذكراهم &nbsp;·&nbsp; صفحة تذكارية لشهداء ومتوفّين من أبناء هيئة الإسعاف المصرية</p>
+</footer>
+
 </body>
 </html>
