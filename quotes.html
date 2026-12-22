@@ -12,7 +12,7 @@
 <style>
   :root{
     --bg:#07080A; --navy:#0A1E29; --panel:#0d1013;
-    --gold:#B98B3E; --gold-l:#E4CB86; --ivory:#F5F1E8; --dim:#C9C1AE; --mute:#8E8878;
+    --gold:#B98B3E; --gold-l:#E4CB86; --sk-gold-lt:#E4CB86; --ivory:#F5F1E8; --dim:#C9C1AE; --mute:#8E8878;
   }
   *{box-sizing:border-box;}
   html,body{height:100%;}
@@ -93,7 +93,7 @@
 
   /* ---------- quote card ---------- */
   .card{
-    --matroom:84px;
+    --matroom:128px;
     margin:0 auto; width:min(100%,520px); max-height:100%;
     display:flex; flex-direction:column; background:var(--panel);
     border:1px solid rgba(185,139,62,.34); padding:9px 9px 0;
@@ -111,6 +111,32 @@
   }
   .card figcaption .num{font-family:'Aref Ruqaa',serif; font-size:14px; color:var(--gold-l);}
   .card figcaption .of{font-size:10.5px; color:#6E6A5C;}
+
+
+  /* ---------- share + counter ---------- */
+  .card-foot{flex:none; display:flex; justify-content:center; padding:0 4px 10px;}
+  .share{
+    display:inline-flex; align-items:center; gap:7px;
+    font-family:'Cairo',sans-serif; font-weight:800; font-size:12px; letter-spacing:.3px;
+    color:var(--gold-l); background:rgba(185,139,62,.10);
+    border:1px solid rgba(185,139,62,.55); border-radius:999px;
+    padding:7px 18px 8px; cursor:pointer;
+    transition:background .18s, color .18s, border-color .18s;
+  }
+  .share:hover,.share:focus-visible{background:var(--gold); color:#100B04; border-color:var(--gold); outline:none;}
+  .share svg{width:15px; height:15px; display:block;}
+  .toast{
+    position:fixed; left:50%; bottom:calc(84px + env(safe-area-inset-bottom)); transform:translate(-50%,14px);
+    z-index:40; padding:9px 20px 10px; border-radius:999px;
+    background:rgba(10,30,41,.97); color:var(--gold-l);
+    border:1px solid rgba(185,139,62,.65); box-shadow:0 18px 40px -22px rgba(0,0,0,.9);
+    font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px;
+    opacity:0; pointer-events:none; transition:opacity .22s, transform .22s;
+  }
+  .toast.on{opacity:1; transform:translate(-50%,0);}
+  .visitor-line{ display:flex; width:fit-content; align-items:center; gap:8px; margin:14px auto 0; padding:4px 14px; border:1px solid rgba(201,162,39,.28); border-radius:999px; background:rgba(201,162,39,.06); font-size:11.5px; letter-spacing:.3px; color:#A2937C; }
+  .visitor-line[hidden]{ display:none; }
+  .visitor-line .vc-num{ font-family:'Cairo', sans-serif; font-weight:700; color:var(--sk-gold-lt); font-variant-numeric:tabular-nums; letter-spacing:0; }
 
   /* ---------- nav ---------- */
   .bar{
@@ -140,7 +166,7 @@
     .arrow.prev{right:22px;} .arrow.next{left:22px;}
     .dots{position:fixed; bottom:20px; left:50%; transform:translateX(-50%); z-index:6; gap:10px;}
     .slide{padding:26px 92px 52px;}
-    .card{width:min(100%,600px); padding:11px 11px 0; --matroom:132px;}
+    .card{width:min(100%,600px); padding:11px 11px 0; --matroom:176px;}
     .cover-in{padding:30px 24px;}
   }
   @media (prefers-reduced-motion:reduce){
@@ -169,60 +195,70 @@
       <button class="start" id="startBtn" type="button">ابدأ التصفح</button>
       <p class="hint">اسحب يمين وشمال، أو استخدم الأسهم</p>
       <p class="cover-foot">تسع كلمات مختارة</p>
+      <div class="visitor-line" id="visitorLine" hidden><span class="vc-label">عدد الزوار</span><span class="vc-num" id="visitorNum">0</span></div>
     </div>
   </section>
   <section class="slide" data-i="1" aria-label="كلمة ١">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-1.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="لماذا يجب عليّ أن أتأقلم، وأنا يمكنني أن أتميّز!"></div>
+      <div class="pic"><img src="quotes/quote-1.jpg?v=3" width="1080" height="1350" loading="lazy" decoding="async" alt="لماذا يجب عليّ أن أتأقلم، وأنا يمكنني أن أتميّز!"></div>
       <figcaption><span class="num">كلمة ١</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="1" aria-label="شير كلمة 1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
   <section class="slide" data-i="2" aria-label="كلمة ٢">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-2.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="أحذر أن تكون أهدافك مجرد أمنيات !!"></div>
+      <div class="pic"><img src="quotes/quote-2.jpg?v=3" width="1080" height="1350" loading="lazy" decoding="async" alt="أحذر أن تكون أهدافك مجرد أمنيات !!"></div>
       <figcaption><span class="num">كلمة ٢</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="2" aria-label="شير كلمة 2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
   <section class="slide" data-i="3" aria-label="كلمة ٣">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-3.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="شكوى العميل هي فرصتك الأخيرة لتوضيح أقصى درجات الخبرة المتخصصة في عملك والمتاحة لدى المؤسسة."></div>
+      <div class="pic"><img src="quotes/quote-3.jpg?v=3" width="1080" height="1350" loading="lazy" decoding="async" alt="شكوى العميل هي فرصتك الأخيرة لتوضيح أقصى درجات الخبرة المتخصصة في عملك والمتاحة لدى المؤسسة."></div>
       <figcaption><span class="num">كلمة ٣</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="3" aria-label="شير كلمة 3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
   <section class="slide" data-i="4" aria-label="كلمة ٤">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-4.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="كافِ الشاكين ولا تعتبرهم مشاكسين، بل هم مشاركون، واجعل الشكوى فرصة للاقتراب منهم ومحو المرارة التي يشعرون بها تجاهك."></div>
+      <div class="pic"><img src="quotes/quote-4.jpg?v=3" width="1080" height="1350" loading="lazy" decoding="async" alt="كافِ الشاكين ولا تعتبرهم مشاكسين، بل هم مشاركون، واجعل الشكوى فرصة للاقتراب منهم ومحو المرارة التي يشعرون بها تجاهك."></div>
       <figcaption><span class="num">كلمة ٤</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="4" aria-label="شير كلمة 4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
   <section class="slide" data-i="5" aria-label="كلمة ٥">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-5.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="الناس ثلاثة أنواع: في ناس تتصنع الحدث، وفي ناس تتأثر بالحدث، وفي ناس تسأل: ما الذي حدث؟"></div>
+      <div class="pic"><img src="quotes/quote-5.jpg?v=3" width="1080" height="1350" loading="lazy" decoding="async" alt="الناس ثلاثة أنواع: في ناس تتصنع الحدث، وفي ناس تتأثر بالحدث، وفي ناس تسأل: ما الذي حدث؟"></div>
       <figcaption><span class="num">كلمة ٥</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="5" aria-label="شير كلمة 5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
   <section class="slide" data-i="6" aria-label="كلمة ٦">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-6.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="لو لقيت شخص بيصالحك.. حتى لو أنت اللي غلطان، الشخص ده ولا أهبل ولا مدلوق، ده أنت غالي أوي عنده، لدرجة إنه بيجي على كرامته عشانك! بس لو حصل منك ما لا يتوقعه، هيخليك طول حياتك بالنسبة له هوااا.. مش موجووود أصلاً"></div>
+      <div class="pic"><img src="quotes/quote-6.jpg?v=3" width="1080" height="1350" loading="lazy" decoding="async" alt="لو لقيت شخص بيصالحك.. حتى لو أنت اللي غلطان، الشخص ده ولا أهبل ولا مدلوق، ده أنت غالي أوي عنده، لدرجة إنه بيجي على كرامته عشانك! بس لو حصل منك ما لا يتوقعه، هيخليك طول حياتك بالنسبة له هوااا.. مش موجووود أصلاً"></div>
       <figcaption><span class="num">كلمة ٦</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="6" aria-label="شير كلمة 6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
   <section class="slide" data-i="7" aria-label="كلمة ٧">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-7.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="أول خطوة في خدمة الناس إنك تسمعهم"></div>
+      <div class="pic"><img src="quotes/quote-7.jpg?v=3" width="1080" height="1350" loading="lazy" decoding="async" alt="أول خطوة في خدمة الناس إنك تسمعهم"></div>
       <figcaption><span class="num">كلمة ٧</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="7" aria-label="شير كلمة 7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
   <section class="slide" data-i="8" aria-label="كلمة ٨">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-8.jpg?v=2" width="1440" height="1800" loading="lazy" decoding="async" alt="الإسعافات الأولية النفسية لموظفي خدمة العملاء — كل محاضرات خدمة العملاء بتناقش طبيعة العملاء، أنواع العملاء وأقابلهم إزاي وأتعامل مع أنماط العملاء إزاي !!"></div>
+      <div class="pic"><img src="quotes/quote-8.jpg?v=3" width="1440" height="1800" loading="lazy" decoding="async" alt="الإسعافات الأولية النفسية لموظفي خدمة العملاء — كل محاضرات خدمة العملاء بتناقش طبيعة العملاء، أنواع العملاء وأقابلهم إزاي وأتعامل مع أنماط العملاء إزاي !!"></div>
       <figcaption><span class="num">كلمة ٨</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="8" aria-label="شير كلمة 8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
   <section class="slide" data-i="9" aria-label="كلمة ٩">
     <figure class="card">
-      <div class="pic"><img src="quotes/quote-9.jpg" width="1440" height="1800" loading="lazy" decoding="async" alt="الإسعافات الأولية النفسية لموظفي خدمة العملاء — كل محاضرات خدمة العملاء بتناقش طبيعة العملاء، أنواع العملاء وأقابلهم إزاي وأتعامل مع أنماط العملاء إزاي !! — طب وأنا كموظف خدمة عملاء .. تعبت من كتر الطبطبة علي العملاء !! — أنا مضغوط كفاية بقة .. هل من حل !!"></div>
+      <div class="pic"><img src="quotes/quote-9.jpg?v=3" width="1440" height="1800" loading="lazy" decoding="async" alt="الإسعافات الأولية النفسية لموظفي خدمة العملاء — كل محاضرات خدمة العملاء بتناقش طبيعة العملاء، أنواع العملاء وأقابلهم إزاي وأتعامل مع أنماط العملاء إزاي !! — طب وأنا كموظف خدمة عملاء .. تعبت من كتر الطبطبة علي العملاء !! — أنا مضغوط كفاية بقة .. هل من حل !!"></div>
       <figcaption><span class="num">كلمة ٩</span><span class="of">/ ٩</span></figcaption>
+      <div class="card-foot"><button class="share" type="button" data-share="9" aria-label="شير كلمة 9"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15L15 9"></path><path d="M10.5 9H15v4.5"></path></svg><span>شير</span></button></div>
     </figure>
   </section>
 </main>
@@ -273,7 +309,7 @@
     i = Math.max(0, Math.min(n - 1, i));
     if (i === idx) return;
     idx = i; paint();
-    try { history.replaceState(null, '', idx === 0 ? location.pathname + location.search : '#p' + idx); } catch(e){}
+    try { history.replaceState(null, '', idx === 0 ? location.pathname + location.search : '#q-' + idx); } catch(e){}
   }
 
   prevBtn.addEventListener('click', function(){ go(idx - 1); });
@@ -286,6 +322,66 @@
     else if (e.key === 'Home') { go(0); }
     else if (e.key === 'End') { go(n - 1); }
   });
+
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('on');
+    clearTimeout(toast._t); toast._t = setTimeout(function(){ t.classList.remove('on'); }, 2200);
+  }
+  function cardUrl(i){ return location.origin + location.pathname + '#q-' + i; }
+  function copyLink(url){
+    function done(){ toast('تم نسخ اللينك'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, function(){ legacy(url, done); });
+    } else legacy(url, done);
+  }
+  function legacy(url, done){
+    var ta = document.createElement('textarea');
+    ta.value = url; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.top='-1000px';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch(e){ toast('تعذّر النسخ — اللينك: ' + url); }
+    document.body.removeChild(ta);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.share'), function(btn){
+    btn.addEventListener('click', function(){
+      var i = parseInt(btn.dataset.share, 10);
+      var img = document.querySelector('.slide[data-i="' + i + '"] img');
+      var quote = img ? (img.getAttribute('alt') || '') : '';
+      var url = cardUrl(i);
+      var data = { title: 'من كلمات مرسي الجزار', text: '«' + quote + '» — مرسي الجزار', url: url };
+      if (navigator.share) {
+        navigator.share(data).catch(function(err){
+          if (err && err.name === 'AbortError') return;
+          copyLink(url);
+        });
+      } else {
+        copyLink(url);
+      }
+    });
+  });
+
+  /* عدّاد الزوار: خدمة عدّ خارجية تعمل بدون سيرفر */
+  (function(){
+    var box = document.getElementById('visitorLine');
+    var num = document.getElementById('visitorNum');
+    if(!box || !num) return;
+    function show(v){
+      if(typeof v !== 'number' || !isFinite(v) || v <= 0) return;
+      num.textContent = v.toLocaleString('en-US'); box.hidden = false;
+    }
+    function fallback(){
+      window.__vcCb = function(d){ if(d && typeof d.site_pv === 'number') show(d.site_pv); };
+      var s = document.createElement('script');
+      s.src = 'https://busuanzi.ibruce.info/busuanzi?jsonpCallback=__vcCb';
+      s.onerror = function(){};
+      document.body.appendChild(s);
+    }
+    fetch('https://abacus.jasoncameron.dev/hit/morsyelgazzar60-pixel/morsy-elgazzar', {cache:'no-store'})
+      .then(function(r){ return r.ok ? r.json() : Promise.reject(new Error('http')); })
+      .then(function(d){ if(d && typeof d.value === 'number') show(d.value); else fallback(); })
+      .catch(fallback);
+  })();
 
   var sx = 0, sy = 0, tracking = false;
   stage.addEventListener('pointerdown', function(e){
@@ -306,10 +402,12 @@
   window.addEventListener('orientationchange', fit);
   fit();
 
-  var m = /^#p([0-9]+)$/.exec(location.hash);
+  var m = /^#(?:q-?|p)([0-9]+)$/.exec(location.hash);
+  if (!m) { var qq = new URLSearchParams(location.search).get('q'); if (qq && /^[0-9]+$/.test(qq)) m = [null, qq]; }
   if (m) idx = Math.max(0, Math.min(n - 1, parseInt(m[1], 10)));
   paint();
 })();
 </script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
