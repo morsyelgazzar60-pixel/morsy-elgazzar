@@ -36,6 +36,11 @@
   .pill{font-family:'Cairo',sans-serif;font-weight:700;font-size:12.5px;text-decoration:none;color:var(--green);
     border:1px solid var(--hair);border-radius:999px;padding:6px 15px;white-space:nowrap;transition:.2s;}
   .pill:hover{background:var(--green);color:#FBF4E4;border-color:var(--green);}
+  .topnav{display:flex;align-items:center;gap:5px;}
+  .pv,.nx{display:inline-flex;align-items:center;gap:5px;font-family:'Cairo',sans-serif;font-weight:700;font-size:12.5px;
+    text-decoration:none;color:var(--green);opacity:.78;padding:6px 8px;border-radius:999px;white-space:nowrap;transition:.2s;}
+  .pv:hover,.nx:hover{opacity:1;background:rgba(31,74,56,.09);}
+  .pv i,.nx i{font-style:normal;font-size:1.1em;line-height:1;opacity:.8;}
   /* ---------- hero ---------- */
   .hero{position:relative;overflow:hidden;min-height:calc(100vh - 52px);display:flex;align-items:center;
     padding:clamp(34px,5vw,66px) clamp(16px,4vw,48px) clamp(30px,4vw,52px);}
@@ -116,6 +121,14 @@
     .sub{margin-top:16px;}
     .brand span{display:none;}
   }
+  @media (max-width:560px){
+    .bar{gap:5px;padding:7px 9px;}
+    .brand span{font-size:11px;}
+    .brand img{height:20px;}
+    .pill{font-size:10px;padding:4px 8px;}
+    .pv,.nx{font-size:10px;padding:4px 5px;gap:3px;}
+    .topnav{gap:2px;}
+  }
 </style>
 </head>
 <body>
@@ -125,7 +138,11 @@
     <img src="logo-morsy-ink.png" alt="مرسي الجزار">
     <span>خالص التهاني</span>
   </div>
-  <a class="pill" href="index.html">&larr; الرئيسية</a>
+  <nav class="topnav">
+    <a class="pill" href="index.html">&larr; الرئيسية</a>
+    <a class="pv" href="memorials.html"><i>&rarr;</i>السابقة</a>
+    <a class="nx" href="thanks.html">التالية<i>&larr;</i></a>
+  </nav>
 </div>
 
 <header class="hero">

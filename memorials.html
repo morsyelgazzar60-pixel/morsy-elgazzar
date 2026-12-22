@@ -23,6 +23,11 @@
   .top .tt{font-family:'Aref Ruqaa',serif;font-size:clamp(17px,2.1vw,24px);font-weight:700;color:var(--gold-l);white-space:nowrap;flex:1;text-align:center;line-height:1.5;}
   .top .back{font-family:'Cairo',sans-serif;font-weight:700;font-size:12px;color:var(--gold-l);
     border:1px solid var(--line);border-radius:999px;padding:5px 13px;white-space:nowrap;}
+  .top .topnav{display:flex;align-items:center;gap:5px;}
+  .top .pv,.top .nx{display:inline-flex;align-items:center;gap:5px;font-family:'Cairo',sans-serif;font-weight:700;
+    font-size:12px;color:var(--muted);text-decoration:none;padding:5px 9px;border-radius:999px;white-space:nowrap;transition:.2s;}
+  .top .pv:hover,.top .nx:hover{color:var(--gold-l);background:rgba(201,162,39,.13);}
+  .top .pv i,.top .nx i{font-style:normal;font-size:1.1em;line-height:1;color:var(--gold);}
 
   /* ===== GATE HERO ===== */
   .gate{position:relative;overflow:hidden;min-height:calc(100vh - 52px);display:flex;align-items:center;justify-content:center;
@@ -98,6 +103,13 @@
     .gate{min-height:auto;padding:72px 16px 64px;}
     .tpl{padding:28px 20px 24px;}
   }
+  @media (max-width:560px){
+    .top{gap:5px;padding:7px 9px;}
+    .top .tt{font-size:13px;}
+    .top .back{font-size:10px;padding:4px 8px;}
+    .top .pv,.top .nx{font-size:10px;padding:4px 5px;gap:3px;}
+    .top .topnav{gap:2px;}
+  }
 </style>
 </head>
 <body>
@@ -105,7 +117,11 @@
 <div class="top">
   <img class="lg" src="logo-morsy-white.png" alt="مرسي الجزار" width="207" height="68">
   <span class="tt">رحلوا وبقت ذكراهم</span>
-  <a class="back" href="index.html">&larr; الرئيسية</a>
+  <nav class="topnav">
+    <a class="back" href="index.html">&larr; الرئيسية</a>
+    <a class="pv" href="thanks.html"><i>&rarr;</i>السابقة</a>
+    <a class="nx" href="greetings.html">التالية<i>&larr;</i></a>
+  </nav>
 </div>
 
 <header class="gate">
