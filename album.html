@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>أعمال المرحوم عبد الحق مرسي الجزار — عرض تقديمي | مرسي الجزار</title>
-<meta name="description" content="عرض تقديمي لأعمال الخط والزخرفة للمرحوم عبد الحق مرسي الجزار: صفحة ذكرى ثم ١٧٦ لوحة، لوحة واحدة في كل شاشة، مع زر السابقة والتالية ورقم اللوحة.">
+<meta name="description" content="عرض تقديمي لأعمال الخط والزخرفة للمرحوم عبد الحق مرسي الجزار: صفحة ذكرى ثم افتتاحية بمخطوطة نادرة، ثم اللوحات لوحة واحدة في كل شاشة، مع زر السابقة والتالية ورقم اللوحة.">
 <meta name="theme-color" content="#0A1E29">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -225,6 +225,34 @@
     .mem-ink-dua{font-size:13px;}
   }
 </style>
+<style>
+  /* ===== افتتاحية المخطوطة النادرة ===== */
+  .stage.ms-mode { display:flex; align-items:center; justify-content:center; overflow:auto;
+    background:radial-gradient(120% 90% at 50% 0%, #12374c 0%, #0A1E29 60%, #081821 100%);
+    scrollbar-width:none; -ms-overflow-style:none; }
+  .stage.ms-mode::-webkit-scrollbar { width:0; height:0; display:none; }
+  .stage.ms-mode img#plate { display:none; }
+  .stage.ms-mode .fail { display:none !important; }
+  #ms { display:none; width:100%; max-width:1080px; margin:auto; padding:1vh 0; }
+  .stage.ms-mode #ms { display:flex; flex-direction:column; align-items:center; gap:.6vh; text-align:center; }
+  .ms-fig { margin:0; width:100%; display:flex; justify-content:center; }
+  .ms-fig img { display:block; width:auto; max-width:100%; max-height:50vh; height:auto; }
+  .ms-title { margin:.9vh 0 0; font-family:'Cairo',sans-serif; font-weight:800; color:#EFE3C8;
+    font-size:clamp(15px,2.9vh,25px); line-height:1.5; }
+  .ms-src { margin:.35vh 0 0; font-family:'Tajawal',sans-serif; font-size:clamp(10.5px,1.6vh,14px);
+    color:#9FB3BC; line-height:1.8; }
+  .ms-name { margin:.55vh 0 0; font-family:'Cairo',sans-serif; font-weight:800; color:#E8C877;
+    font-size:clamp(13px,2.2vh,19px); }
+  .ms-name span { font-weight:600; color:#9FB3BC; font-size:.82em; }
+  .ms-sig { margin:.2vh 0 0; }
+  .ms-sig img { display:block; width:auto; height:clamp(24px,4.8vh,52px); opacity:.92; margin:0 auto; }
+  @media (max-width:600px){
+    .stage.ms-mode { flex:1 1 auto; margin:0; }
+    .ms-fig img { max-height:40vh; }
+    .ms-title { font-size:15px; }
+    .ms-src { font-size:10.5px; }
+  }
+</style>
 </head>
 <body>
 
@@ -278,6 +306,14 @@
         <img src="album/img/memorial/strip-5.jpg" alt="من صور عبد الحق مرسي الجزار" loading="lazy" decoding="async">
       </div>
     </section>
+
+    <section class="ms" id="ms" aria-label="افتتاحية — مخطوطة نادرة بخط عبد الحق مرسي الجزار">
+      <figure class="ms-fig"><img src="album/img/rare-manuscript.png" alt="مخطوطة نادرة بخط عبد الحق مرسي الجزار — آية من سورة آل عمران" width="2048" height="790" decoding="async"></figure>
+      <h2 class="ms-title">مخطوطة نادرة بخط والدي رحمه الله</h2>
+      <p class="ms-src">آية من سورة آل عمران (١٨٥) كتبها بيده</p>
+      <p class="ms-name">عبد الحق مرسي الجزار <span>— رحمه الله</span></p>
+      <p class="ms-sig"><img src="album/img/full/176-sig.png" alt="توقيع عبد الحق مرسي الجزار" width="260" height="162" decoding="async"></p>
+    </section>
   </div>
 
   <div class="deck-bar">
@@ -313,7 +349,7 @@
 </div>
 
 <footer>
-  <div>أعمال المرحوم عبد الحق مرسي الجزار &mdash; ١٧٧ لوحة</div>
+  <div>أعمال المرحوم عبد الحق مرسي الجزار &mdash; ١٧٨ لوحة</div>
   <div style="margin-top:6px"><a href="index.html">مرسي الجزار</a></div>
 </footer>
 
@@ -324,7 +360,7 @@
 
 <script>
 (function () {
-  var TOTAL = 178;
+  var TOTAL = 179;
   var AR = '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
   var stage = document.getElementById('stage');
   var plate = document.getElementById('plate');
@@ -352,8 +388,8 @@
       ? '\u0645\u062f\u0627\u0644\u064a\u0629 \u062e\u0637\u064a\u0629 \u0628\u062e\u0637 \u0639\u0628\u062f \u0627\u0644\u062d\u0642 \u0645\u0631\u0633\u064a \u0627\u0644\u062c\u0632\u0627\u0631 \u0648\u062a\u062d\u062a\u0647 \u062a\u0648\u0642\u064a\u0639\u0647'
       : '\u0644\u0648\u062d\u0629 ' + ar(i - 1);
   }
-  function urlFor(n) { return n < 2 ? '' : src(n - 2); }
-  function preload(n) { if (n < 2 || n > TOTAL) return; var p = new Image(); p.src = urlFor(n); }
+  function urlFor(n) { return n < 3 ? '' : src(n - 3); }
+  function preload(n) { if (n < 3 || n > TOTAL) return; var p = new Image(); p.src = urlFor(n); }
 
   totEl.textContent = ar(TOTAL);
 
@@ -364,20 +400,23 @@
     prevBtn.disabled = (n === 1);
     nextBtn.disabled = (n === TOTAL);
     stage.classList.remove('failed');
-    var sigEl = document.getElementById('plateSig');
-    if (sigEl) {
-      if (n === 2) { sigEl.classList.add('on'); stage.classList.add('has-sig'); }
-      else { sigEl.classList.remove('on'); stage.classList.remove('has-sig'); }
-    }
-
     if (n === 1) {
       stage.classList.add('mem-mode');
+      stage.classList.remove('ms-mode');
       stage.classList.remove('loading');
       plate.removeAttribute('src');
       plate.alt = '';
+    } else if (n === 2) {
+      stage.classList.remove('mem-mode');
+      stage.classList.add('ms-mode');
+      stage.classList.remove('loading');
+      plate.removeAttribute('src');
+      plate.alt = '';
+      preload(3);
     } else {
       stage.classList.remove('mem-mode');
-      var url = urlFor(n), a = altOf(n - 2);
+      stage.classList.remove('ms-mode');
+      var url = urlFor(n), a = altOf(n - 3);
       plate.alt = a;
       zoomImg.alt = a;
       if (instant) {
@@ -398,7 +437,7 @@
   }
 
   function openZoom() {
-    if (pos < 2) { return; }
+    if (pos < 3) { return; }
     zoomImg.src = urlFor(pos);
     zoom.classList.add('on');
     document.documentElement.style.overflow = 'hidden';
