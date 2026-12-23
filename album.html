@@ -163,7 +163,9 @@
     .at-mini .at-ph { max-width:112px; }
   }
   /* توقيع والدي تحت أول لوحة */
-  .plate-sig { display:none; margin:.6vh 0 0; }
+  .stage.has-sig { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.9vh; }
+  .stage.has-sig img#plate { max-height:calc(100% - 58px); }
+  .plate-sig { display:none; margin:0; }
   .plate-sig.on { display:block; }
   .plate-sig img { display:block; width:auto; height:4.4vh; min-height:24px; max-height:54px; opacity:.94; }
   @media (max-width:600px){ .plate-sig img { height:3.6vh; min-height:22px; } }
@@ -357,7 +359,10 @@
     nextBtn.disabled = (n === TOTAL);
     stage.classList.remove('failed');
     var sigEl = document.getElementById('plateSig');
-    if (sigEl) { if (n === 2) { sigEl.classList.add('on'); } else { sigEl.classList.remove('on'); } }
+    if (sigEl) {
+      if (n === 2) { sigEl.classList.add('on'); stage.classList.add('has-sig'); }
+      else { sigEl.classList.remove('on'); stage.classList.remove('has-sig'); }
+    }
 
     if (n === 1) {
       stage.classList.add('mem-mode');
