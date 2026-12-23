@@ -144,6 +144,12 @@
     .deck { padding:6px 8px 8px; gap:6px; }
     .deck-sub { display:none; }
     .stage { padding:6px; border-radius:10px; }
+    /* الموبايل: الإطار على قد الصورة + التوقيع، من غير فراغ كحلي */
+    .deck { height:auto; min-height:calc(100vh - 52px); }
+    .stage:not(.mem-mode) { flex:0 0 auto; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; }
+    .stage:not(.mem-mode) img#plate { width:100%; max-width:100%; max-height:none; height:auto; }
+    .stage.has-sig img#plate { max-height:none; }
+    .deck-bar { margin-top:auto; }
     .navbtn { min-height:44px; padding:9px 14px; font-size:14px; }
     .count { font-size:14px; }
     .mem { font-size:clamp(10.5px, 1.62vh, 14px); gap:.6em; }
