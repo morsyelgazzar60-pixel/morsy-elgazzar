@@ -22,6 +22,7 @@
 
   .cover{position:relative;min-height:min(78vh,620px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border-bottom:1px solid rgba(228,203,134,.2);}
   .cover-bg{position:absolute;inset:0;background-size:cover;background-position:center 42%;filter:brightness(.72) saturate(1);transform:scale(1.02);}
+  .cover-signature{position:absolute;z-index:2;top:clamp(24px,6vw,44px);right:clamp(18px,3vw,40px);font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(28px,4.6vw,46px);line-height:1.15;color:#fff;white-space:nowrap;direction:rtl;text-shadow:0 2px 3px rgba(0,0,0,.48),0 5px 10px rgba(0,0,0,.34);}
   .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,8,10,.34) 0%,rgba(7,8,10,.04) 48%,rgba(7,8,10,.62) 100%);}
   .cover-band{position:relative;z-index:3;width:100%;background:#07080A;border-top:1px solid rgba(228,203,134,.22);box-shadow:0 -22px 48px rgba(0,0,0,.55);}
   .cover-in{position:relative;z-index:2;max-width:1000px;margin:0 auto;padding:34px 20px 32px;width:100%;}
@@ -105,6 +106,7 @@
 
 <section class="cover">
   <div class="cover-bg" style="background-image:url('taswiq2-004.webp')"></div>
+  <div class="cover-signature" aria-label="مرسي الجزار">مرسي الجزار</div>
   <div class="cover-band">
   <div class="cover-in">
     <p class="kick">من أرشيف المحاضرات والدورات</p>
