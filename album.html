@@ -162,6 +162,11 @@
     .at-mini { gap:8px; }
     .at-mini .at-ph { max-width:112px; }
   }
+  /* توقيع والدي تحت أول لوحة */
+  .plate-sig { display:none; margin:.6vh 0 0; }
+  .plate-sig.on { display:block; }
+  .plate-sig img { display:block; width:auto; height:4.4vh; min-height:24px; max-height:54px; opacity:.94; }
+  @media (max-width:600px){ .plate-sig img { height:3.6vh; min-height:22px; } }
 </style>
 <style>
   /* بلوك «حرف من خط والدي» + البوستر جوه صفحة الذكرى */
@@ -228,6 +233,7 @@
 
   <div class="stage mem-mode" id="stage">
     <img id="plate" alt="" decoding="async">
+    <p class="plate-sig" id="plateSig"><img src="album/img/full/176-sig.png" alt="توقيع عبد الحق مرسي الجزار" width="260" height="162" decoding="async"></p>
     <p class="fail">تعذّر تحميل اللوحة. جرّب التالية أو أعد تحميل الصفحة.</p>
 
     <section class="mem" id="mem" aria-label="صفحة الذكرى — صور والدي رحمه الله">
@@ -326,11 +332,17 @@
 
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR.charAt(+d); }); }
   function pad(i) { var s = String(i); while (s.length < 3) { s = '0' + s; } return s; }
-  function src(i) { return i === 0 ? 'album/img/full/000-medal.jpg' : 'album/img/full/' + pad(i) + '.jpg'; }
+  var PLATES = (function () {
+    var a = ['album/img/full/169.jpg', 'album/img/full/000-medal.jpg'];
+    for (var k = 1; k <= 176; k++) { if (k !== 169) { a.push('album/img/full/' + pad(k) + '.jpg'); } }
+    return a;
+  })();
+  function src(i) { return PLATES[i]; }
   function altOf(i) {
-    return i === 0
+    if (i === 0) { return '\u0644\u0648\u062d\u0629 \u0628\u062e\u0637 \u0648\u0627\u0644\u062f\u064a \u2014 \u0627\u0644\u0644\u0647 \u0646\u0648\u0631 \u0627\u0644\u0633\u0645\u0627\u0648\u0627\u062a \u0648\u0627\u0644\u0623\u0631\u0636'; }
+    return i === 1
       ? '\u0645\u062f\u0627\u0644\u064a\u0629 \u062e\u0637\u064a\u0629 \u0628\u062e\u0637 \u0639\u0628\u062f \u0627\u0644\u062d\u0642 \u0645\u0631\u0633\u064a \u0627\u0644\u062c\u0632\u0627\u0631 \u0648\u062a\u062d\u062a\u0647 \u062a\u0648\u0642\u064a\u0639\u0647'
-      : '\u0644\u0648\u062d\u0629 ' + ar(i);
+      : '\u0644\u0648\u062d\u0629 ' + ar(i - 1);
   }
   function urlFor(n) { return n < 2 ? '' : src(n - 2); }
   function preload(n) { if (n < 2 || n > TOTAL) return; var p = new Image(); p.src = urlFor(n); }
@@ -344,6 +356,8 @@
     prevBtn.disabled = (n === 1);
     nextBtn.disabled = (n === TOTAL);
     stage.classList.remove('failed');
+    var sigEl = document.getElementById('plateSig');
+    if (sigEl) { if (n === 2) { sigEl.classList.add('on'); } else { sigEl.classList.remove('on'); } }
 
     if (n === 1) {
       stage.classList.add('mem-mode');
