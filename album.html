@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>أعمال المرحوم عبد الحق مرسي الجزار — عرض تقديمي | مرسي الجزار</title>
-<meta name="description" content="عرض تقديمي لأعمال الخط والزخرفة للمرحوم عبد الحق مرسي الجزار: صفحة ذكرى ثم افتتاحية بمخطوطة نادرة، ثم اللوحات لوحة واحدة في كل شاشة، مع زر السابقة والتالية ورقم اللوحة.">
+<title>أعمال المرحوم عبد الحق مرسي الجزار — كتاب مفتوح | مرسي الجزار</title>
+<meta name="description" content="كتاب مفتوح لأعمال الخط والزخرفة للمرحوم عبد الحق مرسي الجزار: غلاف، صفحة ذكرى، افتتاحية بمخطوطة نادرة، ثم كل لوحة في سبريد صفحتين — اللوحة في صفحة وصورة الوالد رحمه الله في الصفحة المقابلة — مع تقليب الصفحات.">
 <meta name="theme-color" content="#0A1E29">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -247,12 +247,106 @@
   .ms-sig { margin:.2vh 0 0; }
   .ms-sig img { display:block; width:auto; height:clamp(24px,4.8vh,52px); opacity:.92; margin:0 auto; }
   @media (max-width:600px){
-    .stage.ms-mode { flex:1 1 auto; margin:0; }
-    .ms-fig img { max-height:40vh; }
-    .ms-title { font-size:15px; }
-    .ms-src { font-size:10.5px; }
+    /* الموبايل: الافتتاحية على قد محتواها، المخطوطة بعرض الشاشة، من غير فراغ كحلي */
+    .stage.ms-mode { flex:0 0 auto; margin:auto 0; padding:20px 9px 22px; overflow:visible; }
+    #ms { padding:0; max-width:100%; }
+    .stage.ms-mode #ms { gap:0; }
+    .ms-fig img { width:100%; max-width:100%; max-height:none; height:auto; }
+    .ms-title { margin:13px 0 0; font-size:19px; line-height:1.45; }
+    .ms-src { margin:7px 0 0; font-size:12.5px; line-height:1.7; }
+    .ms-name { margin:10px 0 0; font-size:17px; line-height:1.5; }
+    .ms-sig { margin:12px 0 0; }
+    .ms-sig img { height:46px; }
+  }
+  @media (max-width:380px){
+    .ms-title { font-size:17.5px; }
+    .ms-src { font-size:11.5px; }
+    .ms-name { font-size:16px; }
+    .ms-sig img { height:38px; }
   }
 </style>
+<style>
+  /* ===== الكتاب: غلاف، فاصل، وسبريد لكل لوحة (صفحة اللوحة + صفحة صورة الوالد) ===== */
+  #cover, #divider, #book { display:none; }
+  .stage.cover-mode, .stage.div-mode, .stage.book-mode { display:flex; align-items:center; justify-content:center; overflow:hidden;
+    border-color:transparent; background:transparent; }
+  .stage.cover-mode #cover { display:flex; }
+  .stage.div-mode  #divider { display:flex; }
+  .stage.book-mode #book { display:block; }
+
+  /* الغلاف */
+  .cover { position:relative; width:100%; height:100%; align-items:center; justify-content:center; border-radius:12px;
+    background:radial-gradient(120% 95% at 50% 0%, #17475f 0%, #0B2431 58%, #06141C 100%); overflow:hidden; }
+  .cover-in { position:relative; width:min(92%,760px); padding:clamp(20px,4vh,52px) clamp(16px,3vw,48px); text-align:center;
+    border:1px solid rgba(185,139,62,.55); border-radius:4px; }
+  .cover-in::after { content:''; position:absolute; inset:7px; border:1px solid rgba(185,139,62,.24); border-radius:2px; pointer-events:none; }
+  .cover-kick { margin:0; font-family:'Cairo',sans-serif; font-size:clamp(10px,1.5vh,13px); letter-spacing:3px; color:#9FB3BC; }
+  .cover-title { margin:.35em 0 0; font-family:'Cairo',sans-serif; font-weight:800; color:#EFE3C8;
+    font-size:clamp(26px,5.4vh,50px); line-height:1.25; }
+  .cover-sub { margin:.45em 0 0; font-family:'Tajawal',sans-serif; font-size:clamp(13px,2.1vh,19px); color:#C8B78D; }
+  .orn { display:flex; align-items:center; justify-content:center; gap:10px; margin:clamp(10px,2vh,20px) 0; }
+  .orn::before, .orn::after { content:''; height:1px; width:clamp(40px,12vw,110px); background:linear-gradient(90deg,rgba(185,139,62,0),rgba(185,139,62,.85)); }
+  .orn::after { background:linear-gradient(90deg,rgba(185,139,62,.85),rgba(185,139,62,0)); }
+  .orn span { color:#D9B764; font-size:13px; letter-spacing:2px; }
+  .cover-line { margin:0; font-family:'Tajawal',sans-serif; font-size:clamp(12px,1.9vh,17px); color:#B9C7CD; }
+  .cover-count { margin:.35em 0 0; font-family:'Cairo',sans-serif; font-weight:700; color:#D9B764; font-size:clamp(12px,1.8vh,16px); }
+  .cover-open { margin-top:clamp(14px,2.6vh,26px); display:inline-flex; align-items:center; gap:8px; padding:10px 22px;
+    border-radius:999px; border:1px solid rgba(185,139,62,.7); background:rgba(185,139,62,.14); color:#F4EAD3;
+    font-family:'Cairo',sans-serif; font-weight:700; font-size:14.5px; cursor:pointer; transition:background .15s; }
+  .cover-open:hover { background:rgba(185,139,62,.28); }
+  .cover-hint { margin:12px 0 0; font-size:11.5px; color:#7E939C; }
+
+  /* فاصل القسم */
+  .divider { width:100%; height:100%; align-items:center; justify-content:center; border-radius:12px;
+    background:radial-gradient(120% 95% at 50% 0%, #123347 0%, #0A2130 60%, #07161F 100%); }
+  .div-in { text-align:center; padding:20px; }
+  .div-kick { margin:0; font-family:'Cairo',sans-serif; font-size:clamp(10px,1.5vh,13px); letter-spacing:3px; color:#9FB3BC; }
+  .div-title { margin:.3em 0 .1em; font-family:'Cairo',sans-serif; font-weight:800; color:#EFE3C8; font-size:clamp(30px,6vh,58px); }
+  .div-sub { margin:.2em 0 0; font-size:clamp(12px,1.9vh,16px); color:#A9B8BF; }
+
+  /* السبريد */
+  #book { width:100%; height:100%; perspective:2600px; }
+  .spread { position:relative; display:flex; width:100%; height:100%; overflow:hidden; border-radius:10px;
+    background:#0C2431; box-shadow:0 30px 64px -30px rgba(0,0,0,.95), 0 0 0 1px rgba(185,139,62,.3); }
+  .spread.alt { flex-direction:row-reverse; }
+  .page { position:relative; flex:1 1 50%; min-width:0; min-height:0; display:flex; align-items:center; justify-content:center;
+    padding:clamp(8px,1.5vw,22px) clamp(8px,1.5vw,22px) clamp(16px,2.4vh,26px); }
+  .page--plate { background:linear-gradient(90deg,#0A1F28 0%,#0F2C3B 55%,#0A1F28 100%); }
+  .page--photo { background:linear-gradient(90deg,#0A1F28 0%,#0F2C3B 55%,#0A1F28 100%); }
+  .spread::before { content:''; position:absolute; top:0; bottom:0; left:50%; width:clamp(24px,4vw,60px); transform:translateX(-50%);
+    background:linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.5) 40%, rgba(0,0,0,.72) 50%, rgba(0,0,0,.5) 60%, rgba(0,0,0,0) 100%);
+    pointer-events:none; z-index:3; }
+  .spread::after { content:''; position:absolute; top:0; bottom:0; left:50%; width:1px; transform:translateX(-50%);
+    background:rgba(185,139,62,.32); z-index:4; pointer-events:none; }
+  .pn, .po { position:absolute; bottom:6px; left:0; right:0; text-align:center; z-index:5;
+    font-family:'Cairo',sans-serif; font-size:11.5px; color:rgba(233,194,91,.72); letter-spacing:1px; }
+  .po { color:rgba(185,139,62,.5); font-size:10px; }
+  .print { margin:0; max-width:100%; max-height:100%; display:flex; align-items:center; justify-content:center;
+    background:#FBF7EE; padding:clamp(7px,1.1vw,15px); border:1px solid rgba(185,139,62,.6);
+    box-shadow:0 20px 44px -20px rgba(0,0,0,.95); }
+  .print img { display:block; max-width:100%; max-height:62vh; width:auto; height:auto; object-fit:contain; }
+  @keyframes turnIn { from { transform:rotateY(-8deg) scale(.988); opacity:.3; } to { transform:rotateY(0) scale(1); opacity:1; } }
+  .spread.turning { animation:turnIn .4s cubic-bezier(.22,.68,.24,1) both; }
+
+  @media (max-width:820px){
+    .cover, .divider { height:auto; }
+    .stage.book-mode { flex:0 0 auto; margin:auto 0; }
+    .cover-in { width:min(94%,520px); }
+    #book { height:auto; perspective:none; }
+    .spread, .spread.alt { flex-direction:column; height:auto; }
+    .spread::before, .spread::after { display:none; }
+    .page { flex:0 0 auto; width:100%; padding:10px 8px; }
+    .page--plate { padding-bottom:14px; }
+    .stage.book-mode img#plate { max-height:56vh; width:auto; max-width:100%; height:auto; }
+    .page--photo { padding-top:0; padding-bottom:16px; }
+    .print { width:auto; height:auto; max-width:100%; }
+    .print img { max-height:34vh; width:auto; max-width:100%; }
+    .pn { position:static; margin-top:8px; font-size:12px; color:rgba(233,194,91,.85); }
+    .po { display:none; }
+    .print { padding:8px; }
+  }
+</style>
+
 </head>
 <body>
 
@@ -264,12 +358,22 @@
 <main class="deck" id="deck">
   <div class="deck-head">
     <h1 class="deck-title">أعمال المرحوم عبد الحق مرسي الجزار</h1>
-    <p class="deck-sub">عرض تقديمي — صفحة ذكرى ثم اللوحات واحدة في كل شاشة، والضغط على اللوحة يكبّرها</p>
+    <p class="deck-sub">كتاب مفتوح — كل لوحة في صفحة، وصورة والدي رحمه الله في الصفحة المقابلة. اضغط على اللوحة لتكبيرها</p>
   </div>
 
-  <div class="stage mem-mode" id="stage">
-    <img id="plate" alt="" decoding="async">
-    <p class="plate-sig" id="plateSig"><img src="album/img/full/176-sig.png" alt="توقيع عبد الحق مرسي الجزار" width="260" height="162" decoding="async"></p>
+  <div class="stage cover-mode" id="stage">
+    <section class="cover" id="cover" aria-label="غلاف الكتاب">
+      <div class="cover-in">
+        <p class="cover-kick">أعمال خطّاط</p>
+        <h1 class="cover-title">عبد الحق مرسي الجزار</h1>
+        <p class="cover-sub">رحمه الله</p>
+        <div class="orn"><span>❖</span></div>
+        <p class="cover-line">مخطوطات ولوحات بخط اليد</p>
+        <p class="cover-count">١٧٨ عملًا</p>
+        <button class="cover-open" id="openBook" type="button">افتح الكتاب ‹</button>
+        <p class="cover-hint">استخدم السهمين أو اسحب الصفحة للتقليب</p>
+      </div>
+    </section>
     <p class="fail">تعذّر تحميل اللوحة. جرّب التالية أو أعد تحميل الصفحة.</p>
 
     <section class="mem" id="mem" aria-label="صفحة الذكرى — صور والدي رحمه الله">
@@ -314,6 +418,28 @@
       <p class="ms-name">عبد الحق مرسي الجزار <span>— رحمه الله</span></p>
       <p class="ms-sig"><img src="album/img/full/176-sig.png" alt="توقيع عبد الحق مرسي الجزار" width="260" height="162" decoding="async"></p>
     </section>
+
+    <section class="divider" id="divider" aria-label="فاصل — اللوحات">
+      <div class="div-in">
+        <p class="div-kick">القسم الأول</p>
+        <h2 class="div-title">اللوحات</h2>
+        <div class="orn"><span>❖</span></div>
+        <p class="div-sub">بخط عبد الحق مرسي الجزار رحمه الله</p>
+      </div>
+    </section>
+
+    <div class="book" id="book">
+      <div class="spread" id="spread">
+        <div class="page page--plate">
+          <img id="plate" alt="" decoding="async">
+          <span class="pn" id="pn"></span>
+        </div>
+        <div class="page page--photo">
+          <figure class="print"><img id="photo" alt="عبد الحق مرسي الجزار رحمه الله" decoding="async"></figure>
+          <span class="po" aria-hidden="true">❖</span>
+        </div>
+      </div>
+    </div>
   </div>
 
   <div class="deck-bar">
@@ -349,7 +475,7 @@
 </div>
 
 <footer>
-  <div>أعمال المرحوم عبد الحق مرسي الجزار &mdash; ١٧٨ لوحة</div>
+  <div>أعمال المرحوم عبد الحق مرسي الجزار &mdash; ١٧٧ لوحة ومخطوطة</div>
   <div style="margin-top:6px"><a href="index.html">مرسي الجزار</a></div>
 </footer>
 
@@ -360,10 +486,14 @@
 
 <script>
 (function () {
-  var TOTAL = 179;
+  var TOTAL = 181;        // ١ غلاف، ٢ ذكرى، ٣ افتتاحية المخطوطة، ٤ فاصل، ٥..١٨١ اللوحات (١٧٧ لوحة)
+  var FIRST_PLATE = 5;
   var AR = '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
   var stage = document.getElementById('stage');
   var plate = document.getElementById('plate');
+  var photo = document.getElementById('photo');
+  var pnEl = document.getElementById('pn');
+  var spread = document.getElementById('spread');
   var idxEl = document.getElementById('idx');
   var totEl = document.getElementById('tot');
   var prevBtn = document.getElementById('prev');
@@ -376,11 +506,26 @@
 
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR.charAt(+d); }); }
   function pad(i) { var s = String(i); while (s.length < 3) { s = '0' + s; } return s; }
+
   var PLATES = (function () {
     var a = ['album/img/full/169.jpg', 'album/img/full/000-medal.jpg'];
     for (var k = 1; k <= 176; k++) { if (k !== 169) { a.push('album/img/full/' + pad(k) + '.jpg'); } }
     return a;
   })();
+
+  // صور والدي رحمه الله — بتلف على الصفحات المقابلة بترتيب متغيّر
+  var PHOTOS = [
+    'album/img/atelier/2.jpg',
+    'album/img/atelier/1.jpg',
+    'gallery/father-portrait-2.jpg',
+    'album/img/atelier/4.jpg',
+    'gallery/father-portrait-3.jpg',
+    'album/img/atelier/5.jpg',
+    'album/img/atelier/3.jpg',
+    'gallery/father-portrait-1.jpg'
+  ];
+  function photoFor(k) { return PHOTOS[(k + Math.floor(k / PHOTOS.length)) % PHOTOS.length]; }
+
   function src(i) { return PLATES[i]; }
   function altOf(i) {
     if (i === 0) { return '\u0644\u0648\u062d\u0629 \u0628\u062e\u0637 \u0648\u0627\u0644\u062f\u064a \u2014 \u0627\u0644\u0644\u0647 \u0646\u0648\u0631 \u0627\u0644\u0633\u0645\u0627\u0648\u0627\u062a \u0648\u0627\u0644\u0623\u0631\u0636'; }
@@ -388,37 +533,39 @@
       ? '\u0645\u062f\u0627\u0644\u064a\u0629 \u062e\u0637\u064a\u0629 \u0628\u062e\u0637 \u0639\u0628\u062f \u0627\u0644\u062d\u0642 \u0645\u0631\u0633\u064a \u0627\u0644\u062c\u0632\u0627\u0631 \u0648\u062a\u062d\u062a\u0647 \u062a\u0648\u0642\u064a\u0639\u0647'
       : '\u0644\u0648\u062d\u0629 ' + ar(i - 1);
   }
-  function urlFor(n) { return n < 3 ? '' : src(n - 3); }
-  function preload(n) { if (n < 3 || n > TOTAL) return; var p = new Image(); p.src = urlFor(n); }
+  function urlFor(n) { return n < FIRST_PLATE ? '' : src(n - FIRST_PLATE); }
+  function preload(n) { if (n < FIRST_PLATE || n > TOTAL) return; var p = new Image(); p.src = urlFor(n); }
+  function preloadPhoto(n) {
+    if (n < FIRST_PLATE || n > TOTAL) return;
+    var p = new Image(); p.src = photoFor(n - FIRST_PLATE);
+  }
 
   totEl.textContent = ar(TOTAL);
 
+  var MODES = ['cover-mode', 'mem-mode', 'ms-mode', 'div-mode', 'book-mode'];
+  function setMode(m) {
+    for (var i = 0; i < MODES.length; i++) { stage.classList.remove(MODES[i]); }
+    stage.classList.add(m + '-mode');
+  }
+
   function render(n, instant) {
     n = Math.max(1, Math.min(TOTAL, n));
+    var dir = n >= pos ? 1 : -1;
     pos = n;
     idxEl.textContent = ar(n);
     prevBtn.disabled = (n === 1);
     nextBtn.disabled = (n === TOTAL);
     stage.classList.remove('failed');
-    if (n === 1) {
-      stage.classList.add('mem-mode');
-      stage.classList.remove('ms-mode');
-      stage.classList.remove('loading');
-      plate.removeAttribute('src');
-      plate.alt = '';
-    } else if (n === 2) {
-      stage.classList.remove('mem-mode');
-      stage.classList.add('ms-mode');
-      stage.classList.remove('loading');
-      plate.removeAttribute('src');
-      plate.alt = '';
-      preload(3);
-    } else {
-      stage.classList.remove('mem-mode');
-      stage.classList.remove('ms-mode');
-      var url = urlFor(n), a = altOf(n - 3);
+    setMode(n === 1 ? 'cover' : n === 2 ? 'mem' : n === 3 ? 'ms' : n === 4 ? 'div' : 'book');
+
+    if (n >= FIRST_PLATE) {
+      var k = n - FIRST_PLATE;               // 0..176
+      var url = urlFor(n), a = altOf(k), ph = photoFor(k);
+      spread.classList.toggle('alt', k % 2 === 1);
       plate.alt = a;
       zoomImg.alt = a;
+      photo.src = ph;
+      pnEl.textContent = ar(k + 1);
       if (instant) {
         plate.src = url;
         stage.classList.remove('loading');
@@ -429,15 +576,27 @@
         t.onerror = function () { plate.src = url; stage.classList.add('loading'); stage.classList.add('failed'); };
         t.src = url;
       }
-      preload(n + 1);
-      preload(n - 1);
+      preload(n + 1); preload(n - 1);
+      preloadPhoto(n + 1); preloadPhoto(n - 1);
+      if (!instant) {
+        spread.classList.remove('turning');
+        void spread.offsetWidth;
+        spread.classList.add('turning');
+        spread.style.transformOrigin = dir > 0 ? '100% 50%' : '0% 50%';
+      }
+    } else {
+      plate.removeAttribute('src');
+      plate.alt = '';
+      photo.removeAttribute('src');
+      pnEl.textContent = '';
+      spread.classList.remove('turning');
     }
     if (history.replaceState) { history.replaceState(null, '', '#' + n); }
     window.scrollTo(0, 0);
   }
 
   function openZoom() {
-    if (pos < 3) { return; }
+    if (pos < FIRST_PLATE) { return; }
     zoomImg.src = urlFor(pos);
     zoom.classList.add('on');
     document.documentElement.style.overflow = 'hidden';
@@ -451,6 +610,7 @@
   prevBtn.onclick = function () { render(pos - 1, false); };
   nextBtn.onclick = function () { render(pos + 1, false); };
   plate.onclick = openZoom;
+  document.getElementById('openBook').onclick = function () { render(2, false); };
   document.getElementById('zoomClose').onclick = closeZoom;
   zoom.onclick = function (e) { if (e.target !== zoomImg) { closeZoom(); } };
 
@@ -476,6 +636,7 @@
   render(isNaN(h) ? 1 : h, true);
 })();
 </script>
+
 <script>window.addEventListener('load', function(){ window.scrollTo(0,0); });</script>
 </body>
 </html>
