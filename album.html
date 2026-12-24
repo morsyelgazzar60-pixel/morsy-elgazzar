@@ -26,6 +26,8 @@
   .site-head .inner { max-width:1180px; height:52px; margin:0 auto; padding:0 16px; display:flex; align-items:center;
     justify-content:space-between; gap:12px; }
   .site-head .brand { font-family:'Cairo',sans-serif; font-weight:700; font-size:16px; letter-spacing:.3px; }
+  .site-head .brand-sig { display:flex; align-items:center; }
+  .site-head .brand-sig img { display:block; height:38px; width:auto; opacity:.96; }
   .site-head a.back { text-decoration:none; font-size:14px; color:var(--paper-warm); white-space:nowrap; }
   .site-head a.back:hover { color:var(--gold); }
 
@@ -120,26 +122,17 @@
   .at-lead { margin:0 auto; font-size:15.5px; color:var(--muted); line-height:1.9; }
   .at-board { background:var(--paper-warm); border:1px solid var(--line); border-radius:14px; padding:22px;
     box-shadow:0 16px 38px rgba(15,41,57,.10); }
-  .at-ph { margin:0; background:#FDFAF4; padding:10px 10px 12px; border:1px solid #E2D9C6; border-radius:2px;
+  .at-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .at-ph { margin:0; background:#FDFAF4; padding:9px; border:1px solid #E2D9C6; border-radius:2px;
     box-shadow:0 10px 22px rgba(15,41,57,.14); }
-  .at-ph img { display:block; width:100%; height:auto; border-radius:1px; }
-  .at-a img { aspect-ratio:3/2; object-fit:cover; }
-  .at-row2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px; }
-  .at-row2 .at-ph img { aspect-ratio:4/5; object-fit:cover; }
-  .at-row3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; margin-top:18px; align-items:start; }
-  .at-row3 .at-ph img { aspect-ratio:4/5; object-fit:cover; }
-  .at-row3 .at-e img { aspect-ratio:4/3; }
-  .at-mini { display:grid; gap:10px; align-content:start; }
-  .at-mini .at-ph { max-width:150px; }
-  .at-mini .at-ph img { aspect-ratio:auto; }
-  .at-b { transform:rotate(-1.4deg); } .at-c { transform:rotate(1.1deg); }
-  .at-d { transform:rotate(1.2deg); } .at-e { transform:rotate(-1deg); }
+  .at-ph img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:1px; }
 
   footer { background:var(--navy); color:#b9c3c7; text-align:center; padding:22px 18px; font-size:14px; }
   footer a { color:var(--gold); text-decoration:none; }
 
   @media (max-width:600px) {
     .site-head .brand { font-size:15px; }
+    .site-head .brand-sig img { height:31px; }
     .site-head a.back { font-size:12.5px; }
     .deck { padding:6px 8px 8px; gap:6px; }
     .deck-sub { display:none; }
@@ -161,20 +154,18 @@
     .mem-strip img { height:clamp(44px, 8.2vh, 70px); }
     .atelier { padding:26px 12px 4px; }
     .at-lead { font-size:14.5px; }
-    .at-board { padding:13px; border-radius:12px; }
-    .at-ph { padding:7px 7px 9px; }
-    .at-row2 { gap:10px; margin-top:12px; }
-    .at-row3 { gap:8px; margin-top:12px; }
-    .at-mini { gap:8px; }
-    .at-mini .at-ph { max-width:112px; }
+    .at-board { padding:12px; border-radius:12px; }
+    .at-grid { grid-template-columns:repeat(2,1fr); gap:10px; }
+    .at-ph { padding:6px; }
   }
   /* توقيع والدي تحت أول لوحة */
   .stage.has-sig { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.9vh; }
-  .stage.has-sig img#plate { max-height:calc(100% - 58px); }
-  .plate-sig { display:none; margin:0; }
+  .stage.has-sig .page--plate img#plate { max-height:calc(100% - 76px); }
+  .plate-sig { display:none; margin:8px 0 0; }
   .plate-sig.on { display:block; }
-  .plate-sig img { display:block; width:auto; height:4.4vh; min-height:24px; max-height:54px; opacity:.94; }
-  @media (max-width:600px){ .plate-sig img { height:3.6vh; min-height:22px; } }
+  .plate-sig img { display:block; width:auto; height:clamp(40px,6.6vh,72px); opacity:.95; }
+  @media (max-width:600px){ .stage.has-sig .page--plate img#plate { max-height:52vh; }
+    .plate-sig { margin-top:6px; } .plate-sig img { height:clamp(34px,5.2vh,54px); } }
 </style>
 <style>
   /* بلوك «حرف من خط والدي» + البوستر جوه صفحة الذكرى */
@@ -311,7 +302,7 @@
   .spread.alt { flex-direction:row-reverse; }
   .page { position:relative; flex:1 1 50%; min-width:0; min-height:0; display:flex; align-items:center; justify-content:center;
     padding:clamp(8px,1.5vw,22px) clamp(8px,1.5vw,22px) clamp(16px,2.4vh,26px); }
-  .page--plate { background:linear-gradient(90deg,#0A1F28 0%,#0F2C3B 55%,#0A1F28 100%); }
+  .page--plate { background:linear-gradient(90deg,#0A1F28 0%,#0F2C3B 55%,#0A1F28 100%); flex-direction:column; }
   .page--photo { background:linear-gradient(90deg,#0A1F28 0%,#0F2C3B 55%,#0A1F28 100%); }
   .spread::before { content:''; position:absolute; top:0; bottom:0; left:50%; width:clamp(24px,4vw,60px); transform:translateX(-50%);
     background:linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.5) 40%, rgba(0,0,0,.72) 50%, rgba(0,0,0,.5) 60%, rgba(0,0,0,0) 100%);
@@ -351,7 +342,7 @@
 <body>
 
 <header class="site-head"><div class="inner">
-  <span class="brand">مرسي الجزار</span>
+  <span class="brand-sig"><img src="sig-gold.png" alt="توقيع عبد الحق مرسي الجزار" width="528" height="296"></span>
   <a class="back" href="index.html">&rarr; العودة للصفحة الرئيسية</a>
 </div></header>
 
@@ -432,6 +423,7 @@
       <div class="spread" id="spread">
         <div class="page page--plate">
           <img id="plate" alt="" decoding="async">
+          <p class="plate-sig" id="plateSig"><img src="album/img/full/176-sig.png" alt="توقيع عبد الحق مرسي الجزار" width="260" height="162" decoding="async"></p>
           <span class="pn" id="pn"></span>
         </div>
         <div class="page page--photo">
@@ -457,18 +449,13 @@
     <p class="at-lead">عبد الحق مرسي الجزار، خطّاط. بين هذه الأوراق والأقلام كان يكتب لوحاته بيده.</p>
   </div>
   <div class="at-board">
-    <figure class="at-ph at-a"><img src="album/img/atelier/2.jpg?v=2" alt="عبد الحق مرسي الجزار يكتب لوحة على مكتبه في معمله" loading="lazy" decoding="async"></figure>
-    <div class="at-row2">
-      <figure class="at-ph at-b"><img src="album/img/atelier/1.jpg" alt="عبد الحق مرسي الجزار في معمله بين أوراقه" loading="lazy" decoding="async"></figure>
-      <figure class="at-ph at-c"><img src="album/img/atelier/4.jpg" alt="صورة لعبد الحق مرسي الجزار" loading="lazy" decoding="async"></figure>
-    </div>
-    <div class="at-row3">
-      <figure class="at-ph at-d"><img src="album/img/atelier/3.jpg?v=2" alt="عبد الحق مرسي الجزار واقفًا" loading="lazy" decoding="async"></figure>
-      <figure class="at-ph at-e"><img src="album/img/atelier/5.jpg" alt="صورة لعبد الحق مرسي الجزار" loading="lazy" decoding="async"></figure>
-      <div class="at-mini">
-        <figure class="at-ph"><img src="album/img/atelier/6.jpg" alt="صورة لعبد الحق مرسي الجزار" loading="lazy" decoding="async"></figure>
-        <figure class="at-ph"><img src="album/img/atelier/7.jpg" alt="صورة لعبد الحق مرسي الجزار" loading="lazy" decoding="async"></figure>
-      </div>
+    <div class="at-grid">
+      <figure class="at-ph"><img src="album/img/atelier/u/2.jpg" alt="عبد الحق مرسي الجزار يكتب لوحة على مكتبه في معمله" width="530" height="663" loading="lazy" decoding="async"></figure>
+      <figure class="at-ph"><img src="album/img/atelier/u/1.jpg" alt="عبد الحق مرسي الجزار يكتب في معمله" width="530" height="663" loading="lazy" decoding="async"></figure>
+      <figure class="at-ph"><img src="album/img/atelier/u/3.jpg" alt="عبد الحق مرسي الجزار" width="530" height="663" loading="lazy" decoding="async"></figure>
+      <figure class="at-ph"><img src="album/img/atelier/u/4.jpg" alt="عبد الحق مرسي الجزار" width="530" height="663" loading="lazy" decoding="async"></figure>
+      <figure class="at-ph"><img src="album/img/atelier/u/5.jpg" alt="عبد الحق مرسي الجزار" width="530" height="663" loading="lazy" decoding="async"></figure>
+      <figure class="at-ph"><img src="album/img/atelier/u/7.jpg" alt="عبد الحق مرسي الجزار" width="530" height="663" loading="lazy" decoding="async"></figure>
     </div>
   </div>
 </section>
@@ -498,6 +485,7 @@
   var totEl = document.getElementById('tot');
   var prevBtn = document.getElementById('prev');
   var nextBtn = document.getElementById('next');
+  var plateSig = document.getElementById('plateSig');
   var zoom = document.getElementById('zoom');
   var zoomImg = document.getElementById('zoomImg');
   var pos = 1;
@@ -508,8 +496,8 @@
   function pad(i) { var s = String(i); while (s.length < 3) { s = '0' + s; } return s; }
 
   var PLATES = (function () {
-    var a = ['album/img/full/169.jpg'];
-    for (var k = 1; k <= 176; k++) { if (k !== 169) { a.push('album/img/full/' + pad(k) + '.jpg'); } }
+    var a = ['album/img/full/055.jpg', 'album/img/full/169.jpg'];
+    for (var k = 1; k <= 176; k++) { if (k !== 169 && k !== 55) { a.push('album/img/full/' + pad(k) + '.jpg'); } }
     return a;
   })();
 
@@ -528,7 +516,8 @@
 
   function src(i) { return PLATES[i]; }
   function altOf(i) {
-    if (i === 0) { return '\u0644\u0648\u062d\u0629 \u0628\u062e\u0637 \u0648\u0627\u0644\u062f\u064a \u2014 \u0627\u0644\u0644\u0647 \u0646\u0648\u0631 \u0627\u0644\u0633\u0645\u0627\u0648\u0627\u062a \u0648\u0627\u0644\u0623\u0631\u0636'; }
+    if (i === 0) { return 'لوحة بخط والدي — وما توفيقي إلا بالله'; }
+    if (i === 1) { return 'لوحة بخط والدي — بسم الله الرحمن الرحيم'; }
     return '\u0644\u0648\u062d\u0629 ' + ar(i);
   }
   function urlFor(n) { return n < FIRST_PLATE ? '' : src(n - FIRST_PLATE); }
@@ -557,7 +546,9 @@
     setMode(n === 1 ? 'cover' : n === 2 ? 'mem' : n === 3 ? 'ms' : n === 4 ? 'div' : 'book');
 
     if (n >= FIRST_PLATE) {
-      var k = n - FIRST_PLATE;               // 0..176
+      var k = n - FIRST_PLATE;               // 0..175
+      if (k === 0) { stage.classList.add('has-sig'); plateSig.classList.add('on'); }
+      else { stage.classList.remove('has-sig'); plateSig.classList.remove('on'); }
       var url = urlFor(n), a = altOf(k), ph = photoFor(k);
       spread.classList.toggle('alt', k % 2 === 1);
       plate.alt = a;
@@ -583,6 +574,7 @@
         spread.style.transformOrigin = dir > 0 ? '100% 50%' : '0% 50%';
       }
     } else {
+      stage.classList.remove('has-sig'); plateSig.classList.remove('on');
       plate.removeAttribute('src');
       plate.alt = '';
       photo.removeAttribute('src');
