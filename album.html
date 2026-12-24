@@ -26,8 +26,6 @@
   .site-head .inner { max-width:1180px; height:52px; margin:0 auto; padding:0 16px; display:flex; align-items:center;
     justify-content:space-between; gap:12px; }
   .site-head .brand { font-family:'Cairo',sans-serif; font-weight:700; font-size:16px; letter-spacing:.3px; }
-  .site-head .brand-sig { display:flex; align-items:center; }
-  .site-head .brand-sig img { display:block; height:38px; width:auto; opacity:.96; }
   .site-head a.back { text-decoration:none; font-size:14px; color:var(--paper-warm); white-space:nowrap; }
   .site-head a.back:hover { color:var(--gold); }
 
@@ -132,7 +130,6 @@
 
   @media (max-width:600px) {
     .site-head .brand { font-size:15px; }
-    .site-head .brand-sig img { height:31px; }
     .site-head a.back { font-size:12.5px; }
     .deck { padding:6px 8px 8px; gap:6px; }
     .deck-sub { display:none; }
@@ -342,7 +339,7 @@
 <body>
 
 <header class="site-head"><div class="inner">
-  <span class="brand-sig"><img src="sig-gold.png" alt="توقيع عبد الحق مرسي الجزار" width="528" height="296"></span>
+  <span class="brand">مرسي الجزار</span>
   <a class="back" href="index.html">&rarr; العودة للصفحة الرئيسية</a>
 </div></header>
 
@@ -496,8 +493,8 @@
   function pad(i) { var s = String(i); while (s.length < 3) { s = '0' + s; } return s; }
 
   var PLATES = (function () {
-    var a = ['album/img/full/055.jpg', 'album/img/full/169.jpg'];
-    for (var k = 1; k <= 176; k++) { if (k !== 169 && k !== 55) { a.push('album/img/full/' + pad(k) + '.jpg'); } }
+    var a = ['album/img/full/169.jpg'];
+    for (var k = 1; k <= 176; k++) { if (k !== 169) { a.push('album/img/full/' + pad(k) + '.jpg'); } }
     return a;
   })();
 
@@ -516,8 +513,7 @@
 
   function src(i) { return PLATES[i]; }
   function altOf(i) {
-    if (i === 0) { return 'لوحة بخط والدي — وما توفيقي إلا بالله'; }
-    if (i === 1) { return 'لوحة بخط والدي — بسم الله الرحمن الرحيم'; }
+    if (i === 0) { return 'لوحة بخط والدي — الله نور السماوات والأرض'; }
     return '\u0644\u0648\u062d\u0629 ' + ar(i);
   }
   function urlFor(n) { return n < FIRST_PLATE ? '' : src(n - FIRST_PLATE); }
