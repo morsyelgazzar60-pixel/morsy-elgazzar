@@ -3731,7 +3731,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   #quran .mq-head>.mq-radio-wrap,#quran .mq-gate>.mq-bar,#quran .mq-gate>.mq-page,
   #quran .mq-gate>.mq-tools,#adhkar-morning,#adhkar-evening{display:none!important;}
   .nur-hint{margin:0 0 12px;font-family:'Tajawal',sans-serif;font-size:12.5px;line-height:1.8;color:var(--muted);}
-  .nur-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;align-items:stretch;}
+  .nur-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:stretch;}
   .nur-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;
     overflow:hidden;box-shadow:0 16px 34px -30px rgba(15,41,57,.5);
     transition:border-color .18s,box-shadow .18s,transform .18s;}
@@ -3775,6 +3775,9 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   .nur-sheet-body{overflow:auto;-webkit-overflow-scrolling:touch;padding:0;}
   .nur-sheet-body .adh-grid{padding:14px;margin-top:0;}
   .nur-sheet-body .reveal{opacity:1!important;transform:none!important;}
+  /* نافذة سورة الكهف: التنقل بالأسهم فقط داخل السورة */
+  #nurSheet.is-kahf .mq-bar label{display:none;}
+  #nurSheet.is-kahf .mq-bar{justify-content:center;}
 
   /* لوحة الأحاديث داخل النافذة: عنوان واحد وزر إغلاق واحد، وتباعد واضح بين البطاقات */
   #quran .nur-sheet-body .mq-panel{margin:0;border:0;border-radius:0;background:transparent;overflow:visible;}
@@ -4337,6 +4340,14 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
               <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.4" y="3.6" width="15.2" height="16.8" rx="2"/><rect x="7" y="6.2" width="10" height="11.6" rx="1"/><path d="M12 6.2v11.6"/></svg></span>
               <span class="nur-t">المصحف الشريف</span>
               <span class="nur-n">صفحات مصحف المدينة — افتح</span>
+            </button>
+          </div>
+
+          <div class="nur-card" data-nur="kahf" id="kahf">
+            <button class="nur-main" type="button" aria-label="سورة الكهف — اقرأ واستمع">
+              <span class="nur-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.2" y="3.6" width="11.6" height="16.8" rx="2"/><path d="M14.6 8.2a4.1 4.1 0 1 0 0 7.6 3.2 3.2 0 0 1 0-7.6z"/></svg></span>
+              <span class="nur-t">سورة الكهف</span>
+              <span class="nur-n">١٢ صفحة من مصحف المدينة — اقرأ واستمع</span>
             </button>
           </div>
 
@@ -5424,9 +5435,11 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     metaJuz: document.getElementById('mqMetaJuz'),
     metaSurah: document.getElementById('mqMetaSurah'),
     metaPage: document.getElementById('mqMetaPage'),
-    footNum: document.getElementById('mqFootNum')
+    footNum: document.getElementById('mqFootNum'),
+    foot: document.querySelector('#quran .mq-foot')
   };
-  var D = null, state = { page: 1 }, AR = '٠١٢٣٤٥٦٧٨٩', TOTAL = 604;
+  var D = null, state = { page: 1, lo: 1, hi: 604, kahf: false, playLabel: 'استمع لهذه الصفحة' },
+      AR = '٠١٢٣٤٥٦٧٨٩', TOTAL = 604;
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function toLatin(s) { return String(s == null ? '' : s).replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); }); }
 
@@ -5580,7 +5593,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       im.src = pageSrc(q, srcPref < 0 ? 0 : srcPref);
     }
     function render(p) {
-      p = Math.min(TOTAL, Math.max(1, p | 0));
+      p = Math.min(state.hi, Math.max(state.lo, p | 0));
       state.page = p;
       var ayahs = D.pages[p] || [], names = [], lastSurah = 0;
       ayahs.forEach(function (a) {
@@ -5606,8 +5619,14 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       el.page.value = ar(p);
       D.juzStart.forEach(function (x) { if (x[0] === juz) el.juz.value = String(x[1]); });
       if (ayahs.length) el.surah.value = String(state.surahPage[ayahs[0][0]] || p);
-      el.prev.disabled = p <= 1;
-      el.next.disabled = p >= TOTAL;
+      el.prev.disabled = p <= state.lo;
+      el.next.disabled = p >= state.hi;
+      if (el.foot) {
+        el.foot.innerHTML = state.kahf
+          ? 'سورة الكهف — صفحة <b>' + ar(p - state.lo + 1) + '</b> من <b>' + ar(state.hi - state.lo + 1) +
+            '</b> — مصحف المدينة النبوية، برسم مجمع الملك فهد'
+          : 'صفحة <b>' + ar(p) + '</b> من <b>٦٠٤</b> — مصحف المدينة النبوية، برسم مجمع الملك فهد';
+      }
       if (A.on && p !== A.page) startPage(p);
     }
 
@@ -5651,15 +5670,15 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       if (A.el) { try { A.el.pause(); } catch (e) {} }
       if (el.ayahLine) { el.ayahLine.hidden = true; el.ayahLine.innerHTML = ''; }
       playBtn.setAttribute('aria-pressed', 'false');
-      playTxt.textContent = 'استمع لهذه الصفحة';
+      playTxt.textContent = state.playLabel;
       if (msg) nowEl.textContent = msg;
     }
     function playIndex(i) {
       if (!A.on) return;
       var page = D.pages[A.page] || [];
       if (i >= page.length) {
-        if (A.page < TOTAL) { render(A.page + 1); }
-        else { stopAudio('انتهى المصحف.'); }
+        if (A.page < state.hi) { render(A.page + 1); }
+        else { stopAudio(state.kahf ? 'انتهت تلاوة سورة الكهف.' : 'انتهى المصحف.'); }
         return;
       }
       A.i = i;
@@ -5708,6 +5727,14 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     });
     el.juz.addEventListener('change', function () { render(parseInt(el.juz.value, 10)); });
     el.surah.addEventListener('change', function () { render(parseInt(el.surah.value, 10)); });
+    window.MQ_RANGE = function (lo, hi, kahf, page) {
+      state.lo = lo; state.hi = hi; state.kahf = !!kahf;
+      state.playLabel = kahf ? 'استمع للسورة' : 'استمع لهذه الصفحة';
+      if (A.on) stopAudio('متوقف.');
+      playTxt.textContent = state.playLabel;
+      render(page == null ? state.page : page);
+    };
+    window.MQ_READY = true;
     render(1);
   }
 
@@ -6161,6 +6188,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     document.documentElement.style.overflow = '';
   }
   function close() {
+    sheet.classList.remove('is-kahf');
     if (kind === 'qudsi') {
       var qp = document.getElementById('mqPanel');
       if (qp && qp.classList.contains('mq-open')) document.getElementById('mqPanelX').click();
@@ -6293,12 +6321,52 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   });
 
   /* ---------- المصحف ---------- */
+  function withReader(fn) {
+    if (window.MQ_READY) { fn(); return; }
+    var tries = 0, iv = setInterval(function () {
+      if (window.MQ_READY || ++tries > 120) {
+        clearInterval(iv);
+        if (window.MQ_READY) fn();
+      }
+    }, 100);
+  }
   if (cards.mushaf) cards.mushaf.querySelector('.nur-main').addEventListener('click', function () {
     openWith('mushaf', 'المصحف الشريف', '', [
       document.querySelector('#quran .mq-bar'),
       document.querySelector('#quran .mq-page')
     ]);
+    withReader(function () { window.MQ_RANGE(1, 604, false); });
   });
+
+  /* ---------- سورة الكهف: صفحات ٢٩٣–٣٠٤ من مصحف المدينة، مع التلاوة ---------- */
+  var KAHF_LO = 293, KAHF_HI = 304;
+  function openKahf() {
+    openWith('kahf', 'سورة الكهف',
+      'صفحات ٢٩٣ إلى ٣٠٤ من مصحف المدينة النبوية برسم مجمع الملك فهد — اقرأ، أو استمع للسورة كاملة',
+      [document.querySelector('#quran .mq-bar'), document.querySelector('#quran .mq-page')]);
+    sheet.classList.add('is-kahf');
+    withReader(function () { window.MQ_RANGE(KAHF_LO, KAHF_HI, true, KAHF_LO); });
+  }
+  if (cards.kahf) cards.kahf.querySelector('.nur-main').addEventListener('click', openKahf);
+
+  /* رابط مباشر: .../#kahf يفتح سورة الكهف على طول */
+  function wantsKahf() {
+    var h = (location.hash || '').toLowerCase();
+    return h === '#kahf' || h === '#surah-kahf' || h === '#quran-kahf';
+  }
+  if (wantsKahf()) {
+    var kTries = 0, kIv = setInterval(function () {
+      kTries++;
+      if (kTries === 10 && !window.MQ_READY) {
+        var qs = document.getElementById('quran');
+        if (qs && qs.scrollIntoView) { try { qs.scrollIntoView(); } catch (e) {} }
+      }
+      if (window.MQ_READY || kTries > 150) {
+        clearInterval(kIv);
+        if (window.MQ_READY && sheet.hidden) openKahf();
+      }
+    }, 100);
+  }
 
   xBtn.addEventListener('click', close);
   bg.addEventListener('click', close);
