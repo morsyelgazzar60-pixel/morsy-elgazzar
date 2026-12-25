@@ -3777,7 +3777,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   .nur-sheet-body .reveal{opacity:1!important;transform:none!important;}
   /* نافذة سورة الكهف: التنقل بالأسهم فقط داخل السورة */
   #nurSheet.is-kahf .mq-bar label{display:none;}
-  #nurSheet.is-kahf .mq-bar{justify-content:center;}
+  #nurSheet.is-kahf .mq-bar{justify-content:center; background:transparent; border:0; padding:0 0 10px; margin-bottom:4px;}
 
   /* لوحة الأحاديث داخل النافذة: عنوان واحد وزر إغلاق واحد، وتباعد واضح بين البطاقات */
   #quran .nur-sheet-body .mq-panel{margin:0;border:0;border-radius:0;background:transparent;overflow:visible;}
@@ -5704,7 +5704,11 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       }
       A.page = p;
       A.i = 0;
-      playIndex(0);
+      if (state.kahf && p === state.lo) {
+        var pg = D.pages[p] || [];
+        for (var k = 0; k < pg.length; k++) { if (pg[k][0] === 18) { A.i = k; break; } }
+      }
+      playIndex(A.i);
     }
     playBtn.addEventListener('click', function () {
       if (A.on) { stopAudio('متوقف.'); return; }
