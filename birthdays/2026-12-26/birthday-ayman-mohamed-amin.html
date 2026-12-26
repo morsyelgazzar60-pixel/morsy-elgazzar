@@ -122,6 +122,19 @@ body{--bg:url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHCAkIBg
  .tg-about{padding:10px 12px}
 }
 
+/* بلوك بيانات صاحب التهنئة */
+.idblock{position:relative;z-index:2;max-width:680px;margin:30px auto 2px;padding:0 18px;text-align:center}
+.idblock .nm{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(40px,10.2vw,66px);line-height:1.62;
+ color:#A81E17;margin:0;letter-spacing:0;text-shadow:0 1px 0 #fff,0 2px 10px rgba(168,30,23,.07)}
+.idblock .rule{display:flex;align-items:center;justify-content:center;gap:9px;margin:10px auto 13px;max-width:430px;color:#C9A227}
+.idblock .rule::before,.idblock .rule::after{content:"";height:1px;flex:1;
+ background:linear-gradient(90deg,rgba(201,162,39,0),rgba(201,162,39,.85),rgba(201,162,39,0))}
+.idblock .rule svg{width:14px;height:14px;flex:none;opacity:.95}
+.idblock .job{font-family:'Cairo',sans-serif;font-weight:800;font-size:clamp(15px,3.3vw,18.5px);color:#33261A;letter-spacing:.2px}
+.idblock .date{margin-top:15px;font-family:'El Messiri',sans-serif;font-weight:700;font-size:clamp(16px,3.8vw,20px);
+ color:#A81E17;letter-spacing:.8px;display:flex;align-items:center;justify-content:center;gap:10px}
+.idblock .date i{font-style:normal;color:#C9A227;font-size:.62em;line-height:1}
+@media(max-width:640px){.idblock{margin:20px auto 0}.idblock .rule{max-width:300px;margin:8px auto 10px}}
 .sig{margin:30px auto 0;text-align:center}
 .sig img{display:block;width:330px;max-width:84%;height:auto;margin:0 auto}
 </style>
@@ -170,24 +183,20 @@ body{--bg:url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHCAkIBg
  </pattern></defs><rect width="1200" height="26" fill="url(#gl)"/></svg>
   </header>
 
-  <dl class="tg-fields">
-    <div><dt>المرسل إليه</dt><dd>أ. ايمن محمد امين سيد</dd></div>
-    <div><dt>الوظيفة</dt><dd>فني قيادة سيارة إسعاف طبية مجهزة</dd></div>
-    <div><dt>المحافظة</dt><dd>حلوان</dd></div>
-    <div><dt>يُكمل</dt><dd>٤٥ سنة</dd></div>
-    <div><dt>التاريخ</dt><dd>٢٦ ديسمبر ٢٠٢٦</dd></div>
-    <div><dt>المُرسل</dt><dd>أ. مرسي الجزار</dd></div>
-  </dl>
+  <div class="idblock">
+    <div class="nm">ايمن محمد امين سيد</div>
+    <div class="rule"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z" fill="currentColor"/></svg></div>
+    <div class="job">فني قيادة سيارة إسعاف طبية مجهزة</div>
+    <div class="date"><i>◆</i>٢٦ ديسمبر ٢٠٢٦<i>◆</i></div>
+  </div>
 
   <div class="tg-body">
-    <span class="tg-kicker">🎂 عيد ميلاد سعيد</span>
     <p class="tg-big">كل سنة وأنت طيب</p>
     <p class="tg-huge">عقبال ١٠٠ سنة يا رب</p>
     <svg class="tg-orn" viewBox="0 0 240 30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 15h84"/><path d="M152 15h84"/><path d="M120 3l4.6 8.2 8.6 3.8-8.6 3.8-4.6 8.2-4.6-8.2-8.6-3.8 8.6-3.8z" fill="currentColor" stroke="none"/><circle cx="97" cy="15" r="3"/><circle cx="143" cy="15" r="3"/></g></svg>
     <p class="tg-dua">في يوم ميلادك يا أستاذ ايمن، أسأل الله أن يمدّ في عمرك على طاعته، وأن يجعل أيامك كلها فرحًا وسعادة، وأن يرزقك الصحة والعافية وطول العمر وحسن العمل، وأن يبارك لك في أهلك وولدك ورزقك، وأن يجعل كل عام يمرّ عليك وأنت في أتمّ نعمة وأفضل حال.</p>
     <p class="tg-dua">وكل عام وأنت بخير، وعقبال أعوام كثيرة وأنت في قلوب محبّيك، وفي مكانتك الرفيعة بين زملائك، <strong>وكل سنة وأنت من أحبّ الناس إلى قلوبنا</strong>.</p>
     <div class="tg-about">
-      <p><strong>فني قيادة سيارة إسعاف طبية مجهزة</strong> بمحافظة حلوان</p>
       <p>من الذين لا يتأخرون عن نداء مريض أو مصاب.</p>
       <p>وعرفناه في الميدان حريصًا على كل حالة.</p>
       <p>ساعيًا في خدمة المرضى والمصابين.</p>
