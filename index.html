@@ -3037,110 +3037,35 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     <h2 class="sec-title"><span data-l="ar">تضحيات أبطال هيئة الإسعاف المصرية</span><span data-l="en">The Sacrifices of the Egyptian Ambulance Heroes</span></h2>
     <p class="sec-sub sh-by"><span data-l="ar">إعداد: مرسي الجزار</span><span data-l="en">Prepared by: Morsy Elgazzar</span></p>
 
-    <div class="pres-card sh-hub-card">
-      <div class="sh-cover-col">
-      <button type="button" class="pres-cover sh-bigcover" data-cat-open data-dir="shuhada/" data-total="36" data-map="zero" aria-label="افتح عرض تضحيات أبطال هيئة الإسعاف المصرية">
+    <div class="pres-card sh-hub-card sh-hub-single">
+      <button type="button" class="pres-cover sh-bigcover" data-sh-menu-open aria-label="افتح قائمة تضحيات أبطال هيئة الإسعاف المصرية">
         <img src="section-cover.webp" alt="غلاف قسم تضحيات أبطال هيئة الإسعاف المصرية" width="1280" height="897" loading="lazy" decoding="async">
-        <span class="pres-play" aria-hidden="true"></span>
+        <span class="sh-menu-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
       </button>
-      <div class="sh-total"><span data-l="ar"><b>١١</b> فئة · <b>٤٢</b> شهيدًا موثقًا في العروض الجاهزة</span><span data-l="en"><b>11</b> categories · <b>42</b> documented martyrs in the finished decks</span></div>
-      </div>
-      <div class="pres-side">
-      <div class="sh-tiles">
-        <div class="sh-col" data-cat="terr" data-dir="terr/" data-total="9" data-map="terr">
-          <button type="button" class="sh-tile" data-cat-open aria-label="افتح عرض نتيجة الحوادث الإرهابية">
-                    <img src="terr/slide-00.webp" alt="غلاف عرض نتيجة الحوادث الإرهابية" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">نتيجة الحوادث الإرهابية</span><span data-l="en">Deaths from terrorist incidents</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open" data-cat-open aria-label="افتح عرض نتيجة الحوادث الإرهابية"><span data-l="ar">افتح</span><span data-l="en">Open</span></button>
-          <div class="sh-tile-c"><span data-l="ar">٩ شريحة</span><span data-l="en">9 slides</span></div>
+      <div class="sh-total"><span data-l="ar"><b>تصنيفان</b> · <b>٤٢</b> شهيدًا موثقًا — اضغط الغلاف لتختار</span><span data-l="en"><b>2 categories</b> · <b>42</b> documented martyrs — tap the cover to choose</span></div>
+    </div>
+
+    <div class="sh-menu" id="shMenu" role="dialog" aria-modal="true" aria-hidden="true" aria-label="قائمة تصنيفات الشهداء">
+      <div class="sh-menu-card" role="document">
+        <div class="sh-menu-head">
+          <span class="sh-menu-t"><span data-l="ar">تضحيات أبطال هيئة الإسعاف المصرية</span><span data-l="en">Sacrifices of the Egyptian Ambulance Heroes</span></span>
+          <button class="sh-menu-x" type="button" data-sh-menu-close aria-label="إغلاق القائمة">✕</button>
         </div>
-        <div class="sh-col" data-cat="corona" data-dir="shuhada/" data-total="36" data-map="zero">
-          <button type="button" class="sh-tile" data-cat-open aria-label="افتح عرض ضحايا فيروس كورونا">
-                    <img src="cat-corona-cover.webp" alt="غلاف عرض ضحايا فيروس كورونا" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">فيروس كورونا</span><span data-l="en">COVID-19</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open" data-cat-open aria-label="افتح عرض ضحايا فيروس كورونا"><span data-l="ar">افتح</span><span data-l="en">Open</span></button>
-          <div class="sh-tile-c"><span data-l="ar">٣٦ شريحة</span><span data-l="en">36 slides</span></div>
-        </div>
-        <div class="sh-col" data-cat="cardiac" data-dir="cat-cardiac-cover.webp" data-total="20" data-map="ph">
-          <button type="button" class="sh-tile is-soon" disabled aria-label="افتح عرض الأزمة القلبية">
-                    <img src="cat-cardiac-cover.webp" alt="غلاف عرض الأزمة القلبية" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">الأزمة القلبية</span><span data-l="en">Cardiac arrest</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open is-soon" disabled aria-label="الأزمة القلبية — قريبًا"><span data-l="ar">قريبًا</span><span data-l="en">Coming soon</span></button>
-        </div>
-        <div class="sh-col" data-cat="ambulance" data-dir="cat-ambulance-cover.webp" data-total="9" data-map="ph">
-          <button type="button" class="sh-tile is-soon" disabled aria-label="افتح عرض حوادث الإسعاف">
-                    <img src="cat-ambulance-cover.webp" alt="غلاف عرض حوادث الإسعاف" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">حوادث الإسعاف</span><span data-l="en">Ambulance accidents</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open is-soon" disabled aria-label="حوادث الإسعاف — قريبًا"><span data-l="ar">قريبًا</span><span data-l="en">Coming soon</span></button>
-        </div>
-        <div class="sh-col" data-cat="elevator" data-dir="cat-elevator-cover.webp" data-total="1" data-map="ph">
-          <button type="button" class="sh-tile is-soon" disabled aria-label="افتح عرض أسانسير المستشفى">
-                    <img src="cat-elevator-cover.webp" alt="غلاف عرض أسانسير المستشفى" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">أسانسير المستشفى</span><span data-l="en">Hospital elevator</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open is-soon" disabled aria-label="أسانسير المستشفى — قريبًا"><span data-l="ar">قريبًا</span><span data-l="en">Coming soon</span></button>
-        </div>
-        <div class="sh-col" data-cat="cairo-fire" data-dir="cat-fire-cover.webp" data-total="1" data-map="ph">
-          <button type="button" class="sh-tile is-soon" disabled aria-label="افتح عرض حريق محطة مصر">
-                    <img src="cat-fire-cover.webp" alt="غلاف عرض حريق محطة مصر" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">حريق محطة مصر</span><span data-l="en">Cairo station fire</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open is-soon" disabled aria-label="حريق محطة مصر — قريبًا"><span data-l="ar">قريبًا</span><span data-l="en">Coming soon</span></button>
-        </div>
-        <div class="sh-col" data-cat="hematemesis" data-dir="cat-hematemesis-slide.webp" data-total="1" data-map="ph">
-          <button type="button" class="sh-tile" data-cat-open aria-label="افتح عرض قئ دموي">
-                    <img src="cat-hematemesis-cover.webp" alt="غلاف عرض قئ دموي" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">قئ دموي</span><span data-l="en">Hematemesis</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open" data-cat-open aria-label="افتح عرض قئ دموي"><span data-l="ar">افتح</span><span data-l="en">Open</span></button>
-          <div class="sh-tile-c"><span data-l="ar">شريحة واحدة</span><span data-l="en">1 slide</span></div>
-        </div>
-        <div class="sh-col" data-cat="gunshot" data-dir="cat-gunshot-slide.webp" data-total="1" data-map="ph">
-          <button type="button" class="sh-tile" data-cat-open aria-label="افتح عرض طلق ناري">
-                    <img src="cat-gunshot-cover.webp" alt="غلاف عرض طلق ناري" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">طلق ناري</span><span data-l="en">Gunshot</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open" data-cat-open aria-label="افتح عرض طلق ناري"><span data-l="ar">افتح</span><span data-l="en">Open</span></button>
-          <div class="sh-tile-c"><span data-l="ar">شريحة واحدة</span><span data-l="en">1 slide</span></div>
-        </div>
-        <div class="sh-col" data-cat="road-to-work" data-dir="cat-road-to-work-cover.webp" data-total="6" data-map="ph">
-          <button type="button" class="sh-tile is-soon" disabled aria-label="افتح عرض حادث سير أثناء الذهاب للعمل">
-                    <img src="cat-road-to-work-cover.webp" alt="غلاف عرض حادث سير أثناء الذهاب للعمل" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">حادث سير أثناء الذهاب للعمل</span><span data-l="en">Road accident on the way to work</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open is-soon" disabled aria-label="حادث سير أثناء الذهاب للعمل — قريبًا"><span data-l="ar">قريبًا</span><span data-l="en">Coming soon</span></button>
-        </div>
-        <div class="sh-col" data-cat="road-back" data-dir="cat-road-back-cover.webp" data-total="6" data-map="ph">
-          <button type="button" class="sh-tile is-soon" disabled aria-label="افتح عرض حادث سير أثناء العودة من العمل">
-                    <img src="cat-road-back-cover.webp" alt="غلاف عرض حادث سير أثناء العودة من العمل" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">حادث سير أثناء العودة من العمل</span><span data-l="en">Road accident on the way back</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open is-soon" disabled aria-label="حادث سير أثناء العودة من العمل — قريبًا"><span data-l="ar">قريبًا</span><span data-l="en">Coming soon</span></button>
-        </div>
-        <div class="sh-col" data-cat="road-during" data-dir="cat-road-during-cover.webp" data-total="14" data-map="ph">
-          <button type="button" class="sh-tile is-soon" disabled aria-label="افتح عرض حادث سير أثناء العمل">
-                    <img src="cat-road-during-cover.webp" alt="غلاف عرض حادث سير أثناء العمل" width="1280" height="897" loading="lazy" decoding="async">
-                    <span class="sh-tile-t"><span data-l="ar">حادث سير أثناء العمل</span><span data-l="en">Road accident during work</span></span>
-                  </button>
-          <button type="button" class="pres-open sh-open is-soon" disabled aria-label="حادث سير أثناء العمل — قريبًا"><span data-l="ar">قريبًا</span><span data-l="en">Coming soon</span></button>
-        </div>
-      </div>
-      <button type="button" class="pres-open sh-open-full" data-cat-open data-dir="shuhada/" data-total="36" data-map="zero"><span data-l="ar">افتح العرض كامل</span><span data-l="en">Open the full presentation</span></button>
-      </div>
-      </div>
-      <div class="pres-side">
-        <div class="pres-meta">
-          <span data-hub-meta="covid"><span data-l="ar">١١ فئة · تنقّل بالسحب أو بالأزرار</span><span data-l="en">11 categories · swipe or use the arrows</span></span>
-          <span data-hub-meta="terr" hidden><span data-l="ar">٩ شرائح — الغلاف، بوستر الشهداء السبعة، و٧ شهداء · تنقّل بالسحب أو بالأزرار</span><span data-l="en">9 slides — the cover, the seven-martyrs poster, and 7 martyrs · swipe or use the arrows</span></span>
+        <p class="sh-menu-sub"><span data-l="ar">اختر التصنيف لعرض الشهداء</span><span data-l="en">Choose a category to view the martyrs</span></p>
+        <div class="sh-menu-list">
+          <button type="button" class="sh-row" data-sh-go data-cat-open data-dir="shuhada/" data-total="36" data-map="zero">
+            <span class="sh-row-t"><span data-l="ar">تضحيات كورونا</span><span data-l="en">COVID-19 sacrifices</span></span>
+            <span class="sh-row-n">٣٥</span>
+            <span class="sh-row-a" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M14 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </button>
+          <button type="button" class="sh-row" data-sh-go data-cat-open data-dir="terr/" data-total="9" data-map="terr">
+            <span class="sh-row-t"><span data-l="ar">الحوادث الإرهابية</span><span data-l="en">Terrorist incidents</span></span>
+            <span class="sh-row-n">٧</span>
+            <span class="sh-row-a" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M14 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </button>
         </div>
       </div>
     </div>
-  </div>
-
   <div class="pres-viewer" id="presViewerSh" role="dialog" aria-modal="true" aria-hidden="true" aria-label="عارض العرض">
     <div class="pres-bar">
       <span class="pres-count"><b id="presIdxSh">1</b> / <span id="presTotalSh">2</span></span>
@@ -3175,6 +3100,11 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       stage=document.getElementById('presStageSh'), idxEl=document.getElementById('presIdxSh'),
       totEl=document.getElementById('presTotalSh');
   var i=1, CFG={ total:parseInt(sec.getAttribute('data-pres-total')||'1',10), map:'zero', dir:sec.getAttribute('data-pres-dir')||'shuhada/' };
+  var menu=document.getElementById('shMenu'), fromMenu=false;
+  function openMenu(){ if(!menu) return; menu.classList.add('is-open'); menu.setAttribute('aria-hidden','false');
+    document.documentElement.style.overflow='hidden'; }
+  function closeMenu(){ if(!menu) return; menu.classList.remove('is-open'); menu.setAttribute('aria-hidden','true');
+    if(!v.classList.contains('is-open')) document.documentElement.style.overflow=''; }
   function total(){ return CFG.total; }
   function pad(k){ return (k<10?'0':'')+k; }
   var AR='٠١٢٣٤٥٦٧٨٩';
@@ -3202,7 +3132,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     v.classList.add('is-open'); v.setAttribute('aria-hidden','false');
     document.documentElement.style.overflow='hidden'; show(n||1); }
   function close(){ v.classList.remove('is-open'); v.setAttribute('aria-hidden','true');
-    document.documentElement.style.overflow=''; }
+    if(fromMenu){ fromMenu=false; openMenu(); } else { document.documentElement.style.overflow=''; } }
   function tryOpen(link, ev){
     if(!v || !v.classList || !img || !stage){ return; }
     var ok=false;
@@ -3217,6 +3147,15 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     if(ok){ if(ev && ev.preventDefault){ ev.preventDefault(); } } else { try{ close(); }catch(e2){} }
   }
   [].slice.call(sec.querySelectorAll('[data-cat-open]')).forEach(function(b){ b.addEventListener('click', function(ev){ tryOpen(b, ev); }); });
+  var coverBtn=sec.querySelector('[data-sh-menu-open]');
+  if(coverBtn){ coverBtn.addEventListener('click', function(){ fromMenu=false; openMenu(); }); }
+  [].slice.call(sec.querySelectorAll('[data-sh-menu-close]')).forEach(function(b){ b.addEventListener('click', function(){ fromMenu=false; closeMenu(); }); });
+  [].slice.call(sec.querySelectorAll('[data-sh-go]')).forEach(function(b){ b.addEventListener('click', function(){ fromMenu=true; closeMenu(); }); });
+  if(menu){ menu.addEventListener('click', function(e){ if(e.target===menu){ fromMenu=false; closeMenu(); } }); }
+  document.addEventListener('keydown', function(e){
+    if(!menu || !menu.classList.contains('is-open')) return;
+    if(e.key==='Escape'){ fromMenu=false; closeMenu(); }
+  });
   [].slice.call(sec.querySelectorAll('[data-pres-close]')).forEach(function(b){ b.addEventListener('click', close); });
   [].slice.call(sec.querySelectorAll('[data-pres-prev]')).forEach(function(b){ b.addEventListener('click', function(){ show(i-1); }); });
   [].slice.call(sec.querySelectorAll('[data-pres-next]')).forEach(function(b){ b.addEventListener('click', function(){ show(i+1); }); });
@@ -6759,6 +6698,36 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 .sh-bigcover{ padding:0; border:0; background:#0d0f11; cursor:pointer; display:block; width:100%; position:relative; border-radius:12px; overflow:hidden; }
 .sh-hub-card .pres-side{ display:flex; flex-direction:column; gap:12px; }
 .sh-open-full{ margin-top:2px; }
+/* ---- غلاف واحد + قائمة تصنيفات (٢٦ ديسمبر ٢٠٢٦) ---- */
+.sh-hub-single{ display:grid; grid-template-columns:1fr; gap:0; max-width:840px; margin:0 auto; }
+.sh-hub-single .sh-total{ margin:12px 0 0; }
+.sh-menu-badge{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:74px; height:74px; border-radius:50%;
+ background:rgba(201,162,39,.94); display:flex; align-items:center; justify-content:center; color:#141005;
+ box-shadow:0 10px 26px rgba(0,0,0,.4); transition:transform .18s ease; }
+.sh-bigcover:hover .sh-menu-badge,.sh-bigcover:focus-visible .sh-menu-badge{ transform:translate(-50%,-50%) scale(1.07); }
+@media (max-width:640px){ .sh-menu-badge{ width:62px; height:62px; } }
+.sh-menu{ position:fixed; inset:0; z-index:12000; display:none; align-items:center; justify-content:center; padding:16px;
+ background:rgba(6,7,8,.84); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+.sh-menu.is-open{ display:flex; }
+.sh-menu-card{ width:100%; max-width:560px; max-height:calc(100vh - 32px); overflow:auto; background:#0f1113;
+ border:1px solid rgba(201,162,39,.55); border-radius:16px; padding:18px 16px 16px; box-shadow:0 30px 80px -30px #000; }
+.sh-menu-head{ display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+.sh-menu-t{ font-family:'El Messiri',serif; font-weight:700; font-size:17px; color:#F3D98B; line-height:1.65; }
+.sh-menu-x{ flex:none; width:36px; height:36px; border-radius:50%; border:1px solid rgba(201,162,39,.55);
+ background:transparent; color:#F3D98B; font-size:16px; cursor:pointer; line-height:1; }
+.sh-menu-x:hover{ background:rgba(201,162,39,.14); }
+.sh-menu-sub{ margin:8px 0 14px; font-family:'Cairo',sans-serif; font-size:12.5px; color:#B9A87C; }
+.sh-menu-list{ display:flex; flex-direction:column; gap:10px; }
+.sh-row{ display:flex; align-items:center; gap:12px; width:100%; min-height:64px; padding:12px 16px; border-radius:12px;
+ background:linear-gradient(180deg,#171a1d,#101214); border:1px solid rgba(201,162,39,.35); color:#F5EFE0;
+ font-family:'Cairo',sans-serif; font-weight:800; font-size:16px; cursor:pointer; text-align:right; }
+.sh-row:hover,.sh-row:focus-visible{ border-color:#C9A227; background:linear-gradient(180deg,#1d2124,#131518); }
+.sh-row-t{ flex:1; line-height:1.6; }
+.sh-row-n{ font-family:'Cairo',sans-serif; font-weight:800; font-size:14.5px; color:#0f1113; background:#C9A227;
+ border-radius:999px; padding:3px 12px; min-width:46px; text-align:center; }
+.sh-row-a{ display:inline-flex; color:#C9A227; }
+@media (max-width:640px){ .sh-menu{ padding:10px; } .sh-menu-card{ padding:16px 12px 14px; }
+ .sh-row{ min-height:68px; font-size:15.5px; } .sh-menu-t{ font-size:15.5px; } }
 @media (min-width:821px){ .sh-hub-card .pres-side{ display:flex; flex-direction:column; gap:12px; } }
 @media (min-width:821px){ .sh-hub-card .pres-meta{ margin:0; } }
 .sh-col{ display:flex; flex-direction:column; gap:10px; }
