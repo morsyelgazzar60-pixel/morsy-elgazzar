@@ -2250,6 +2250,35 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
     .tl-strip figure:nth-child(5) .tl-ph{aspect-ratio:16/9;}
   }
 </style>
+<style>
+/* ===== زرار «شارك الصفحة»: هيدر + فوتر + نافذة الشير ===== */
+.pg-share-btn{
+  display:inline-flex; align-items:center; gap:8px;
+  font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px; letter-spacing:.2px;
+  color:var(--sk-gold-lt); background:transparent;
+  border:1px solid rgba(201,162,39,.55); border-radius:999px;
+  padding:7px 14px; cursor:pointer; white-space:nowrap;
+  transition:background .2s, color .2s, border-color .2s;
+}
+.pg-share-btn:hover,.pg-share-btn:focus-visible{background:var(--sk-gold); color:#100B04; border-color:var(--sk-gold); outline:none;}
+.pg-share-btn:active{transform:translateY(1px);}
+.pg-share-btn svg{width:15px; height:15px; flex:0 0 auto;}
+.pg-share-btn--foot{display:flex; margin:14px auto 0;}
+.pg-copy-btn{
+  display:block; width:100%; margin:8px 0 0; padding:11px; border-radius:10px; cursor:pointer;
+  font-family:'Cairo',sans-serif; font-weight:700; font-size:14px;
+  color:var(--sk-gold-lt); background:#222834; border:1px solid rgba(201,162,39,.55);
+}
+.pg-copy-btn:hover{background:#2a3140;}
+.pg-share-btn--nav{padding:5px 9px;}
+.pg-share-btn--nav span{display:none;}
+@media (max-width:720px){
+  .nav-inner{padding:12px 18px;}
+  .pg-share-btn{padding:7px 12px; font-size:12px;}
+  .pg-share-btn--nav{padding:7px 11px;}
+  .pg-share-btn--nav span{display:inline;}
+}
+</style>
 </head>
 <body>
 
@@ -2269,6 +2298,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       <li><a href="lectures.html">المحاضرات</a></li>
       <li><a href="#contact">تواصل</a></li>
     </ul>
+    <button class="pg-share-btn pg-share-btn--nav" type="button" data-pg-share aria-label="شارك الصفحة" title="شارك الصفحة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شارك</span></button>
   </div>
 </header>
 
@@ -4990,7 +5020,19 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 
 <footer>
   <span class="thuluth-name" style="font-size:15px;">مرسي الجزار</span> © 2026 — خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية
+  <button class="pg-share-btn pg-share-btn--foot" type="button" data-pg-share aria-label="شارك الصفحة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شارك الصفحة</span></button>
 </footer>
+
+<div class="sh-share-pop" id="pgSharePop" aria-hidden="true">
+  <div class="sh-share-card" role="dialog" aria-label="شارك الصفحة">
+    <h4>شارك الصفحة</h4>
+    <a class="wa" data-pg-net="wa" href="#" target="_blank" rel="noopener">واتساب</a>
+    <a class="fb" data-pg-net="fb" href="#" target="_blank" rel="noopener">فيسبوك</a>
+    <a class="tw" data-pg-net="tw" href="#" target="_blank" rel="noopener">إكس (تويتر)</a>
+    <button type="button" class="pg-copy-btn" data-pg-copy>نسخ اللينك</button>
+    <button type="button" class="sh-share-x" data-pg-close>إلغاء</button>
+  </div>
+</div>
 
 <script>
   // scroll reveal
@@ -7022,5 +7064,41 @@ a.sh-row{ text-decoration:none; }
   .qcover-deg{font-size:12.5px !important;}
 }
 </style>
+<script>
+/* ===== زرار «شارك الصفحة»: Web Share على الموبايل، وإلا نافذة الشير ===== */
+(function(){
+  var POP=document.getElementById('pgSharePop');
+  if(!POP) return;
+  var TITLE='مرسي الجزار — خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية';
+  var PAGE='https://morsyelgazzar60-pixel.github.io/morsy-elgazzar/';
+  function build(){
+    var t=encodeURIComponent(TITLE), u=encodeURIComponent(PAGE);
+    var wa=POP.querySelector('[data-pg-net="wa"]'), fb=POP.querySelector('[data-pg-net="fb"]'), tw=POP.querySelector('[data-pg-net="tw"]');
+    if(wa) wa.href='https://wa.me/?text='+t+'%20'+u;
+    if(fb) fb.href='https://www.facebook.com/sharer/sharer.php?u='+u;
+    if(tw) tw.href='https://twitter.com/intent/tweet?text='+t+'&url='+u;
+  }
+  function open(){ build(); POP.classList.add('is-open'); POP.setAttribute('aria-hidden','false'); }
+  function close(){ POP.classList.remove('is-open'); POP.setAttribute('aria-hidden','true'); }
+  function copy(){
+    var btn=POP.querySelector('[data-pg-copy]');
+    var done=function(){ if(!btn) return; var o=btn.textContent; btn.textContent='✓ اتنسخ اللينك'; setTimeout(function(){btn.textContent=o;},2200); };
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(PAGE).then(done,done); }
+    else { var i=document.createElement('input'); i.value=PAGE; document.body.appendChild(i); i.select();
+      try{ document.execCommand('copy'); }catch(e){} document.body.removeChild(i); done(); }
+  }
+  [].slice.call(document.querySelectorAll('[data-pg-share]')).forEach(function(b){
+    b.addEventListener('click',function(){
+      var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+      if(mob&&navigator.share){ navigator.share({title:TITLE,text:TITLE,url:PAGE}).catch(function(){}); return; }
+      open();
+    });
+  });
+  POP.addEventListener('click',function(e){ if(e.target===POP) close(); });
+  var c=POP.querySelector('[data-pg-copy]'); if(c) c.addEventListener('click',copy);
+  var x=POP.querySelector('[data-pg-close]'); if(x) x.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
 </body>
 </html>
