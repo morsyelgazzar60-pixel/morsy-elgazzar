@@ -1628,9 +1628,9 @@
   .quote-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
   @media (min-width:981px){
     #quoteGrid{grid-template-columns:repeat(6,1fr);}
-    #quoteGrid>.qcard{grid-column:span 2;}
-    #quoteGrid>.qcard:nth-child(7){grid-column:2/span 2;}
-    #quoteGrid>.qcard:nth-child(8){grid-column:4/span 2;}
+    #quoteGrid>.qcell{grid-column:span 2;}
+    #quoteGrid>.qcell:nth-child(7){grid-column:2/span 2;}
+    #quoteGrid>.qcell:nth-child(8){grid-column:4/span 2;}
   }
   .qcard{display:block; width:100%; padding:0; border:0; background:#fff; border-radius:14px; overflow:hidden;
     cursor:pointer; font-family:inherit; line-height:0;
@@ -2272,6 +2272,13 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 .pg-copy-btn:hover{background:#2a3140;}
 .pg-share-btn--nav{padding:5px 9px;}
 .pg-share-btn--nav span{display:none;}
+/* صف الشير تحت كروت «من كلماته» */
+.qcell{display:block; min-width:0;}
+.qshare{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px;}
+.qshare .pg-share-btn{padding:6px 13px; font-size:12px;
+  color:#8A6A2A; border-color:rgba(138,106,42,.45); background:#FFFDF6;}
+.qshare .pg-share-btn:hover,.qshare .pg-share-btn:focus-visible{background:#C9A227; color:#FFFDF6; border-color:#C9A227;}
+.qshare .pg-share-btn svg{width:14px; height:14px;}
 @media (max-width:720px){
   .nav-inner{padding:12px 18px;}
   .pg-share-btn{padding:7px 12px; font-size:12px;}
@@ -2368,33 +2375,81 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   </div>
 </div>
 <div class="wrap qfirst-sec">
-<div class="quotes-block">
+<div class="quotes-block" id="quotes">
         <h4>من كلماته</h4>
         <div class="quote-grid" id="quoteGrid">
+          <div class="qcell">
           <button class="qcard" type="button" data-cap="لماذا يجب عليّ أن أتأقلم، وأنا يمكنني أن أتميّز!">
             <img src="quotes/quote-1.jpg" alt="لماذا يجب عليّ أن أتأقلم، وأنا يمكنني أن أتميّز!" width="1080" height="1350" loading="lazy" decoding="async">
           </button>
+          <div class="qshare">
+            <button class="pg-share-btn" type="button" data-qshare data-cap="لماذا يجب عليّ أن أتأقلم، وأنا يمكنني أن أتميّز!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شير</span></button>
+            <button class="pg-share-btn" type="button" data-qcopy data-cap="لماذا يجب عليّ أن أتأقلم، وأنا يمكنني أن أتميّز!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg><span>نسخ اللينك</span></button>
+          </div>
+        </div>
+          <div class="qcell">
           <button class="qcard" type="button" data-cap="أحذر أن تكون أهدافك مجرد أمنيات !!">
             <img src="quotes/quote-2.jpg" alt="أحذر أن تكون أهدافك مجرد أمنيات !!" width="1080" height="1350" loading="lazy" decoding="async">
           </button>
+          <div class="qshare">
+            <button class="pg-share-btn" type="button" data-qshare data-cap="أحذر أن تكون أهدافك مجرد أمنيات !!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شير</span></button>
+            <button class="pg-share-btn" type="button" data-qcopy data-cap="أحذر أن تكون أهدافك مجرد أمنيات !!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg><span>نسخ اللينك</span></button>
+          </div>
+        </div>
+          <div class="qcell">
           <button class="qcard" type="button" data-cap="شكوى العميل هي فرصتك الأخيرة لتوضيح أقصى درجات الخبرة المتخصصة في عملك والمتاحة لدى المؤسسة.">
             <img src="quotes/quote-3.jpg" alt="شكوى العميل هي فرصتك الأخيرة لتوضيح أقصى درجات الخبرة المتخصصة في عملك والمتاحة لدى المؤسسة." width="1080" height="1350" loading="lazy" decoding="async">
           </button>
+          <div class="qshare">
+            <button class="pg-share-btn" type="button" data-qshare data-cap="شكوى العميل هي فرصتك الأخيرة لتوضيح أقصى درجات الخبرة المتخصصة في عملك والمتاحة لدى المؤسسة."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شير</span></button>
+            <button class="pg-share-btn" type="button" data-qcopy data-cap="شكوى العميل هي فرصتك الأخيرة لتوضيح أقصى درجات الخبرة المتخصصة في عملك والمتاحة لدى المؤسسة."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg><span>نسخ اللينك</span></button>
+          </div>
+        </div>
+          <div class="qcell">
           <button class="qcard" type="button" data-cap="كافِ الشاكين ولا تعتبرهم مشاكسين، بل هم مشاركون، واجعل الشكوى فرصة للاقتراب منهم ومحو المرارة التي يشعرون بها تجاهك.">
             <img src="quotes/quote-4.jpg" alt="كافِ الشاكين ولا تعتبرهم مشاكسين، بل هم مشاركون، واجعل الشكوى فرصة للاقتراب منهم ومحو المرارة التي يشعرون بها تجاهك." width="1080" height="1350" loading="lazy" decoding="async">
           </button>
+          <div class="qshare">
+            <button class="pg-share-btn" type="button" data-qshare data-cap="كافِ الشاكين ولا تعتبرهم مشاكسين، بل هم مشاركون، واجعل الشكوى فرصة للاقتراب منهم ومحو المرارة التي يشعرون بها تجاهك."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شير</span></button>
+            <button class="pg-share-btn" type="button" data-qcopy data-cap="كافِ الشاكين ولا تعتبرهم مشاكسين، بل هم مشاركون، واجعل الشكوى فرصة للاقتراب منهم ومحو المرارة التي يشعرون بها تجاهك."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg><span>نسخ اللينك</span></button>
+          </div>
+        </div>
+          <div class="qcell">
           <button class="qcard" type="button" data-cap="الناس ثلاثة أنواع: في ناس تتصنع الحدث، وفي ناس تتأثر بالحدث، وفي ناس تسأل: ما الذي حدث؟">
             <img src="quotes/quote-5.jpg" alt="الناس ثلاثة أنواع: في ناس تتصنع الحدث، وفي ناس تتأثر بالحدث، وفي ناس تسأل: ما الذي حدث؟" width="1080" height="1350" loading="lazy" decoding="async">
           </button>
+          <div class="qshare">
+            <button class="pg-share-btn" type="button" data-qshare data-cap="الناس ثلاثة أنواع: في ناس تتصنع الحدث، وفي ناس تتأثر بالحدث، وفي ناس تسأل: ما الذي حدث؟"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شير</span></button>
+            <button class="pg-share-btn" type="button" data-qcopy data-cap="الناس ثلاثة أنواع: في ناس تتصنع الحدث، وفي ناس تتأثر بالحدث، وفي ناس تسأل: ما الذي حدث؟"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg><span>نسخ اللينك</span></button>
+          </div>
+        </div>
+          <div class="qcell">
           <button class="qcard" type="button" data-cap="لو لقيت شخص بيصالحك.. حتى لو أنت اللي غلطان، الشخص ده ولا أهبل ولا مدلوق، ده أنت غالي أوي عنده، لدرجة إنه بيجي على كرامته عشانك! بس لو حصل منك ما لا يتوقعه، هيخليك طول حياتك بالنسبة له هوااا.. مش موجووود أصلاً">
             <img src="quotes/quote-6.jpg" alt="لو لقيت شخص بيصالحك.. حتى لو أنت اللي غلطان، الشخص ده ولا أهبل ولا مدلوق، ده أنت غالي أوي عنده، لدرجة إنه بيجي على كرامته عشانك! بس لو حصل منك ما لا يتوقعه، هيخليك طول حياتك بالنسبة له هوااا.. مش موجووود أصلاً" width="1080" height="1350" loading="lazy" decoding="async">
           </button>
+          <div class="qshare">
+            <button class="pg-share-btn" type="button" data-qshare data-cap="لو لقيت شخص بيصالحك.. حتى لو أنت اللي غلطان، الشخص ده ولا أهبل ولا مدلوق، ده أنت غالي أوي عنده، لدرجة إنه بيجي على كرامته عشانك! بس لو حصل منك ما لا يتوقعه، هيخليك طول حياتك بالنسبة له هوااا.. مش موجووود أصلاً"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شير</span></button>
+            <button class="pg-share-btn" type="button" data-qcopy data-cap="لو لقيت شخص بيصالحك.. حتى لو أنت اللي غلطان، الشخص ده ولا أهبل ولا مدلوق، ده أنت غالي أوي عنده، لدرجة إنه بيجي على كرامته عشانك! بس لو حصل منك ما لا يتوقعه، هيخليك طول حياتك بالنسبة له هوااا.. مش موجووود أصلاً"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg><span>نسخ اللينك</span></button>
+          </div>
+        </div>
+          <div class="qcell">
           <button class="qcard" type="button" data-cap="أول خطوة في خدمة الناس إنك تسمعهم">
             <img src="quotes/quote-7.jpg" alt="أول خطوة في خدمة الناس إنك تسمعهم" width="1080" height="1350" loading="lazy" decoding="async">
           </button>
+          <div class="qshare">
+            <button class="pg-share-btn" type="button" data-qshare data-cap="أول خطوة في خدمة الناس إنك تسمعهم"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شير</span></button>
+            <button class="pg-share-btn" type="button" data-qcopy data-cap="أول خطوة في خدمة الناس إنك تسمعهم"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg><span>نسخ اللينك</span></button>
+          </div>
+        </div>
+          <div class="qcell">
           <button class="qcard" type="button" data-cap="الإسعافات الأولية النفسية لموظفي خدمة العملاء — كل محاضرات خدمة العملاء بتناقش طبيعة العملاء، أنواع العملاء وأقابلهم إزاي وأتعامل مع أنماط العملاء إزاي !! — طب وأنا كموظف خدمة عملاء .. تعبت من كتر الطبطبة علي العملاء !! — أنا مضغوط كفاية بقة .. هل من حل !!">
             <img src="quotes/quote-9.jpg" alt="الإسعافات الأولية النفسية لموظفي خدمة العملاء — كل محاضرات خدمة العملاء بتناقش طبيعة العملاء، أنواع العملاء وأقابلهم إزاي وأتعامل مع أنماط العملاء إزاي !! — طب وأنا كموظف خدمة عملاء .. تعبت من كتر الطبطبة علي العملاء !! — أنا مضغوط كفاية بقة .. هل من حل !!" width="1440" height="1800" loading="lazy" decoding="async">
           </button>
+          <div class="qshare">
+            <button class="pg-share-btn" type="button" data-qshare data-cap="الإسعافات الأولية النفسية لموظفي خدمة العملاء — كل محاضرات خدمة العملاء بتناقش طبيعة العملاء، أنواع العملاء وأقابلهم إزاي وأتعامل مع أنماط العملاء إزاي !! — طب وأنا كموظف خدمة عملاء .. تعبت من كتر الطبطبة علي العملاء !! — أنا مضغوط كفاية بقة .. هل من حل !!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>شير</span></button>
+            <button class="pg-share-btn" type="button" data-qcopy data-cap="الإسعافات الأولية النفسية لموظفي خدمة العملاء — كل محاضرات خدمة العملاء بتناقش طبيعة العملاء، أنواع العملاء وأقابلهم إزاي وأتعامل مع أنماط العملاء إزاي !! — طب وأنا كموظف خدمة عملاء .. تعبت من كتر الطبطبة علي العملاء !! — أنا مضغوط كفاية بقة .. هل من حل !!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg><span>نسخ اللينك</span></button>
+          </div>
+        </div>
         </div>
       </div>
 </div>
@@ -7065,39 +7120,48 @@ a.sh-row{ text-decoration:none; }
 }
 </style>
 <script>
-/* ===== زرار «شارك الصفحة»: Web Share على الموبايل، وإلا نافذة الشير ===== */
+/* ===== مشاركة: زرار «شارك الصفحة» (هيدر + فوتر) وشير كروت «من كلماته» ===== */
 (function(){
   var POP=document.getElementById('pgSharePop');
   if(!POP) return;
   var TITLE='مرسي الجزار — خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية';
   var PAGE='https://morsyelgazzar60-pixel.github.io/morsy-elgazzar/';
-  function build(){
-    var t=encodeURIComponent(TITLE), u=encodeURIComponent(PAGE);
+  var QURL=PAGE+'#quotes';
+  var curUrl=PAGE;
+  var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+  function build(title,url){
+    var t=encodeURIComponent(title), u=encodeURIComponent(url);
     var wa=POP.querySelector('[data-pg-net="wa"]'), fb=POP.querySelector('[data-pg-net="fb"]'), tw=POP.querySelector('[data-pg-net="tw"]');
     if(wa) wa.href='https://wa.me/?text='+t+'%20'+u;
     if(fb) fb.href='https://www.facebook.com/sharer/sharer.php?u='+u;
     if(tw) tw.href='https://twitter.com/intent/tweet?text='+t+'&url='+u;
   }
-  function open(){ build(); POP.classList.add('is-open'); POP.setAttribute('aria-hidden','false'); }
-  function close(){ POP.classList.remove('is-open'); POP.setAttribute('aria-hidden','true'); }
-  function copy(){
-    var btn=POP.querySelector('[data-pg-copy]');
-    var done=function(){ if(!btn) return; var o=btn.textContent; btn.textContent='✓ اتنسخ اللينك'; setTimeout(function(){btn.textContent=o;},2200); };
-    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(PAGE).then(done,done); }
-    else { var i=document.createElement('input'); i.value=PAGE; document.body.appendChild(i); i.select();
+  function show(title,url){ curUrl=url; build(title,url); POP.classList.add('is-open'); POP.setAttribute('aria-hidden','false'); }
+  function hide(){ POP.classList.remove('is-open'); POP.setAttribute('aria-hidden','true'); }
+  function copyTo(text,btn){
+    var lbl=btn?(btn.querySelector('span')||btn):null, orig=lbl?lbl.textContent:'';
+    var done=function(){ if(!lbl) return; lbl.textContent='✓ اتنسخ اللينك'; setTimeout(function(){ lbl.textContent=orig; },2200); };
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done,done); }
+    else { var i=document.createElement('input'); i.value=text; document.body.appendChild(i); i.select();
       try{ document.execCommand('copy'); }catch(e){} document.body.removeChild(i); done(); }
   }
+  function share(title,url){
+    if(mob&&navigator.share){ navigator.share({title:title,text:title,url:url}).catch(function(){}); return; }
+    show(title,url);
+  }
   [].slice.call(document.querySelectorAll('[data-pg-share]')).forEach(function(b){
-    b.addEventListener('click',function(){
-      var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
-      if(mob&&navigator.share){ navigator.share({title:TITLE,text:TITLE,url:PAGE}).catch(function(){}); return; }
-      open();
-    });
+    b.addEventListener('click',function(){ share(TITLE,PAGE); });
   });
-  POP.addEventListener('click',function(e){ if(e.target===POP) close(); });
-  var c=POP.querySelector('[data-pg-copy]'); if(c) c.addEventListener('click',copy);
-  var x=POP.querySelector('[data-pg-close]'); if(x) x.addEventListener('click',close);
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  [].slice.call(document.querySelectorAll('[data-qshare]')).forEach(function(b){
+    b.addEventListener('click',function(){ share(b.getAttribute('data-cap')||TITLE,QURL); });
+  });
+  [].slice.call(document.querySelectorAll('[data-qcopy]')).forEach(function(b){
+    b.addEventListener('click',function(){ copyTo(QURL,b); });
+  });
+  POP.addEventListener('click',function(e){ if(e.target===POP) hide(); });
+  var c=POP.querySelector('[data-pg-copy]'); if(c) c.addEventListener('click',function(){ copyTo(curUrl,c); });
+  var x=POP.querySelector('[data-pg-close]'); if(x) x.addEventListener('click',hide);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') hide(); });
 })();
 </script>
 </body>
