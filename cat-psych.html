@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدعم النفسي | مرسي الجزار</title>
+<meta name="description" content="دورات ومحاضرات الدعم النفسي للعاملين بهيئة الإسعاف المصرية — شمال سيناء، وشرم الشيخ، والواحات البحرية.">
+<meta name="theme-color" content="#0F2939">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0F2939;--navy-deep:#0A1E29;--paper:#F5F1E8;--paper-warm:#ECE5D6;--gold:#B98B3E;--gold-lt:#D6B25E;--ink:#1B2A2F;--muted:#66757A;--line:#D8CFBB;--cream:#F3E7CE;}
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;font-family:'Tajawal',sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;}
+  a{color:inherit;}
+  .site-head{background:var(--navy);color:var(--paper);padding:13px 20px;}
+  .site-head .inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+  .site-head .brand{font-family:'Cairo',sans-serif;font-weight:700;font-size:15px;letter-spacing:.3px;}
+  .site-head a.back{text-decoration:none;font-size:14.5px;color:var(--paper-warm);border-bottom:1px solid transparent;}
+  .site-head a.back:hover{border-color:var(--gold);}
+  .frame{max-width:1180px;margin:22px auto 40px;padding:26px 22px 30px;border:1px solid var(--gold);border-radius:4px;position:relative;background:var(--paper);}
+  .frame::before{content:"";position:absolute;inset:7px;border:1px solid rgba(185,139,62,.45);border-radius:2px;pointer-events:none;}
+  .head{padding:14px 8px 6px;}
+  .kick{font-family:'Cairo',sans-serif;font-weight:800;font-size:11.5px;letter-spacing:2.5px;color:var(--gold);margin:0 0 10px;}
+  h1{font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(24px,3.7vw,38px);line-height:1.45;margin:0;color:var(--navy);letter-spacing:0;}
+  .hr{width:300px;max-width:70%;height:2px;background:var(--gold);margin:14px 0 16px;margin-inline-start:0;margin-inline-end:auto;}
+  .lead{margin:0;font-size:15.5px;color:var(--muted);max-width:760px;}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+  .chip{font-family:'Cairo',sans-serif;font-weight:700;font-size:12.5px;color:var(--navy);border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 14px;}
+  .chip.gold{background:var(--gold);border-color:var(--gold);color:#fff;}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:26px;}
+  .grid.g3{grid-template-columns:repeat(3,1fr);max-width:900px;justify-content:center;}
+  .grid.g2{grid-template-columns:repeat(2,1fr);max-width:660px;justify-content:center;}
+  .grid.g1{grid-template-columns:minmax(0,320px);justify-content:center;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 44px -38px rgba(15,41,57,.75);transition:transform .18s ease,box-shadow .18s ease;}
+  .card:hover{transform:translateY(-3px);box-shadow:0 26px 48px -34px rgba(15,41,57,.6);}
+  .card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 22%;background:var(--paper-warm);}
+  .card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:5px;flex:1;}
+  .card .t{font-family:'Cairo',sans-serif;font-weight:700;font-size:15.5px;color:var(--navy);line-height:1.5;}
+  .card .s{font-size:12.5px;color:var(--muted);line-height:1.65;}
+  .card .btn{margin-top:auto;display:block;text-align:center;text-decoration:none;background:var(--navy);color:var(--cream);font-family:'Cairo',sans-serif;font-weight:800;font-size:14px;border-radius:999px;padding:9px 10px;}
+  .card .btn:hover{background:var(--navy-deep);}
+  .card .btn.off{background:transparent;color:var(--muted);border:1px dashed var(--line);font-weight:700;font-size:12.5px;}
+  .pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:34px;padding-top:16px;border-top:1px solid var(--line);flex-wrap:wrap;}
+  .pager a{text-decoration:none;font-family:'Cairo',sans-serif;font-weight:700;font-size:13.5px;color:var(--gold);}
+  .pager a:hover{color:var(--navy);}
+  .pager .mid{font-size:12.5px;color:var(--muted);}
+  .foot{max-width:900px;margin:0 auto 40px;padding:0 20px;text-align:center;color:var(--muted);font-size:13px;}
+  .foot .credit{font-family:'Cairo',sans-serif;font-weight:700;color:var(--navy);font-size:13.5px;}
+  @media (max-width:980px){.grid{grid-template-columns:repeat(3,1fr);}.grid.g2{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:680px){.grid,.grid.g3,.grid.g2{grid-template-columns:repeat(2,1fr);gap:12px;}.frame{margin:14px 10px 30px;padding:18px 12px 22px;}.card .t{font-size:14px;}}
+</style>
+</head>
+<body>
+<div class="site-head"><div class="inner">
+  <span class="brand">مرسي الجزار</span>
+  <a class="back" href="lectures.html">&rarr; كل التصنيفات</a>
+</div></div>
+<div class="frame">
+  <div class="head">
+    <p class="kick">تصنيف</p>
+    <h1>الدعم النفسي</h1>
+    <div class="hr"></div>
+    <p class="lead">دورات ومحاضرات الدعم النفسي للعاملين بهيئة الإسعاف المصرية — شمال سيناء، وشرم الشيخ، والواحات البحرية.</p>
+    <div class="chips"><span class="chip gold">٣ محاضرات</span><span class="chip">٦٩ صورة</span></div>
+  </div>
+  <div class="grid g3">
+    <article class="card">
+      <img src="w05.webp" alt="محاضرات الدعم النفسي شمال سيناء" loading="lazy">
+      <div class="body">
+        <div class="t">محاضرات الدعم النفسي شمال سيناء</div>
+        <div class="s">أبريل ٢٠١٧</div>
+        <a class="btn" href="mahadarat-sinai-2017.html">افتح المحاضرة</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="sharm-08.webp" alt="دورات الدعم النفسي شرم الشيخ" loading="lazy">
+      <div class="body">
+        <div class="t">دورات الدعم النفسي شرم الشيخ</div>
+        <div class="s">أبريل ٢٠١٧ — المركز الإقليمي</div>
+        <a class="btn" href="dawrat-sharm-2017.html">افتح المحاضرة</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="wahat-w01.webp" alt="تدريب الدعم النفسي — الواحات" loading="lazy">
+      <div class="body">
+        <div class="t">تدريب الدعم النفسي — الواحات</div>
+        <div class="s">أبريل ٢٠١٨ — فرع إسعاف ٦ أكتوبر</div>
+        <a class="btn" href="tadrib-wahat-2018.html">افتح المحاضرة</a>
+      </div>
+    </article>
+  </div>
+  <div class="pager"><a href="cat-taswiq.html">التسويق والمبيعات &rsaquo;</a><span class="mid">2 من 5</span><a href="cat-youth.html">&lsaquo; تأهيل الشباب لسوق العمل</a></div>
+</div>
+<div class="foot">
+  <p class="credit">إعداد مرسي الجزار — خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية</p>
+  <p><a href="index.html" style="color:#B98B3E">العودة للصفحة الرئيسية</a></p>
+</div>
+</body>
+</html>
