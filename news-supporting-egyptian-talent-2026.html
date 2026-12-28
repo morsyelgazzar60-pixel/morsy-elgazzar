@@ -273,17 +273,56 @@
   .cvx-glow{background:
       linear-gradient(180deg,rgba(7,11,21,.96) 0%,rgba(7,11,21,.66) 11%,rgba(7,11,21,.20) 26%,rgba(7,11,21,0) 46%,rgba(7,11,21,.14) 74%,rgba(7,11,21,.80) 100%),
       linear-gradient(100deg,rgba(8,13,25,.34) 0%,rgba(8,13,25,.06) 30%,rgba(9,15,28,.55) 58%,rgba(9,15,28,.92) 78%,#080D1A 100%);}
-  .wrap{padding:clamp(40px,5vw,64px) 18px 60px;}
+
+  /* ===== علم مصر: شريط كبير بالعرض تحت الغلاف ===== */
+  .flag-band{position:relative; display:block; width:100%; height:clamp(96px,11.5vw,150px); margin:0; padding:0;
+    overflow:hidden; background:#0A1020; border-top:1px solid rgba(201,162,39,.55);
+    border-bottom:1px solid rgba(201,162,39,.55);
+    box-shadow:0 18px 40px -26px rgba(0,0,0,.95);}
+  .flag-band span{display:block; height:33.3333%;}
+  .flag-band span + span{border-top:1px solid rgba(201,162,39,.45);}
+  .flag-band .fb-red{background:linear-gradient(180deg,#E11930 0%,#CE1126 55%,#A80D1F 100%);}
+  .flag-band .fb-white{background:linear-gradient(180deg,#FFFFFF 0%,#F6F2E6 60%,#E6E0CF 100%);}
+  .flag-band .fb-black{background:linear-gradient(180deg,#222B3D 0%,#0B1018 45%,#05070D 100%);}
+  .flag-band::after{content:""; position:absolute; inset:0; pointer-events:none;
+    background:
+      linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 26%,rgba(255,255,255,0) 74%,rgba(255,255,255,.08) 100%),
+      linear-gradient(180deg,rgba(6,10,20,.42) 0%,rgba(6,10,20,0) 26%,rgba(6,10,20,0) 74%,rgba(6,10,20,.40) 100%),
+      linear-gradient(90deg,rgba(6,10,20,.55) 0%,rgba(6,10,20,0) 10%,rgba(6,10,20,0) 90%,rgba(6,10,20,.55) 100%);}
+
+  .wrap{position:relative; padding:clamp(40px,5vw,64px) 18px 60px;}
+  .wrap > *{position:relative; z-index:1;}
+
   .stmt-a{margin-bottom:0;}
   .trule{display:block; width:100%; max-width:640px; height:1px; margin:30px auto 34px;
     background:linear-gradient(270deg,rgba(201,162,39,0),#C9A227 25%,#EBD79A 50%,#C9A227 75%,rgba(201,162,39,0));}
   .stmt{max-width:720px; margin:0 auto 34px; text-align:center;}
   .stmt p{font-family:'Cairo',sans-serif; font-weight:700; font-size:clamp(17px,2.1vw,23px);
     line-height:2.15; color:#F3EEE2; margin:0;}
+
+  .sec{max-width:760px; margin:52px auto 0; padding-top:34px; text-align:center;
+    border-top:1px solid rgba(201,162,39,.30);}
+  .sec-h{display:block; text-align:center; font-family:'Cairo',sans-serif; font-weight:900; font-size:clamp(15px,1.6vw,18px); letter-spacing:2.6px;
+    color:#E8CE8C; margin:0 0 18px;}
+  .sec p{font-family:'Cairo',sans-serif; font-weight:600; font-size:clamp(15.5px,1.75vw,19px);
+    line-height:2.15; color:#EDE7D9; margin:0 0 16px;}
+  .qm{max-width:660px; margin:6px auto 14px; padding:22px 24px; position:relative;
+    font-family:'Cairo',sans-serif; font-weight:700; font-size:clamp(15.5px,1.8vw,20px); line-height:2.1;
+    color:#FBF6E9; text-align:center; border:1px solid rgba(201,162,39,.34); border-radius:16px;
+    background:linear-gradient(180deg,rgba(16,28,44,.85),rgba(10,18,30,.85));}
+  .qm::before{content:"”"; position:absolute; top:-18px; right:20px; opacity:.5; font-family:'Aref Ruqaa',serif;
+    font-size:52px; line-height:1; color:rgba(201,162,39,.55);}
+  .qm-by{font-family:'Cairo',sans-serif; font-weight:600; font-size:12px; line-height:1.9; color:#A9A393;
+    margin:0; text-align:center;}
+  .src{max-width:760px; margin:40px auto 0; font-family:'Cairo',sans-serif; font-weight:500;
+    font-size:12px; line-height:2; color:#9A9484; text-align:center;}
+  .src a{color:#C9A227; text-decoration:none;}
   @media (max-width:760px){
     .cvx-name{font-size:clamp(26px,7.6vw,40px); max-width:none;}
     .cvx-head{font-size:clamp(15px,4.2vw,19px);}
     .stmt p{font-size:clamp(16px,4.3vw,19px); line-height:2.1;}
+    .flag-band{height:clamp(74px,19vw,104px);}
+    .sec p{font-size:clamp(15px,4.1vw,18px);}
   }
 </style>
 <body>
@@ -307,6 +346,10 @@
     <p class="cvx-who"><b>مرسي الجزار</b></p>
   </div>
 </section>
+
+<figure class="flag-band" role="img" aria-label="علم مصر">
+  <span class="fb-red"></span><span class="fb-white"></span><span class="fb-black"></span>
+</figure>
 <div class="wrap">
   <div class="stmt stmt-a"><p>تؤكد هذه الصفحة دعمها لكل جهد يبرز الكفاءات والمواهب المصرية التي تعمل في صمت، وتقديرها لكل من يرد الجميل لأبناء الوطن الذين يصنعون الفرق في مشروعات تخدم الناس.</p></div>
 
@@ -315,6 +358,20 @@
   <div class="stmt">
     <p>وإيمانًا بأن إبراز الكفاءة جزء من بناء الإنسان المصري، تبقى هذه الصفحة منبرًا لكل صاحب موهبة وكفاءة يستحق أن يُرى ويُعرف، ولكل عمل يرفع اسم مصر.</p>
   </div>
+
+  <section class="sec">
+    <h3 class="sec-h">التقدير الرسمي</h3>
+    <p>«مركز مصر للمشورة والدعم النفسي والاجتماعي للأطفال»، الذي حمل هويته البصرية من تصميم ندى مجدي، تابع لوزارة التضامن الاجتماعي بمنطقة جسر السويس بالقاهرة، وافتتحته السيدة انتصار السيسي، حرم السيد رئيس الجمهورية، يوم الاثنين ٢٨ ديسمبر ٢٠٢٦، ووقّعت وثيقة تأسيسه، بوصفه أول صرح وطني متخصص في هذا المجال.</p>
+    <p>ومبادرة «فرحة مصر»، التي حملت أيضًا هوية بصرية من تصميمها، تُنفَّذ برعاية السيدة انتصار السيسي، وتنظمها وزارة التضامن الاجتماعي عبر صندوق دعم مشروعات الجمعيات والمؤسسات الأهلية.</p>
+  </section>
+
+  <section class="sec">
+    <h3 class="sec-h">كلمات والدتها</h3>
+    <blockquote class="qm">فخوره بيكي .....لوجو مميز في مشروع قومي ❤️❤️❤️❤️ اشطر جرافيك ديزاينر Nada Magdy ومصمم هويه بصريه</blockquote>
+    <p class="qm-by">Asmaa Abdelbadie Elshafie — والدة ندى مجدي، من تعليقها على البوست، بكلماتها كما كتبتها دون تغيير.</p>
+  </section>
+
+  <p class="src">المصادر: <a href="https://www.maspero.eg/egypt/2026/12/28/1018016/" target="_blank" rel="noopener">أخبار مصر — الهيئة الوطنية للإعلام (ماسبيرو)</a> ٢٨ ديسمبر ٢٠٢٦ · <a href="https://www.youm7.com/story/2026/12/28/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%C2%AB%D9%85%D8%B1%D9%83%D8%B2-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D9%85%D8%B4%D9%88%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A-%D9%88%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84%C2%BB-%D8%A8%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86/7672121" target="_blank" rel="noopener">اليوم السابع</a> ٢٨ ديسمبر ٢٠٢٦ · <a href="https://moss.gov.eg/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA/%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%81%D8%B1%D8%AD%D8%A9-%D9%85%D8%B5%D8%B1/" target="_blank" rel="noopener">وزارة التضامن الاجتماعي</a> — صفحة مبادرة «فرحة مصر» · بوست ندى مجدي على فيسبوك وتعليق والدتها عليه.</p>
 
   <div class="backrow"><a href="index.html#news">← العودة إلى آخر الأخبار</a></div>
 </div>

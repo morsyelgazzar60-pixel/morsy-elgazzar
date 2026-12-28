@@ -2315,6 +2315,14 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   #v24-news-cards .nw-siren .nw-veil{background:linear-gradient(180deg,rgba(8,13,26,.25) 0%,rgba(8,13,26,.55) 34%,rgba(8,13,26,.97) 62%,#080D1A 82%);}
   #v24-news-cards .nw-siren .nw-panel--siren{max-width:none; margin-top:-26px; padding:0 20px 22px;}
 }
+
+#v24-news-cards .nw-siren .nw-flagline{position:absolute; left:0; right:0; bottom:0; height:22px; z-index:3;
+  display:flex; flex-direction:column; overflow:hidden; border-radius:0 0 21px 21px; pointer-events:none;
+  box-shadow:0 -1px 0 rgba(201,162,39,.45);}
+#v24-news-cards .nw-siren .nw-flagline i{display:block; height:33.3333%;}
+#v24-news-cards .nw-siren .nw-flagline i:nth-child(1){background:linear-gradient(180deg,#E51931,#C10F24);}
+#v24-news-cards .nw-siren .nw-flagline i:nth-child(2){background:linear-gradient(180deg,#FFFFFF,#F2EEE2);}
+#v24-news-cards .nw-siren .nw-flagline i:nth-child(3){background:linear-gradient(180deg,#33405A 0%,#0C1220 58%,#05070D 100%);}
 </style>
 </head>
 <body>
@@ -2499,6 +2507,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         <span class="nw-ph" aria-hidden="true"><img src="morsy-portrait-a.webp" alt="" width="560" height="710" loading="lazy" decoding="async"></span>
         <span class="nw-veil" aria-hidden="true"></span>
         <span class="nw-frame2" aria-hidden="true"></span>
+        <span class="nw-flagline" aria-hidden="true"><i></i><i></i><i></i></span>
         <span class="nw-panel nw-panel--siren">
           <span class="nw-id"><span class="nw-nm">مرسي الجزار</span></span>
           <span class="nw-k2">بيان من الصفحة</span>
