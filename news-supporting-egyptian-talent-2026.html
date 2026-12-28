@@ -269,12 +269,31 @@
     .cvx-head{font-size:clamp(17px,4.6vw,22px);}
   }
 
+  .cvx{min-height:clamp(560px,84vh,730px);}
+  .cvx-in{padding-bottom:clamp(172px,19vw,196px);}
   .cvx-name{font-size:clamp(28px,4.2vw,52px); line-height:1.5; max-width:11em;}
   .cvx-lead{margin:12px 0 0; display:block;}
   .cvx-lead b{display:block; font-family:'Cairo',sans-serif; font-weight:900;
     font-size:clamp(21px,2.8vw,32px); line-height:1.5; color:#EBD79A; letter-spacing:.5px;}
   .cvx-lead span{display:block; margin-top:7px; font-family:'Cairo',sans-serif; font-weight:600;
     font-size:clamp(12px,1.45vw,15px); line-height:1.95; color:#D9D2C2; max-width:26em;}
+
+  /* ===== صور ندى: طبقة ناعمة متداخلة في قاعدة الغلاف ===== */
+  .cvx-her{position:absolute; left:0; right:0; bottom:0; z-index:3; pointer-events:none;
+    height:clamp(172px,20vw,214px); display:flex; align-items:flex-end; justify-content:flex-end;
+    gap:10px; padding:0 18px 14px;
+    -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.30) 0%,#000 22%,#000 100%),
+      linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 6%,#000 94%,rgba(0,0,0,0) 100%);
+    mask-image:linear-gradient(180deg,rgba(0,0,0,.30) 0%,#000 22%,#000 100%),
+      linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 6%,#000 94%,rgba(0,0,0,0) 100%);
+    -webkit-mask-composite:source-in; mask-composite:intersect;}
+  .cvx-her .her-i{position:relative; flex:0 0 auto; width:clamp(120px,11.8vw,160px); height:100%;
+    overflow:hidden; border-radius:14px;
+    border:1px solid rgba(201,162,39,.30); box-shadow:0 18px 44px -26px rgba(0,0,0,.9);}
+  .cvx-her img{width:100%; height:100%; object-fit:cover; object-position:50% 12%;
+    filter:grayscale(.35) saturate(.78) brightness(.86) contrast(1.02); opacity:.80;}
+  .cvx-her .her-i::after{content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(180deg,rgba(8,13,26,.34) 0%,rgba(8,13,26,.04) 38%,rgba(8,13,26,.40) 76%,rgba(8,13,26,.78) 100%);}
   .cvx-glow{background:
       linear-gradient(180deg,rgba(7,11,21,.96) 0%,rgba(7,11,21,.66) 11%,rgba(7,11,21,.20) 26%,rgba(7,11,21,0) 46%,rgba(7,11,21,.14) 74%,rgba(7,11,21,.80) 100%),
       linear-gradient(100deg,rgba(8,13,25,.34) 0%,rgba(8,13,25,.06) 30%,rgba(9,15,28,.55) 58%,rgba(9,15,28,.92) 78%,#080D1A 100%);}
@@ -332,6 +351,15 @@
   .src a{color:#C9A227; text-decoration:none;}
   @media (max-width:760px){
     .cvx-name{font-size:clamp(26px,7.6vw,40px); max-width:none;}
+    .cvx{min-height:0;}
+    .cvx-in{padding-bottom:22px;}
+    .cvx-her{position:relative; height:clamp(126px,36vw,158px); padding:0 10px 10px; gap:8px; margin-top:-8px;
+      justify-content:center; align-items:stretch;}
+    .cvx-her .her-i{flex:1 1 0; width:auto; height:100%;}
+      -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.4) 22%,#000 70%,#000 100%),
+        linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 6%,#000 94%,rgba(0,0,0,0) 100%);
+      mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.4) 22%,#000 70%,#000 100%),
+        linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 6%,#000 94%,rgba(0,0,0,0) 100%);}
     .cvx-lead b{font-size:clamp(20px,6.2vw,28px);}
     .cvx-lead span{font-size:clamp(12px,3.5vw,14px);}
     .cvx-head{font-size:clamp(15px,4.2vw,19px);}
@@ -360,6 +388,11 @@
     <h2 class="cvx-head">لكل صاحب موهبة وكفاءة يستحق أن يُرى ويُعرف، ولكل عمل يرفع اسم مصر</h2>
     <p class="cvx-date">الثلاثاء ٢٩ ديسمبر ٢٠٢٦</p>
     <p class="cvx-who"><b>مرسي الجزار</b></p>
+  </div>
+  <div class="cvx-her" aria-hidden="true">
+    <span class="her-i"><img src="nada-graduation.webp" alt="" width="760" height="684" loading="lazy" decoding="async"></span>
+    <span class="her-i"><img src="nada-portrait.webp" alt="" width="760" height="736" loading="lazy" decoding="async"></span>
+    <span class="her-i"><img src="nada-beach.webp" alt="" width="760" height="727" loading="lazy" decoding="async"></span>
   </div>
 </section>
 
