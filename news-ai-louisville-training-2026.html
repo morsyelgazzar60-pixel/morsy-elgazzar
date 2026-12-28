@@ -147,20 +147,27 @@
     .cta .btn{width:100%;padding:13px 18px}
   }
 
-  /* ---------- cover with photo (same treatment as salamtak.html) ---------- */
-  .cover{padding:0}
-  .cover-in{max-width:none}
-  .cov-split{position:relative; display:flex; flex-direction:row; align-items:stretch;
-    max-width:1080px; margin:0 auto; min-height:clamp(400px,60vh,600px)}
-  .cov-txt{position:relative; z-index:3; flex:1 1 auto; min-width:0;
-    display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
-    padding:clamp(22px,3.6vw,52px) clamp(16px,2.6vw,40px)}
-  .cov-photo{position:relative; order:2; flex:0 0 40%; width:40%; overflow:hidden}
-  .cov-photo img{position:absolute; top:0; left:0; width:100%; height:76%; object-fit:cover;
-    object-position:50% 0%; display:block;
-    -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.45) 4%,rgba(0,0,0,.85) 7%,#000 10%),linear-gradient(0deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.55) 12%,rgba(0,0,0,.92) 26%,#000 40%),linear-gradient(270deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.35) 10%,#000 26%);
-    mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.45) 4%,rgba(0,0,0,.85) 7%,#000 10%),linear-gradient(0deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.55) 12%,rgba(0,0,0,.92) 26%,#000 40%),linear-gradient(270deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.35) 10%,#000 26%);
-    -webkit-mask-composite:source-in; mask-composite:intersect}
+  /* ---------- small portrait watermark (page signature, not the news subject) ---------- */
+  .cover{position:relative}
+  .cov-mark{position:absolute; top:12px; left:14px; width:100px; height:100px; object-fit:cover;
+    object-position:50% 6%; border-radius:14px; opacity:.3; z-index:1; pointer-events:none;
+    -webkit-mask-image:radial-gradient(circle at 50% 46%,#000 56%,rgba(0,0,0,.55) 74%,transparent 100%);
+    mask-image:radial-gradient(circle at 50% 46%,#000 56%,rgba(0,0,0,.55) 74%,transparent 100%)}
+  @media (max-width:640px){
+    .cov-mark{width:56px; height:56px; top:6px; left:6px; bottom:auto; border-radius:9px}
+  }
+  /* ---------- verbatim quote block ---------- */
+  .nq{position:relative;margin:26px 0 0;padding:22px 26px 20px;border:1px solid var(--line-soft);
+    border-right:3px solid var(--gold-2);border-radius:14px;background:rgba(255,255,255,.03)}
+  .nq .nq-mark{display:block;font:900 32px 'Cairo',sans-serif;color:var(--gold-2);opacity:.55;line-height:.7;margin-bottom:10px}
+  .nq p{margin:0 0 13px;font-size:15.5px;line-height:2.05;color:#EFE9DC}
+  .nq p:last-of-type{margin-bottom:0}
+  .nq .nq-by{margin-top:16px;font:800 12.5px 'Cairo',sans-serif;color:var(--gold)}
+  .nq .nq-sub{display:block;margin-top:5px;font:600 11.5px/1.9 'Cairo',sans-serif;color:var(--muted)}
+  .nq-mom{border-right-color:var(--gold);background:linear-gradient(180deg,rgba(228,203,134,.055),rgba(255,255,255,.02))}
+  .nq-mom .nq-by{color:var(--cream);font-size:13px;letter-spacing:.3px}
+  .nq-lbl{display:inline-block;margin:0 0 14px;padding:3px 11px;border:1px solid var(--line);border-radius:999px;
+    font:700 11px 'Cairo',sans-serif;color:var(--gold);letter-spacing:.3px}
   @media (max-width:640px){
     .cov-photo{flex:0 0 38%; width:38%}
     .cov-txt{padding:18px 12px}
@@ -176,8 +183,7 @@
   </a>
   <a class="back" href="index.html#news">← آخر الأخبار</a>
 </header>
-<section class="cover"><div class="cov-split">
-  <div class="cov-txt">
+<section class="cover"><img class="cov-mark" src="morsy-portrait.webp" alt="" aria-hidden="true" width="100" height="100" decoding="async"><div class="cover-in">
     <svg class="orn" viewBox="0 0 340 40" aria-hidden="true" fill="none">
       <path d="M6 20h96" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
       <path d="M238 20h96" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
@@ -190,8 +196,6 @@
     <span class="rule"></span>
     <span class="date">الاثنين ٢٨ ديسمبر ٢٠٢٦</span>
     <div class="who"><b>مرسي الجزار</b>خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية<span style="display:block">ماجستير إدارة الأعمال</span></div>
-  </div>
-  <div class="cov-photo"><img src="morsy-portrait.webp" alt="مرسي الجزار" width="500" height="929" decoding="async"></div>
 </div></section>
 <div class="wrap">
   <div class="lead"><p>عقد الدكتور خالد عبدالغفار، وزير الصحة والسكان، اجتماعًا مع الدكتور عصام الكردي، رئيس جامعة العلمين، والدكتور أيمن الباز، رئيس قسم الهندسة الحيوية بجامعة لويزفيل بالولايات المتحدة الأمريكية، لبحث التعاون في تدريب الكوادر الطبية على تطبيقات الذكاء الاصطناعي في إعداد التقارير الطبية والتعامل مع اضطراب طيف التوحد، والاستفادة من التجربة الأمريكية في توظيف هذه التقنيات داخل المستشفيات، بما يسهم في نقل الخبرات والتكنولوجيا الحديثة وتطبيقها بالمنظومة الصحية المصرية.</p></div>
