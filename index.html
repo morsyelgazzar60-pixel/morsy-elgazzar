@@ -2286,6 +2286,35 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
   .pg-share-btn--nav span{display:inline;}
 }
 </style>
+
+<style id="nw-siren-css">
+#v24-news-cards .nw-siren{position:relative; display:block; min-height:380px; overflow:hidden;
+  background:#080D1A; border-radius:22px; border:1px solid rgba(201,162,39,.42);}
+#v24-news-cards .nw-siren .nw-ph{position:absolute; inset:0; z-index:0; display:block;}
+#v24-news-cards .nw-siren .nw-ph img{width:100%; height:100%; object-fit:cover; object-position:16% 18%;
+  filter:brightness(.74) saturate(.88) contrast(1.03);
+  -webkit-mask-image:linear-gradient(270deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.35) 26%,#000 56%,#000 100%);
+  mask-image:linear-gradient(270deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.35) 26%,#000 56%,#000 100%);}
+#v24-news-cards .nw-siren .nw-veil{position:absolute; inset:0; z-index:1; pointer-events:none;
+  background:
+    radial-gradient(64% 92% at 12% 42%, rgba(201,162,39,.20) 0%, rgba(201,162,39,.04) 46%, transparent 74%),
+    linear-gradient(270deg,rgba(8,13,26,.97) 0%,rgba(8,13,26,.90) 38%,rgba(8,13,26,.55) 62%,rgba(8,13,26,.10) 86%,rgba(8,13,26,0) 100%);}
+#v24-news-cards .nw-siren .nw-frame2{position:absolute; inset:9px; z-index:4; pointer-events:none;
+  border:1px solid rgba(201,162,39,.34); border-radius:14px;}
+#v24-news-cards .nw-siren .nw-panel--siren{position:relative; z-index:3; display:flex; flex-direction:column;
+  justify-content:center; gap:2px; max-width:63%; margin-right:auto; padding:30px 34px 28px;}
+#v24-news-cards .nw-siren .nw-k2{display:block; font-family:'Cairo',sans-serif; font-weight:800; font-size:10.5px;
+  letter-spacing:3px; color:#D9C079; margin:14px 0 2px;}
+@media (max-width:760px){
+  #v24-news-cards .nw-siren{min-height:0;}
+  #v24-news-cards .nw-siren .nw-ph{position:relative; height:min(64vw,260px);}
+  #v24-news-cards .nw-siren .nw-ph img{object-position:50% 14%;
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 46%,rgba(0,0,0,.4) 74%,transparent 100%);
+    mask-image:linear-gradient(180deg,#000 0%,#000 46%,rgba(0,0,0,.4) 74%,transparent 100%);}
+  #v24-news-cards .nw-siren .nw-veil{background:linear-gradient(180deg,rgba(8,13,26,.25) 0%,rgba(8,13,26,.55) 34%,rgba(8,13,26,.97) 62%,#080D1A 82%);}
+  #v24-news-cards .nw-siren .nw-panel--siren{max-width:none; margin-top:-40px; padding:0 20px 22px;}
+}
+</style>
 </head>
 <body>
 
@@ -2474,10 +2503,13 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
           <span class="nw-foot"><span class="nw-date">٢٩ ديسمبر ٢٠٢٦</span><span class="nw-cta">اقرأ النعي <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="#141005" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
         </span>
       </a>
-      <a class="nw-card" href="news-nada-magdy-visual-identity-2026.html" aria-label="خبر: ندى مجدي تصمم الهوية البصرية لمركز مصر للمشورة والدعم النفسي والاجتماعي للأطفال">
-        <span class="nw-panel">
+            <a class="nw-card nw-siren" href="news-nada-magdy-visual-identity-2026.html" aria-label="خبر: ندى مجدي تصمم الهوية البصرية لمركز مصر للمشورة والدعم النفسي والاجتماعي للأطفال">
+        <span class="nw-ph" aria-hidden="true"><img src="morsy-portrait-a.webp" alt="" width="560" height="710" loading="lazy" decoding="async"></span>
+        <span class="nw-veil" aria-hidden="true"></span>
+        <span class="nw-frame2" aria-hidden="true"></span>
+        <span class="nw-panel nw-panel--siren">
           <span class="nw-id"><span class="nw-nm">مرسي الجزار</span><span class="nw-role">خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية</span></span>
-          <span class="nw-krow"><svg class="nw-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.66" fill="#CE1126"/><rect y="6.66" width="30" height="6.66" fill="#fff"/><rect y="13.32" width="30" height="6.68" fill="#000"/><path d="M15 7.6l.9 2.1 2.1.2-1.6 1.4.5 2.1-1.9-1.2-1.9 1.2.5-2.1-1.6-1.4 2.1-.2z" fill="#C09300"/></svg><span class="nw-k">هوية بصرية</span></span>
+          <span class="nw-k2">هوية بصرية</span>
           <span class="nw-title">«ندى مجدي» تصمم الهوية البصرية لمركز مصر للمشورة والدعم النفسي والاجتماعي للأطفال</span>
           <span class="nw-desc">الهوية البصرية للمركز من تصميمها، وكلماتها وكلمات والدتها عن عمل يهدف لأن يكون صوت الطفل مسموعًا وأن طلب المشورة النفسية ليس وصمة.</span>
           <span class="nw-foot"><span class="nw-date">٢٨ ديسمبر ٢٠٢٦</span><span class="nw-cta">اقرأ الخبر <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="#141005" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
