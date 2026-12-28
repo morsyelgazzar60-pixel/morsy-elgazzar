@@ -4270,20 +4270,110 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 </section>
 
 <!-- ================= REQUEST GATE ================= -->
+<style id="nur-book-css">
+/* ===== بوابة النور: عرض تقديمي (غلاف + صفحات) ===== */
+#quran .nur-book{position:relative; max-width:900px; margin:0 auto;}
+#quran .nur-pg{display:none;}
+#quran .nur-pg.is-on{display:block; animation:nurIn .32s ease both;}
+@keyframes nurIn{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+@media (prefers-reduced-motion: reduce){#quran .nur-pg.is-on{animation:none}}
+
+#quran .nur-plate{max-width:none; margin:0;}
+#quran .nur-band{display:flex; align-items:center; gap:12px; margin:6px auto 16px; max-width:560px;}
+#quran .nur-band::before,#quran .nur-band::after{content:""; flex:1; height:1px;
+  background:linear-gradient(to left,transparent,rgba(185,139,62,.85),transparent);}
+#quran .nur-band b{width:9px; height:9px; border:1px solid #B98B3E; transform:rotate(45deg); display:block; flex:0 0 auto;}
+#quran .nur-band-2{margin:16px auto 20px; max-width:640px;}
+#quran .nur-note{text-align:center; color:#8A7A62; font-size:13px; line-height:2; margin:6px auto 0; max-width:520px;}
+
+#quran .nur-idx{display:grid; grid-template-columns:repeat(4,1fr); gap:13px; margin:0 auto; max-width:820px;}
+#quran .nur-idx-b{font-family:'Cairo',sans-serif; font-weight:700; font-size:14px; color:#241C14;
+  background:#FFFCF4; border:1px solid rgba(185,139,62,.55); border-radius:5px; padding:15px 8px;
+  cursor:pointer; transition:background .18s,border-color .18s,transform .18s;}
+#quran .nur-idx-b:hover{background:#FFF9EA; border-color:rgba(138,106,42,.9); transform:translateY(-1px);}
+#quran .nur-idx-b.is-cur{background:#F3E7CE; border-color:#8A6A2A;}
+
+#quran .nur-page{text-align:right; padding:42px 52px 38px; min-height:330px; display:flex; flex-direction:column;}
+#quran .nur-pg-h{font-family:'Aref Ruqaa',serif; font-weight:700; color:#2E2317; margin:0; line-height:1.65;
+  font-size:clamp(26px,3.3vw,38px); text-align:right;}
+#quran .nur-pg-rule{display:block; width:220px; height:2px; margin:12px 0 30px; margin-inline-end:auto;
+  background:linear-gradient(to left,rgba(185,139,62,.95),rgba(185,139,62,.12));}
+#quran .nur-pg-l{font-family:'El Messiri',serif; font-weight:600; font-size:clamp(15px,1.65vw,19px);
+  line-height:2.1; color:#4A3B27; margin:0 0 8px; text-align:right;}
+#quran .nur-acts{display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:auto; padding-top:30px;}
+#quran .nur-btn{font-family:'Cairo',sans-serif; font-weight:800; font-size:16px; color:#F3E7CE;
+  background:#2E2317; border:1px solid #2E2317; border-radius:999px; padding:13px 46px; cursor:pointer;
+  transition:background .18s,transform .18s;}
+#quran .nur-btn:hover{background:#3F3122;}
+#quran .nur-btn-ghost{background:#FFFCF4; color:#3B2C1B; border-color:rgba(185,139,62,.65); padding:13px 30px;}
+#quran .nur-btn-ghost:hover{background:#FFF9EA;}
+#quran .nur-radio{margin:22px 0 0;}
+#quran .nur-radio .mq-radio-wrap{align-items:flex-start;}
+
+#quran .nur-nav{display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:18px;}
+#quran .nur-nav-b{display:inline-flex; align-items:center; gap:7px; font-family:'Cairo',sans-serif;
+  font-weight:700; font-size:13.5px; color:#8A6A2A; background:transparent; border:0; padding:9px 4px; cursor:pointer;}
+#quran .nur-nav-b:hover{color:#5C4622;}
+#quran .nur-nav-b:disabled{opacity:.35; cursor:default;}
+#quran .nur-nav-b svg{width:15px; height:15px; flex:0 0 auto;}
+#quran .nur-count{font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px; color:#A2937B; direction:ltr;}
+/* أولوية أعلى من قواعد nur-d1 القديمة (justify-content:center) */
+#quran.nur-d1 .nur-book .nur-acts{justify-content:flex-start;}
+#quran.nur-d1 .nur-book .nur-radio .mq-radio-wrap{align-items:flex-start;}
+#quran.nur-d1 .nur-book .mq-dedication{font-size:16px; line-height:2.05; color:#4A3B27;}
+#quran.nur-d1 .nur-book .mq-dedication + .mq-dedication{margin-top:2px;}
+
+/* مصدر التحكم القديم: بره الشاشة وبعرض حقيقي عشان قياسات المصحف تفضل سليمة */
+#quran .nur-src{position:absolute; left:-10000px; top:0; width:900px; height:0; overflow:hidden;
+  visibility:hidden; pointer-events:none;}
+
+@media (max-width:820px){
+  #quran .nur-idx{grid-template-columns:repeat(2,1fr); gap:10px;}
+  #quran .nur-idx-b{font-size:11.5px; padding:12px 4px; line-height:1.45;}
+  #quran .nur-page{padding:30px 20px 26px; min-height:0;}
+  #quran .nur-pg-rule{width:150px; margin-bottom:22px;}
+  #quran .nur-pg-l{font-size:15px; line-height:2;}
+  #quran .nur-acts{padding-top:24px;}
+  #quran .nur-btn{font-size:15px; padding:12px 34px;}
+  #quran .nur-nav{margin-top:14px;}
+}
+</style>
 <section class="quran-sec nur-d1" id="quran">
   <div class="wrap mq-gate">
-    <div class="mq-head">
-      <span class="nur-seal" aria-hidden="true"><svg viewBox="0 0 48 48"><g fill="none" stroke="#B98B3E" stroke-width="1.2"><circle cx="24" cy="24" r="21"/><rect x="12" y="12" width="24" height="24"/><rect x="12" y="12" width="24" height="24" transform="rotate(45 24 24)"/><circle cx="24" cy="24" r="4"/></g></svg></span>
-      <div class="mq-plate">
-        <span class="mq-corner c-tr" aria-hidden="true"></span>
-        <span class="mq-corner c-tl" aria-hidden="true"></span>
-        <span class="mq-corner c-br" aria-hidden="true"></span>
-        <span class="mq-corner c-bl" aria-hidden="true"></span>
+
+    <div class="nur-book" id="nurBook">
+      <div class="nur-view">
+    <article class="nur-pg is-on" data-pg="0">
+      <div class="mq-plate nur-plate">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <span class="nur-seal" aria-hidden="true"><svg viewBox="0 0 48 48"><g fill="none" stroke="#B98B3E" stroke-width="1.2"><circle cx="24" cy="24" r="21"/><rect x="12" y="12" width="24" height="24"/><rect x="12" y="12" width="24" height="24" transform="rotate(45 24 24)"/><circle cx="24" cy="24" r="4"/></g></svg></span>
         <h2 class="sec-title">بوابة النور</h2>
-        <p class="mq-dedication">صدقة جارية على روح الوالد عبد الحق مرسي الجزار، والوالدة كريمة متولي أحمد الشافعي.</p>
-        <p class="mq-dedication">هذا العمل ثمرة ما زرعاه، فادعوا لهما بالمغفرة والرحمة.</p>
+        <div class="nur-band" aria-hidden="true"><b></b></div>
+        <p class="mq-dedication">صدقة جارية على روح الوالد عبد الحق مرسي الجزار</p>
+        <p class="mq-dedication">والوالدة كريمة متولي أحمد الشافعي</p>
+        <p class="nur-note">هذا العمل ثمرة ما زرعاه، فادعوا لهما بالمغفرة والرحمة</p>
+        <div class="nur-band nur-band-2" aria-hidden="true"><b></b></div>
+        <div class="nur-idx" role="list">
+          <button class="nur-idx-b" type="button" role="listitem" data-go="1">القرآن الكريم</button>
+          <button class="nur-idx-b" type="button" role="listitem" data-go="2">الحديث القدسي</button>
+          <button class="nur-idx-b" type="button" role="listitem" data-go="3">الأربعين النووية</button>
+          <button class="nur-idx-b" type="button" role="listitem" data-go="4">أذكار الصباح</button>
+          <button class="nur-idx-b" type="button" role="listitem" data-go="5">أذكار المساء</button>
+          <button class="nur-idx-b" type="button" role="listitem" data-go="6">دعاء</button>
+          <button class="nur-idx-b" type="button" role="listitem" data-go="7">مذهب الإمام الشافعي</button>
+          <button class="nur-idx-b" type="button" role="listitem" data-go="8">سورة الكهف</button>
+        </div>
       </div>
-      <div class="mq-radio-wrap">
+    </article>
+    <article class="nur-pg" data-pg="1">
+      <div class="mq-plate nur-plate nur-page">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <h3 class="nur-pg-h">القرآن الكريم</h3>
+        <span class="nur-pg-rule" aria-hidden="true"></span>
+        <p class="nur-pg-l">إذاعة القرآن الكريم — استمع للتلاوة مباشرة</p>
+        <p class="nur-pg-l">والمصحف الشريف كاملًا: ٦٠٤ صفحة من مصحف المدينة</p>
+        <div class="nur-radio">
+<div class="mq-radio-wrap">
         <button class="mq-radio" id="mqRadio" type="button" aria-pressed="false" aria-describedby="mqRadioStatus">
           <span class="mq-ic" id="mqRadioIcon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
@@ -4293,9 +4383,58 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         </button>
         <div class="mq-radio-status" id="mqRadioStatus" role="status" aria-live="polite">اضغط للتشغيل — لا يعمل تلقائياً</div>
       </div>
-    </div>
-
-    <div class="nur-dua" id="nurDua">
+        </div>
+        <div class="nur-acts"><button class="nur-btn" type="button" data-act="mushaf">افتح</button></div>
+      </div>
+    </article>
+    <article class="nur-pg" data-pg="2">
+      <div class="mq-plate nur-plate nur-page">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <h3 class="nur-pg-h">الحديث القدسي</h3>
+        <span class="nur-pg-rule" aria-hidden="true"></span>
+        <p class="nur-pg-l">أحاديث قدسية وردت في صحيح البخاري — النص كما ورد</p>
+        <p class="nur-pg-l">مع رقم الحديث في البخاري، والراوي، ورابط النص كاملًا</p>
+        <div class="nur-acts"><button class="nur-btn" type="button" data-act="qudsi">افتح</button></div>
+      </div>
+    </article>
+    <article class="nur-pg" data-pg="3">
+      <div class="mq-plate nur-plate nur-page">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <h3 class="nur-pg-h">الأربعين النووية</h3>
+        <span class="nur-pg-rule" aria-hidden="true"></span>
+        <p class="nur-pg-l">متن «الأربعين» للإمام يحيى بن شرف النووي كاملًا</p>
+        <p class="nur-pg-l">مع سطر تخريج لكل حديث، وبحث في المتن والراوي والرقم</p>
+        <div class="nur-acts"><button class="nur-btn" type="button" data-act="nawawi">افتح</button></div>
+      </div>
+    </article>
+    <article class="nur-pg" data-pg="4">
+      <div class="mq-plate nur-plate nur-page">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <h3 class="nur-pg-h">أذكار الصباح</h3>
+        <span class="nur-pg-rule" aria-hidden="true"></span>
+        <p class="nur-pg-l">٢٢ ذكراً من «حِصن المسلم»</p>
+        <p class="nur-pg-l">اقرأ النص، أو استمع له — التشغيل بالطلب فقط</p>
+        <div class="nur-acts"><button class="nur-btn" type="button" data-act="open-morning">اقرأ</button><button class="nur-btn nur-btn-ghost" type="button" data-act="audio-morning">استمع</button></div>
+      </div>
+    </article>
+    <article class="nur-pg" data-pg="5">
+      <div class="mq-plate nur-plate nur-page">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <h3 class="nur-pg-h">أذكار المساء</h3>
+        <span class="nur-pg-rule" aria-hidden="true"></span>
+        <p class="nur-pg-l">أذكار المساء من «حِصن المسلم»</p>
+        <p class="nur-pg-l">اقرأ النص، أو استمع له — التشغيل بالطلب فقط</p>
+        <div class="nur-acts"><button class="nur-btn" type="button" data-act="open-evening">اقرأ</button><button class="nur-btn nur-btn-ghost" type="button" data-act="audio-evening">استمع</button></div>
+      </div>
+    </article>
+    <article class="nur-pg" data-pg="6">
+      <div class="mq-plate nur-plate nur-page">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <h3 class="nur-pg-h">دعاء</h3>
+        <span class="nur-pg-rule" aria-hidden="true"></span>
+        <p class="nur-pg-l">أدعية التوكل والتفويض — نصٌّ وصوت</p>
+        <p class="nur-pg-l">اضغط التشغيل، واقرأ مع التلاوة</p>
+<div class="nur-dua" id="nurDua">
       <span class="nur-dua-k">دعاء</span>
       <div class="nur-pl">
         <button class="nur-pl-btn" id="nurDuaBtn" type="button" aria-pressed="false" aria-label="تشغيل الدعاء">
@@ -4318,8 +4457,41 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       </div>
       <audio id="nurDuaAudio" src="audio/nour-dua.mp3" preload="metadata"></audio>
     </div>
+      </div>
+    </article>
+    <article class="nur-pg" data-pg="7">
+      <div class="mq-plate nur-plate nur-page">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <h3 class="nur-pg-h">مذهب الإمام الشافعي</h3>
+        <span class="nur-pg-rule" aria-hidden="true"></span>
+        <p class="nur-pg-l">بابٌ مستقل لمذهب الإمام الشافعي</p>
+        <p class="nur-pg-l">المحتوى قيد الإعداد</p>
+      </div>
+    </article>
+    <article class="nur-pg" data-pg="8">
+      <div class="mq-plate nur-plate nur-page">
+        <span class="mq-corner c-tr" aria-hidden="true"></span><span class="mq-corner c-tl" aria-hidden="true"></span><span class="mq-corner c-br" aria-hidden="true"></span><span class="mq-corner c-bl" aria-hidden="true"></span>
+        <h3 class="nur-pg-h">سورة الكهف</h3>
+        <span class="nur-pg-rule" aria-hidden="true"></span>
+        <p class="nur-pg-l">١٢ صفحة من مصحف المدينة النبوية — الصفحات ٢٩٣ إلى ٣٠٤</p>
+        <p class="nur-pg-l">اقرأ الصفحات، أو استمع للسورة كاملة</p>
+        <div class="nur-acts"><button class="nur-btn" type="button" data-act="kahf">اقرأ واستمع</button></div>
+      </div>
+    </article>
+      </div>
+      <div class="nur-nav">
+        <button class="nur-nav-b" id="nurPrev" type="button" aria-label="السابق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span>السابق</span>
+        </button>
+        <span class="nur-count" id="nurCount" dir="ltr" aria-live="polite">١ / ٨</span>
+        <button class="nur-nav-b" id="nurNext" type="button" aria-label="التالي">
+          <span>التالي</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+      </div>
+    </div>
 
-    <div class="nur-gate" id="nurGate">
+    <div class="nur-src">
+<div class="nur-gate" id="nurGate">
         <p class="nur-hint">اختر من الأيقونات — كل قسم يُفتح في نافذته المستقلة، وتبقى الصفحة قصيرة.</p>
         <div class="nur-grid">
 
@@ -4397,7 +4569,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
 
         </div>
       </div>
-      <div class="mq-bar">
+<div class="mq-bar">
       <label>السورة
         <select id="mqSurah" aria-label="اختيار السورة"></select>
       </label>
@@ -4413,8 +4585,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         <button id="mqNext" type="button"><span>التالية</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
       </div>
     </div>
-
-    <div class="mq-page">
+<div class="mq-page">
       <div class="mq-meta">
         <span id="mqMetaJuz"></span>
         <span class="mq-surahs" id="mqMetaSurah"></span>
@@ -4436,8 +4607,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       </div>
       <div class="mq-foot"><span>صفحة <b id="mqFootNum">١</b> من <b>٦٠٤</b> — مصحف المدينة النبوية، برسم مجمع الملك فهد</span></div>
     </div>
-
-    <div class="mq-tools">
+<div class="mq-tools">
       <button class="mq-qudsi" id="mqQudsi" type="button" aria-expanded="false" aria-controls="mqPanel">
         الأحاديث القدسية
       </button>
@@ -4445,7 +4615,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         الأربعين النووية
       </button>
     </div>
-    <div class="mq-panel" id="mqPanel">
+<div class="mq-panel" id="mqPanel">
       <div class="mq-panel-top">
         <div>
           <h3>الأحاديث القدسية الواردة في صحيح البخاري</h3>
@@ -4481,9 +4651,10 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       </div>
       <div class="mq-panel-foot">التخريج من مستند المراجعة: أرقام الكتب الستة كما وردت، وما ليس في الكتب الستة ذُكر بمصدره. وما كان من كلام النووي ملتصقاً بآخر المتن نُقل إلى صندوق «تنبيه على الإسناد» أو إلى سطر «حكم النووي»، ولم يُترك في المتن. الحديثان ٣٠ و٤١ ليس لهما رقم في الكتب الستة.</div>
     </div>
-   </div>
+    </div>
+  </div>
 
-        <div class="azh2-ruwaq">
+<div class="azh2-ruwaq">
       <div class="azh2-in">
         <div class="azh2-k">الرواق الأزهري</div>
         <h3 class="azh2-title">دارسٌ بالرواق الأزهري</h3>
@@ -4510,8 +4681,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
         </div>
       </div>
     </div>
-
-  <div class="nur-sheet" id="nurSheet" hidden aria-hidden="true">
+<div class="nur-sheet" id="nurSheet" hidden aria-hidden="true">
     <div class="nur-sheet-bg" id="nurSheetBg"></div>
     <div class="nur-sheet-panel" role="dialog" aria-modal="true" tabindex="-1" aria-labelledby="nurSheetT">
       <div class="nur-sheet-top">
@@ -4524,7 +4694,7 @@ div[style*="color:var(--gold)"]{ color:#7A5C22 !important; }
       <div class="nur-sheet-body adh-sec" id="nurSheetBody"></div>
     </div>
   </div>
-  </section>
+</section>
 
 <section class="adh-sec" id="adhkar-morning">
   <div class="wrap">
@@ -7183,6 +7353,55 @@ a.sh-row{ text-decoration:none; }
   var c=POP.querySelector('[data-pg-copy]'); if(c) c.addEventListener('click',function(){ copyTo(curUrl,c); });
   var x=POP.querySelector('[data-pg-close]'); if(x) x.addEventListener('click',hide);
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') hide(); });
+})();
+</script>
+<script>
+(function () {
+  var book = document.getElementById('nurBook');
+  if (!book) return;
+  var pages = [].slice.call(book.querySelectorAll('.nur-pg'));
+  var idx = [].slice.call(book.querySelectorAll('[data-go]'));
+  var prev = document.getElementById('nurPrev');
+  var next = document.getElementById('nurNext');
+  var count = document.getElementById('nurCount');
+  var AR = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+  function ar(n) { return String(n).split('').map(function (d) { return AR[+d]; }).join(''); }
+  var cur = 0;
+  function go(i) {
+    if (i < 0) i = 0;
+    if (i > pages.length - 1) i = pages.length - 1;
+    cur = i;
+    pages.forEach(function (p, k) { p.classList.toggle('is-on', k === i); });
+    idx.forEach(function (b) { b.classList.toggle('is-cur', +b.getAttribute('data-go') === i); });
+    if (count) count.textContent = ar(i + 1) + ' / ' + ar(pages.length);
+    if (prev) prev.disabled = i === 0;
+    if (next) next.disabled = i === pages.length - 1;
+  }
+  if (prev) prev.addEventListener('click', function () { go(cur - 1); });
+  if (next) next.addEventListener('click', function () { go(cur + 1); });
+  idx.forEach(function (b) {
+    b.addEventListener('click', function () {
+      go(+b.getAttribute('data-go'));
+      try { book.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+    });
+  });
+  var MAP = {
+    mushaf: '.nur-card[data-nur="mushaf"] .nur-main',
+    qudsi: '.nur-card[data-nur="qudsi"] .nur-main',
+    nawawi: '.nur-card[data-nur="nawawi"] .nur-main',
+    kahf: '.nur-card[data-nur="kahf"] .nur-main',
+    'open-morning': '.nur-open[data-open="morning"]',
+    'open-evening': '.nur-open[data-open="evening"]',
+    'audio-morning': '.nur-audio[data-adh="adhkar-morning"]',
+    'audio-evening': '.nur-audio[data-adh="adhkar-evening"]'
+  };
+  book.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-act]') : null;
+    if (!b) return;
+    var t = document.querySelector(MAP[b.getAttribute('data-act')]);
+    if (t) t.click();
+  });
+  go(0);
 })();
 </script>
 </body>
