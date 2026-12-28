@@ -270,6 +270,16 @@
   .upd-b{margin:0; font-size:13.5px; line-height:1.85; color:var(--muted);}
   .upd-src{margin:9px 0 0; font-size:12px; color:var(--dim);}
   .upd-src a{color:var(--gold); text-decoration:none; word-break:break-word;}
+
+  /* شريط رسمي أسفل الهيدر */
+  .offbar{display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:7px 12px;
+    padding:8px 12px; background:#0A0B0D; border-bottom:1px solid var(--line); font-family:'Cairo',sans-serif; font-size:12px;}
+  .offbar-btn{text-decoration:none; color:#14110A; background:linear-gradient(180deg,var(--gold),var(--gold-2));
+    padding:6px 13px; border-radius:999px; font-weight:800; font-size:12px; white-space:nowrap;}
+  .offbar-btn:hover{filter:brightness(1.06);}
+  .offbar-i a{color:var(--muted); text-decoration:none; border-bottom:1px dotted rgba(185,139,62,.6); white-space:nowrap;}
+  .offbar-i a:hover{color:var(--cream);}
+  @media (max-width:430px){ .offbar{font-size:11px; gap:6px 9px; padding:7px 8px;} .offbar-btn{font-size:11px; padding:5px 11px;} }
 </style>
 </head>
 <body>
@@ -281,6 +291,14 @@
   </a>
   <a class="back" href="index.html">الصفحة الرئيسية</a>
 </header>
+
+<div class="offbar">
+  <a class="offbar-btn" href="https://salamtak.mohp.gov.eg" target="_blank" rel="noopener noreferrer">التسجيل على المنظومة</a>
+  <span class="offbar-i"><a href="tel:0222768910" dir="ltr">٠٢٢٢٧٦٨٩١٠</a></span>
+  <span class="offbar-i"><a href="mailto:info.salamtak@mohp.gov.eg">info.salamtak@mohp.gov.eg</a></span>
+  <span class="offbar-i"><a href="#about">أهداف المنظومة وخدماتها</a></span>
+</div>
+
 
 <!-- ============ الشاشة الأولى: الغلاف ============ -->
 <section class="cover m2" id="screen1">
@@ -373,6 +391,44 @@
   </div>
 </section>
 
+<!-- ============ المنظومة في بيان الوزارة (٢٤ ديسمبر ٢٠٢٦) ============ -->
+<section class="band alt" id="about">
+  <div class="wrap">
+    <p class="s2-kick">بيان الوزارة</p>
+    <h2>المنظومة بتستهدف إيه وبتقدم إيه</h2>
+    <p class="lead">ملخص بيان وزارة الصحة والسكان عن خدمات ومزايا «سلامتك» — ٢٤ ديسمبر ٢٠٢٦.</p>
+
+    <div class="blk">
+      <h3>أهداف المنظومة</h3>
+      <p>تيسير حصول المواطنين على الخدمات الطبية، وتوسيع نطاق إتاحة الرعاية الصحية في مختلف المحافظات.</p>
+      <p>ربط المستفيدين بـ<b>شبكة متنوعة من مقدمي الخدمات الطبية</b>، وإتاحة خيارات متعددة من الخدمات والباقات بأسعار مخفضة، تحت إشراف وزارة الصحة والسكان.</p>
+      <p>في إطار توجه الدولة للتوسع في التحول الرقمي بالقطاع الصحي، والربط بين المستفيدين ومقدمي الخدمات في مختلف أنحاء الجمهورية.</p>
+    </div>
+
+    <div class="blk">
+      <h3>أبرز الخدمات والمزايا للمواطن</h3>
+      <p><b>أكثر من ٧ آلاف مقدم خدمة طبية</b> جوه المنظومة، بيدي للمواطن إنه يوصل لخدمات متنوعة ويختار اللي يناسب احتياجه.</p>
+      <p><b>رعاية صحية منزلية</b> و<b>تطبيب عن بُعد</b>، جنب الخدمات والباقات بأسعار مخفضة ومعلنة.</p>
+      <p><b>ملف صحي موحد</b> بيسهّل متابعة التاريخ الطبي، وبيدعم دقة التشخيص وكفاءة تقديم الخدمة.</p>
+    </div>
+
+    <div class="blk">
+      <h3>دورها لمقدمي الخدمات</h3>
+      <p>منصة رقمية بتوصل مقدم الخدمة بشريحة أوسع من المستفيدين، وبتطوّر آليات تقديم الخدمة وكفاءة منظومة الرعاية الصحية.</p>
+    </div>
+
+    <div class="cta2">
+      <a href="https://salamtak.mohp.gov.eg" target="_blank" rel="noopener noreferrer">الموقع الرسمي للمنظومة <small>salamtak.mohp.gov.eg</small></a>
+      <a href="tel:0222768910">الخط الساخن للاستفسار <small dir="ltr">٠٢٢٢٧٦٨٩١٠</small></a>
+      <a href="mailto:info.salamtak@mohp.gov.eg">البريد الرسمي للاستفسار <small>info.salamtak@mohp.gov.eg</small></a>
+    </div>
+
+    <div class="note"><b>ملاحظة:</b> البيان دعا المواطنين للتسجيل والاستفادة من الخدمات عبر موقع المنظومة. وتصريحات الوزارة في ١٩–٢٣ ديسمبر بتقول إن استقبال طلبات اشتراك المواطنين يبدأ في الربع الأول من ٢٠٢٧، والمنصة حاليًا بتعرض نموذج تسجيل مقدمي الخدمات.</div>
+
+    <p class="upd-src">المصدر: <a href="https://marsad.app/news/6b2d012fee4e197cfd0f19f2/" target="_blank" rel="noopener noreferrer">بيان وزارة الصحة والسكان — سوق الدواء (مرصد) — ٢٤/١٢/٢٠٢٦</a></p>
+  </div>
+</section>
+
 <!-- ============ آخر التحديثات ============ -->
 <section class="band" id="updates">
   <div class="wrap">
@@ -380,6 +436,13 @@
     <h2>آخر تحديثات «سلامتك»</h2>
     <ol class="upd">
       <li>
+        <p class="upd-date">٢٤ ديسمبر ٢٠٢٦</p>
+        <h3 class="upd-t">الوزارة تستعرض خدمات ومزايا «سلامتك»: أكثر من ٧ آلاف مقدم خدمة</h3>
+        <p class="upd-b">بيان للوزارة استعرض أهداف المنظومة وخدماتها: ربط المواطنين بشبكة متنوعة من مقدمي الخدمات، وباقات وأسعار مخفضة تحت إشراف الوزارة، ورعاية منزلية وتطبيب عن بُعد وملف صحي موحد، ودعوة المواطنين للتسجيل عبر موقع المنظومة. وفي نفس اليوم أعلنت الوزارة إن عدد المنشآت المسجلة ٢٥١٢ منشأة رئيسية، بإجمالي ٧٥٠٠ منشأة باحتساب الفروع، في ٢٧ محافظة.</p>
+        <p class="upd-src">المصادر: <a href="https://marsad.app/news/6b2d012fee4e197cfd0f19f2/" target="_blank" rel="noopener noreferrer">سوق الدواء — ٢٤/١٢/٢٠٢٦</a> · <a href="https://www.maspero.eg/egypt/2026/12/24/1016990/%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-7.500-%d9%85%d9%86%d8%b4%d8%a3%d8%a9-%d8%b5%d8%ad%d9%8a%d8%a9-%d8%a8%d9%81%d8%b1%d9%88%d8%b9%d9%87%d8%a7-%d9%85%d8%b3%d8%ac%d9%84%d8%a9-%d8%b9%d9%84%d9%89-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%b3%d9%84%d8%a7%d9%85%d8%aa%d9%83" target="_blank" rel="noopener noreferrer">أ.ش.أ — ٢٤/١٢/٢٠٢٦</a></p>
+      </li>
+      <li>
+
         <p class="upd-date">٢٣ ديسمبر ٢٠٢٦</p>
         <h3 class="upd-t">خصومات حقيقية قد تصل في بعض الحالات إلى ٧٠٪</h3>
         <p class="upd-b">المتحدث الرسمي باسم وزارة الصحة، د. حسام عبد الغفار: المنظومة بتقدم خصومات حقيقية قد تصل في بعض الحالات إلى ٧٠٪، وتشمل الفحوصات والكشف والعمليات والتحاليل، وخدمات غير مغطاة بالتأمين زي تجميل الأسنان وتقويمه، من منشآت خاصة أو حكومية أو أهلية لديها لوائح بتسمح بتقديم الخدمات مقابل أجر.</p>
@@ -539,7 +602,7 @@
       <span class="tel" dir="ltr">٠١٠٢٨٣٢٢٠٠٢</span>
     </div>
 
-    <p class="src">المصادر: بيان وزارة الصحة والسكان — السبت ١٩ ديسمبر ٢٠٢٦، ونموذج التسجيل على منصة سلامتك، وخطاب الوزارة كما نشرته «الوطن» ١٩ ديسمبر ٢٠٢٦. آخر تحديث: ٢١ ديسمبر ٢٠٢٦.</p>
+    <p class="src">المصادر: بيان وزارة الصحة والسكان — السبت ١٩ ديسمبر ٢٠٢٦، ونموذج التسجيل على منصة سلامتك، وخطاب الوزارة كما نشرته «الوطن» ١٩ ديسمبر ٢٠٢٦. آخر تحديث: ٢٨ ديسمبر ٢٠٢٦.</p>
 
     <p class="foot"><a href="index.html">← رجوع إلى صفحة مرسي الجزار</a></p>
   </div>
@@ -551,6 +614,8 @@
     <p class="s2-kick">المصادر</p>
     <h2>كل اللي نُشر — بالتواريخ واللينكات</h2>
     <ul class="links">
+      <li><span>بيان خدمات ومزايا المنظومة (٢٤/١٢/٢٠٢٦):</span> <a href="https://marsad.app/news/6b2d012fee4e197cfd0f19f2/" target="_blank" rel="noopener noreferrer">سوق الدواء — مرصد</a></li>
+      <li><span>إحصاء المنشآت المسجلة (٢٤/١٢/٢٠٢٦):</span> <a href="https://www.maspero.eg/egypt/2026/12/24/1016990/%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-7.500-%d9%85%d9%86%d8%b4%d8%a3%d8%a9-%d8%b5%d8%ad%d9%8a%d8%a9-%d8%a8%d9%81%d8%b1%d9%88%d8%b9%d9%87%d8%a7-%d9%85%d8%b3%d8%ac%d9%84%d8%a9-%d8%b9%d9%84%d9%89-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%b3%d9%84%d8%a7%d9%85%d8%aa%d9%83" target="_blank" rel="noopener noreferrer">أ.ش.أ — الهيئة الوطنية للإعلام</a></li>
       <li><span>البيان الرسمي (١٩/١٢/٢٠٢٦):</span> <a href="https://www.youm7.com/story/2026/12/19/%C2%AB%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%C2%BB-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9/7661231" target="_blank" rel="noopener noreferrer">اليوم السابع</a> · <a href="https://www.almasryalyoum.com/news/details/4442647" target="_blank" rel="noopener noreferrer">المصري اليوم</a> · <a href="https://www.elbalad.news/7223322" target="_blank" rel="noopener noreferrer">صدى البلد</a> · <a href="https://www.alwafd.news/6029217" target="_blank" rel="noopener noreferrer">الوفد</a> · <a href="https://www.gomhuriaonline.com/5071179" target="_blank" rel="noopener noreferrer">الجمهورية</a></li>
       <li><span>خطاب الوزارة وقائمتا الأسعار والخصم ١٠٪ (١٩/١٢/٢٠٢٦):</span> <a href="https://www.elwatannews.com/news/details/8420220" target="_blank" rel="noopener noreferrer">الوطن</a></li>
       <li><span>منصة التسجيل الرسمية:</span> <a href="https://salamtak.mohp.gov.eg" target="_blank" rel="noopener noreferrer">salamtak.mohp.gov.eg</a></li>
@@ -558,7 +623,7 @@
       <li><span>خلفية المشروع (١٤/١٢/٢٠٢٦):</span> <a href="https://www.shorouknews.com/news/view.aspx?cdate=14122026&amp;id=f1eae01d-f055-4ed3-ae70-05b7af7e9fa0" target="_blank" rel="noopener noreferrer">الشروق</a></li>
       <li><span>أصل الاسم — الرعاية المنزلية (١٠/٦/٢٠٢٥):</span> <a href="https://www.newsroom.info/77970" target="_blank" rel="noopener noreferrer">مجلس الوزراء</a></li>
     </ul>
-    <div class="note"><b>تنبيه:</b> الصفحة دي ملخص لمصادر رسمية ومنشورة، والملزم هو ما يصدر من وزارة الصحة والسكان ومن المنصة. حتى ٢١ ديسمبر ٢٠٢٦ مفيش إعلان رسمي بآخر موعد للتسجيل ولا برسوم.</div>
+    <div class="note"><b>تنبيه:</b> الصفحة دي ملخص لمصادر رسمية ومنشورة، والملزم هو ما يصدر من وزارة الصحة والسكان ومن المنصة. حتى ٢٨ ديسمبر ٢٠٢٦ مفيش إعلان رسمي بآخر موعد للتسجيل ولا برسوم.</div>
   </div>
 </section>
 
