@@ -205,6 +205,69 @@
     h1.t{font-size:clamp(19px,5vw,26px); line-height:1.55}
     .who{font-size:11px; line-height:1.9}
   }
+
+  /* ===== غلاف «سارينة» — صورة أساس التكوين، بدون لوجوهات ولا بادجات ===== */
+  .cvx{position:relative; overflow:hidden; width:100%; max-width:none; margin:0;
+    min-height:clamp(470px,74vh,660px); border-radius:0;
+    background:
+      radial-gradient(78% 92% at 74% 34%, rgba(201,162,39,.20) 0%, rgba(201,162,39,.05) 42%, transparent 72%),
+      radial-gradient(120% 140% at 8% 110%, rgba(9,14,26,.98) 0%, rgba(11,20,38,.9) 48%, transparent 78%),
+      linear-gradient(102deg,#060A14 0%,#0A1324 46%,#101B31 74%,#0C1526 100%);}
+  .cvx::after{content:""; position:absolute; inset:0; pointer-events:none; z-index:4;
+    background:linear-gradient(180deg,rgba(6,10,20,.55) 0%,transparent 26%,transparent 74%,rgba(6,10,20,.72) 100%);}
+  .cvx-photo{position:absolute; top:0; bottom:0; left:0; width:58%; z-index:1; pointer-events:none;}
+  .cvx-photo img{width:100%; height:100%; object-fit:cover; object-position:50% 20%;
+    filter:brightness(.72) saturate(.84) contrast(1.05);
+    -webkit-mask-image:
+      radial-gradient(128% 104% at 24% 44%, #000 0%, #000 34%, rgba(0,0,0,.92) 52%, rgba(0,0,0,.45) 72%, transparent 90%),
+      linear-gradient(90deg,#000 0%,#000 46%,rgba(0,0,0,.55) 74%,transparent 97%),
+      linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 20%,#000 86%,rgba(0,0,0,.35) 100%);
+    mask-image:
+      radial-gradient(128% 104% at 24% 44%, #000 0%, #000 34%, rgba(0,0,0,.92) 52%, rgba(0,0,0,.45) 72%, transparent 90%),
+      linear-gradient(90deg,#000 0%,#000 46%,rgba(0,0,0,.55) 74%,transparent 97%),
+      linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 20%,#000 86%,rgba(0,0,0,.35) 100%);
+    -webkit-mask-composite:source-in; mask-composite:intersect;}
+  .cvx-glow{position:absolute; inset:0; z-index:2; pointer-events:none;
+    background:
+      linear-gradient(180deg,rgba(7,11,21,.98) 0%,rgba(7,11,21,.80) 18%,rgba(7,11,21,.30) 36%,rgba(7,11,21,0) 52%,rgba(7,11,21,.18) 72%,rgba(7,11,21,.88) 100%),
+      linear-gradient(100deg,rgba(8,13,25,.30) 0%,rgba(8,13,25,.12) 30%,rgba(9,15,28,.55) 58%,rgba(9,15,28,.92) 78%,#080D1A 100%);}
+  .cvx-in{position:relative; z-index:5; display:flex; flex-direction:column; justify-content:center;
+    min-height:inherit; padding:clamp(30px,4.6vw,58px) clamp(22px,4vw,54px) clamp(34px,4.6vw,58px) 46%;
+    text-align:right;}
+  .cvx-frame{position:absolute; inset:13px; z-index:6; border:1px solid rgba(201,162,39,.34); border-radius:16px; pointer-events:none;}
+  .cvx-kick{font-family:'Cairo',sans-serif; font-weight:700; font-size:clamp(11.5px,1.15vw,13.5px);
+    letter-spacing:.3px; color:#D9C079; margin:0 0 10px;}
+  .cvx-name{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(46px,7.4vw,92px); line-height:1.12;
+    margin:0; letter-spacing:1px;
+    background:linear-gradient(178deg,#FBF0CE 0%,#EBD79A 34%,#D2A93A 62%,#B98C1E 88%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent;
+    filter:drop-shadow(0 6px 26px rgba(201,162,39,.35));}
+  .cvx-rule{display:block; width:min(190px,42%); height:1px; margin:14px 0 16px;
+    background:linear-gradient(270deg,rgba(201,162,39,0),#C9A227 30%,#EBD79A 60%,rgba(201,162,39,0));}
+  .cvx-head{font-family:'Cairo',sans-serif; font-weight:900; font-size:clamp(18px,2.35vw,31px);
+    line-height:1.68; color:#F6F1E4; margin:0; max-width:19em; text-wrap:balance;
+    text-shadow:0 2px 18px rgba(0,0,0,.55);}
+  .cvx-date{font-family:'Cairo',sans-serif; font-weight:700; font-size:11.5px; letter-spacing:2.2px;
+    color:#C9A227; margin:18px 0 0;}
+  .cvx-who{font-family:'Cairo',sans-serif; font-weight:500; font-size:clamp(10.5px,1.02vw,12.5px);
+    line-height:1.9; color:#B9B3A3; margin:6px 0 0;}
+  .cvx-who b{color:#EBD79A; font-weight:800;}
+  @media (max-width:760px){
+    .cvx{min-height:0; padding:0; background:#080D1A!important; background-image:none!important;}
+    .cvx-photo{position:relative; inset:auto; width:100%; height:min(94vw,430px); left:auto; top:auto; bottom:auto;}
+    .cvx-photo img{width:100%; height:100%; object-position:50% 0%; transform:scale(1.34) translateY(-26%); transform-origin:50% 0; filter:brightness(.78) saturate(.9);
+      -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 50%,rgba(0,0,0,.62) 74%,rgba(0,0,0,.22) 90%,transparent 100%);
+      mask-image:linear-gradient(180deg,#000 0%,#000 50%,rgba(0,0,0,.62) 74%,rgba(0,0,0,.22) 90%,transparent 100%);
+      -webkit-mask-composite:source-over; mask-composite:add;}
+    .cvx-photo::after{content:""; position:absolute; inset:0; pointer-events:none;
+      background:linear-gradient(180deg,rgba(7,11,21,.62) 0%,rgba(7,11,21,.10) 24%,rgba(7,11,21,0) 42%,rgba(9,15,28,.55) 72%,rgba(9,15,28,.92) 90%,#080D1A 100%);}
+    .cvx-glow{display:none;}
+    .cvx-in{padding:20px 20px 26px; min-height:0;}
+    .cvx-frame{inset:9px;}
+    .cvx-name{font-size:clamp(42px,13vw,64px);}
+    .cvx-rule{margin:10px 0 12px;}
+    .cvx-head{font-size:clamp(17px,4.6vw,22px);}
+  }
 </style>
 <body>
 <header class="top">
@@ -214,16 +277,19 @@
   </a>
   <a class="back" href="index.html#news">← آخر الأخبار</a>
 </header>
-<section class="cover cov-hero"><div class="cover-in"><div class="marks">
-      <span class="chip chip-flag"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.66" fill="#CE1126"/><rect y="6.66" width="30" height="6.66" fill="#fff"/><rect y="13.32" width="30" height="6.68" fill="#000"/><path d="M15 7.6l.9 2.1 2.1.2-1.6 1.4.5 2.1-1.9-1.2-1.9 1.2.5-2.1-1.6-1.4 2.1-.2z" fill="#C09300"/></svg></span>
-      <span class="chip"><img src="logo-moss.png" alt="وزارة التضامن الاجتماعي"></span>
-      <span class="chip"><img src="logo-csf.png" alt="صندوق دعم مشروعات الجمعيات والمؤسسات الأهلية"></span>
-    </div>
-    <h1 class="hero-name">ندى مجدي</h1>
-    <p class="hero-role">مصممة الهوية البصرية — صندوق دعم مشروعات الجمعيات والمؤسسات الأهلية</p>
-    <p class="hero-line">تصمم الهوية البصرية لمركز مصر للمشورة والدعم النفسي والاجتماعي للأطفال</p>
-    <span class="date" style="margin-top:20px">الاثنين ٢٨ ديسمبر ٢٠٢٦</span>
-    <div class="who"><b>مرسي الجزار</b>خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية<span style="display:block">ماجستير إدارة الأعمال</span></div></div></section>
+<section class="cover cvx">
+  <div class="cvx-photo"><img src="morsy-portrait-a.webp" alt="مرسي الجزار" width="560" height="710" decoding="async"></div>
+  <div class="cvx-glow" aria-hidden="true"></div>
+  <span class="cvx-frame" aria-hidden="true"></span>
+  <div class="cvx-in">
+    <p class="cvx-kick">مصممة الهوية البصرية — صندوق دعم مشروعات الجمعيات والمؤسسات الأهلية</p>
+    <h1 class="cvx-name">ندى مجدي</h1>
+    <span class="cvx-rule" aria-hidden="true"></span>
+    <h2 class="cvx-head">تصمم الهوية البصرية لمركز مصر للمشورة والدعم النفسي والاجتماعي للأطفال</h2>
+    <p class="cvx-date">الاثنين ٢٨ ديسمبر ٢٠٢٦</p>
+    <p class="cvx-who"><b>مرسي الجزار</b> — خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية · ماجستير إدارة الأعمال</p>
+  </div>
+</section>
 <div class="wrap">
   <div class="lead"><p>افتتحت السيدة انتصار السيسي، حرم السيد رئيس الجمهورية، يوم الاثنين ٢٨ ديسمبر ٢٠٢٦، «مركز مصر للمشورة والدعم النفسي والاجتماعي للأطفال» بمنطقة جسر السويس بالقاهرة، التابع لوزارة التضامن الاجتماعي، بوصفه أول صرح وطني متخصص في هذا المجال.</p></div>
   <div class="stats"><div class="stat"><b>٥ آلاف م²</b><span>مساحة المركز بجسر السويس</span></div><div class="stat"><b>٤٠٪</b><span>مساحات خضراء وأشجار معمرة داخل المركز</span></div><div class="stat"><b>أكثر من ١٠٠</b><span>سرير يستوعبها المركز</span></div></div>
