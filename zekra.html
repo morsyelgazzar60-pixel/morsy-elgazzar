@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ذكرى الشهداء — هيئة الإسعاف المصرية | مرسي الجزار</title>
+<meta name="description" content="ذكرى ١٠٠ من شهداء هيئة الإسعاف المصرية، في ١١ تصنيفًا، من سجل الشهداء الرسمي.">
+<meta property="og:title" content="ذكرى الشهداء — هيئة الإسعاف المصرية">
+<meta property="og:description" content="١٠٠ شهيدًا في ١١ تصنيفًا — ذكراهم باقية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;900&family=El+Messiri:wght@600;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0F2939; --navy-deep:#0A1E29; --paper:#F4EFE3; --paper-2:#E7E0D0;
+    --gold:#C9A227; --gold-2:#E3C36A; --ink:#2A2118;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Tajawal',system-ui,sans-serif;background:var(--navy-deep);color:#F7F2E6;line-height:1.7;
+    background-image:radial-gradient(900px 420px at 78% -8%,rgba(201,162,39,.10),transparent 62%),
+      radial-gradient(700px 380px at 8% 4%,rgba(255,255,255,.05),transparent 60%);-webkit-text-size-adjust:100%}
+  h1,h2,h3{font-family:'Cairo',sans-serif}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  .bar{border-bottom:1px solid rgba(255,255,255,.09);background:rgba(10,30,41,.72)}
+  .bar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-family:'Cairo',sans-serif;font-weight:800}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.16)}
+  .bar a.back{font-size:14px;color:rgba(247,242,230,.72);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:6px 14px;transition:.2s}
+  .bar a.back:hover{color:#fff;border-color:var(--gold)}
+  .hero{text-align:center;padding:50px 0 18px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:2px;color:var(--gold-2);margin-bottom:14px}
+  .kicker::before,.kicker::after{content:"";width:38px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .kicker::after{background:linear-gradient(90deg,var(--gold),transparent)}
+  .hero h1{font-size:clamp(27px,4.4vw,44px);font-weight:900;line-height:1.3}
+  .hero h1 em{font-style:normal;color:var(--gold-2)}
+  .hero p.sub{margin-top:12px;font-size:15px;color:rgba(247,242,230,.7)}
+  .search{max-width:520px;margin:26px auto 0;position:relative}
+  .search input{width:100%;font-family:'Tajawal',sans-serif;font-size:16px;color:#F7F2E6;background:rgba(255,255,255,.06);
+    border:1px solid rgba(201,162,39,.4);border-radius:999px;padding:13px 48px 13px 18px;outline:none;transition:.2s}
+  .search input::placeholder{color:rgba(247,242,230,.45)}
+  .search input:focus{border-color:var(--gold);background:rgba(255,255,255,.1)}
+  .search svg{position:absolute;top:50%;right:18px;transform:translateY(-50%);width:17px;height:17px;fill:rgba(247,242,230,.55)}
+  .hits{margin-top:10px;font-size:13.5px;color:rgba(247,242,230,.6);min-height:20px}
+  .cat{padding:34px 0 4px;scroll-margin-top:20px}
+  .cat-head{display:flex;align-items:baseline;gap:14px;margin-bottom:18px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:10px}
+  .cat-head h2{font-size:19px;font-weight:800;letter-spacing:.4px;color:#F7F2E6}
+  .cat-n{font-size:13px;color:rgba(247,242,230,.55)}
+  .mwrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .mcard{position:relative;background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%);color:var(--ink);
+    border:1px solid rgba(20,20,20,.35);border-radius:12px;padding:24px 20px 46px;overflow:hidden;text-align:center;
+    box-shadow:0 18px 40px -26px rgba(0,0,0,.9);transition:transform .22s ease}
+  .mcard::before{content:"";position:absolute;inset:7px;border:1px solid rgba(20,20,20,.15);border-radius:7px;pointer-events:none}
+  .mcard::after{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,#1b1b1b,#6b6b6b,#1b1b1b)}
+  .mcard:target{box-shadow:0 0 0 3px rgba(201,162,39,.9),0 18px 40px -24px rgba(0,0,0,.9)}
+  @media(hover:hover){.mcard:hover{transform:translateY(-3px)}}
+  .mkind{display:inline-block;font-family:'El Messiri',serif;font-weight:600;font-size:12px;letter-spacing:.6px;color:#4a4a4a;
+    border:1px solid rgba(20,20,20,.26);border-radius:999px;padding:2px 12px;margin-bottom:12px;background:rgba(255,255,255,.5)}
+  .mname{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(18px,1.9vw,22px);line-height:1.5;color:#1f1a14;margin:0 0 8px}
+  .mjob{font-size:13.5px;font-weight:700;color:#3c3227}
+  .mjob.muted{color:#9a8f80;font-weight:500}
+  .madm{font-size:13px;color:#5a4e3f;margin-top:2px}
+  .mdua{font-family:'El Messiri',serif;font-size:13.5px;line-height:1.9;color:#3a3128;margin:14px auto 0;max-width:32ch}
+  .msig{margin-top:14px;padding-top:10px;border-top:1px dashed rgba(20,20,20,.26);font-size:11px;color:#5a4e3f}
+  .cshare{position:absolute;right:14px;bottom:12px;display:inline-flex;align-items:center;gap:5px;font-family:'Tajawal',sans-serif;
+    font-size:12.5px;font-weight:700;color:#8A6A2A;background:rgba(255,255,255,.75);border:1px solid rgba(138,106,42,.4);
+    border-radius:999px;padding:4px 11px;cursor:pointer;transition:.2s}
+  .cshare:hover{background:#fff;border-color:var(--gold);color:#B3261E}
+  .empty{display:none;text-align:center;padding:50px 0;color:rgba(247,242,230,.6);font-size:15px}
+  .foot{border-top:1px solid rgba(255,255,255,.09);padding:26px 0 44px;text-align:center;font-size:13.5px;color:rgba(247,242,230,.62);margin-top:40px}
+  .foot a{color:var(--gold-2)}
+  .toast{position:fixed;inset:auto 0 24px 0;margin:0 auto;width:max-content;max-width:90vw;background:#0F2939;color:#fff;
+    border:1px solid rgba(201,162,39,.6);border-radius:999px;padding:9px 20px;font-size:14px;opacity:0;transform:translateY(12px);
+    transition:.25s;pointer-events:none;z-index:99}
+  .toast.on{opacity:1;transform:none}
+  @media(max-width:900px){.mwrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+  @media(max-width:620px){.mwrap{grid-template-columns:1fr;gap:14px}.hero{padding:36px 0 14px}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap bar-in">
+  <a class="brand" href="index.html"><span class="dot"></span>مرسي الجزار</a>
+  <a class="back" href="tahani.html">باب التهاني</a>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="kicker">ذكراهم باقية</div>
+  <h1>ذكرى <em>الشهداء</em></h1>
+  <p class="sub">١٠٠ شهيدًا من أبطال هيئة الإسعاف المصرية، في ١١ تصنيفًا — من سجل الشهداء.</p>
+  <div class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0 0 10 2Zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z"/></svg>
+    <input id="q" type="search" placeholder="ابحث بالاسم…" autocomplete="off" aria-label="بحث بالاسم">
+  </div>
+  <div class="hits" id="hits"></div>
+</div></header>
+
+<main class="wrap">
+  <section class="cat" data-cat="كورونا">
+    <div class="cat-head"><h2>كورونا</h2><span class="cat-n">٣٥ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z1" data-name="زايد عبدالرحيم سيد ابوبكر">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">زايد عبدالرحيم سيد ابوبكر</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الأقصر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z2" data-name="وجدي زاهر ابراهيم اندراوس">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">وجدي زاهر ابراهيم اندراوس</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الجيزة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z3" data-name="شعبان عبد العال محمد عبد الفتاح">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">شعبان عبد العال محمد عبد الفتاح</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">الجيزة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z4" data-name="صالح محمد الصادق حسان">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">صالح محمد الصادق حسان</h3>
+        <div class="mjob">أمين مخزن</div>
+        <div class="madm">الأقصر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z5" data-name="رضوان بيومي علي حسن طلحة">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">رضوان بيومي علي حسن طلحة</h3>
+        <div class="mjob">مسعف (مسئول اكسجين)</div>
+        <div class="madm">حلوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z6" data-name="السيد عبد السميع اسماعيل محمد راشد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">السيد عبد السميع اسماعيل محمد راشد</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الشرقية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z7" data-name="السيد احمد علي غنيم">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">السيد احمد علي غنيم</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الشرقية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z8" data-name="كمال كامل حسن مسلم">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">كمال كامل حسن مسلم</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">جنوب سيناء</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z9" data-name="احمد مجدي عبد اللطيف محمد جاد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">احمد مجدي عبد اللطيف محمد جاد</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">الدقهلية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z10" data-name="رجب عبدالرحيم مرسى عبدالرحيم">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">رجب عبدالرحيم مرسى عبدالرحيم</h3>
+        <div class="mjob">مشرف محافظة</div>
+        <div class="madm">الأقصر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z11" data-name="خالد محمد فرغلي حسن">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">خالد محمد فرغلي حسن</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">أسيوط</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z12" data-name="مصطفي ابراهيم رجب درويش">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">مصطفي ابراهيم رجب درويش</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">الدقهلية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z13" data-name="وليدعبد الباسط عيسي">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">وليدعبد الباسط عيسي</h3>
+        <div class="mjob">أخصائي قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">الدقهلية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z14" data-name="عاطف خيري محمد الغرباوي">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">عاطف خيري محمد الغرباوي</h3>
+        <div class="mjob">متلقي بلاغات</div>
+        <div class="madm">الشرقية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z15" data-name="حازم محمد العيسوي محمد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">حازم محمد العيسوي محمد</h3>
+        <div class="mjob">فني خدمات طبية عاجلة</div>
+        <div class="madm">الدقهلية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z16" data-name="جمعه عبدربه عبدربه الدى">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">جمعه عبدربه عبدربه الدى</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">البحيرة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z17" data-name="عبدالرحيم مستور عياد فتح الله">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">عبدالرحيم مستور عياد فتح الله</h3>
+        <div class="mjob">معاون خدمة</div>
+        <div class="madm">مرسي مطروح</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z18" data-name="احمد فاروق محمد اسماعيل">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">احمد فاروق محمد اسماعيل</h3>
+        <div class="mjob">ممرض</div>
+        <div class="madm">مرسي مطروح</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z19" data-name="خالد محمد عتريس محمد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">خالد محمد عتريس محمد</h3>
+        <div class="mjob">أخصائي قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">الفيوم</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z20" data-name="طاهر محمد طاهر يوسف">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">طاهر محمد طاهر يوسف</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الدقهلية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z21" data-name="سامى عبدربه عبدربه الدى">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">سامى عبدربه عبدربه الدى</h3>
+        <div class="mjob">سائق سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">البحيرة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z22" data-name="عبد الله جلال طه سيد احمد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">عبد الله جلال طه سيد احمد</h3>
+        <div class="mjob">مسعف (مسئول حضور وانصراف)</div>
+        <div class="madm">القليوبية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z23" data-name="رجب عبد العظيم محمد سليمان">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">رجب عبد العظيم محمد سليمان</h3>
+        <div class="mjob">مسعف (مسئول اكسجين)</div>
+        <div class="madm">القليوبية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z24" data-name="منصور احمد علي احمد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">منصور احمد علي احمد</h3>
+        <div class="mjob">مسعف (أمين مخزن)</div>
+        <div class="madm">المنيا</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z25" data-name="عابدين احمد محمد احمد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">عابدين احمد محمد احمد</h3>
+        <div class="mjob">ادارى</div>
+        <div class="madm">قنا</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z26" data-name="رمضان محمد مدني علي">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">رمضان محمد مدني علي</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">الوادي الجديد</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z27" data-name="راضى رشوان توفيق محمد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">راضى رشوان توفيق محمد</h3>
+        <div class="mjob">معاون خدمة</div>
+        <div class="madm">اسيوط</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z28" data-name="زينهم السيد ابراهيم السيد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">زينهم السيد ابراهيم السيد</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الفيوم</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z29" data-name="محمد سيد عبد المنطلب احمد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">محمد سيد عبد المنطلب احمد</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">الوادي الجديد</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z30" data-name="رضا عبدالجواد ابراهيم القصاص">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">رضا عبدالجواد ابراهيم القصاص</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">البحيرة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z31" data-name="ابراهيم محمد عبدالله السيد">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">ابراهيم محمد عبدالله السيد</h3>
+        <div class="mjob">فني خدمات إسعافية</div>
+        <div class="madm">حلوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z32" data-name="خالد محمود محمود مرسي">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">خالد محمود محمود مرسي</h3>
+        <div class="mjob">مساعد اخصائى خدمات إسعافية</div>
+        <div class="madm">اسيوط</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z33" data-name="محمد سمير عبدالرحيم نصير">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">محمد سمير عبدالرحيم نصير</h3>
+        <div class="mjob">مسئول جهاز لاسلكي</div>
+        <div class="madm">السويس</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z34" data-name="أشرف خميس عبدالقوي سيلمان">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">أشرف خميس عبدالقوي سيلمان</h3>
+        <div class="mjob">فني تمريض</div>
+        <div class="madm">المنوفية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z35" data-name="مصطفى صبحى محمد أمين">
+        <div class="mkind">كورونا</div>
+        <h3 class="mname">مصطفى صبحى محمد أمين</h3>
+        <div class="madm">بورسعيد</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="الأزمة القلبية">
+    <div class="cat-head"><h2>الأزمة القلبية</h2><span class="cat-n">٢٠ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z36" data-name="مصطفي رضوان مصطفي شيخون">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">مصطفي رضوان مصطفي شيخون</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">السويس</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z37" data-name="معوض عبد الله معوض بسيوني">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">معوض عبد الله معوض بسيوني</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">الغربية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z38" data-name="عبد الفتاح السيد حسن علي">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">عبد الفتاح السيد حسن علي</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">اسوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z39" data-name="محمود احمد بدري سالم">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">محمود احمد بدري سالم</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">أسوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z40" data-name="سعد فاضل احمد الحديدي">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">سعد فاضل احمد الحديدي</h3>
+        <div class="mjob">معاون خدمة</div>
+        <div class="madm">الدقهلية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z41" data-name="صبري عبد المنعم احمد علي سلوم">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">صبري عبد المنعم احمد علي سلوم</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">الغربية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z42" data-name="مجدي مصلحي محمد محمد الديب">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">مجدي مصلحي محمد محمد الديب</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">الغربية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z43" data-name="محفوظ عيسي محفوظ عبدالرحيم">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">محفوظ عيسي محفوظ عبدالرحيم</h3>
+        <div class="mjob">مساعد اخصائى خدمات إسعافية</div>
+        <div class="madm">سوهاج</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z44" data-name="محمد حسن عبدالرحمن السقاري">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">محمد حسن عبدالرحمن السقاري</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">القاهرة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z45" data-name="كرم عبد السميع غازي خفاجي">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">كرم عبد السميع غازي خفاجي</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">كفر الشيخ</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z46" data-name="محمد عبدالعزيز ابراهيم السيد">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">محمد عبدالعزيز ابراهيم السيد</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">المنوفية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z47" data-name="شاذلي دندراوی مصطفي اسماعيل">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">شاذلي دندراوی مصطفي اسماعيل</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">البحر الأحمر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z48" data-name="عمر صدقي محمد حسن">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">عمر صدقي محمد حسن</h3>
+        <div class="mjob">فني هندسة مساعدة</div>
+        <div class="madm">أسوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z49" data-name="محمد رمضان محمد رمضان">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">محمد رمضان محمد رمضان</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">أسيوط</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z50" data-name="رشاد عبدالعزيز محمد عبدالرازق">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">رشاد عبدالعزيز محمد عبدالرازق</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الغربية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z51" data-name="محمود عبداللطيف عبداللاه الاختيار">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">محمود عبداللطيف عبداللاه الاختيار</h3>
+        <div class="mjob">مساعد اخصائى خدمات إسعافية</div>
+        <div class="madm">كفر الشيخ</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z52" data-name="حسين السيد عبدالبصير عبدالرحمن">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">حسين السيد عبدالبصير عبدالرحمن</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">بورسعيد</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z53" data-name="اشرف السيد حسين علي">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">اشرف السيد حسين علي</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الاسكندرية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z54" data-name="سليمان سليم سليمان سليم">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">سليمان سليم سليمان سليم</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">شمال سيناء</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z55" data-name="مصطفي حسين شيمي عطية">
+        <div class="mkind">الأزمة القلبية</div>
+        <h3 class="mname">مصطفي حسين شيمي عطية</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">بني سويف</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="حادث سير أثناء العمل">
+    <div class="cat-head"><h2>حادث سير أثناء العمل</h2><span class="cat-n">١٣ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z56" data-name="محمد خضر محمد فرج">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">محمد خضر محمد فرج</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">المنيا</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z57" data-name="عرفه محمد اللافي ابو قمح">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">عرفه محمد اللافي ابو قمح</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">غربية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z58" data-name="جرجس سوريال بسطا سوريال">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">جرجس سوريال بسطا سوريال</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">قنا</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z59" data-name="ماهر عبدالفتاح سليمان">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">ماهر عبدالفتاح سليمان</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">اسكندرية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z60" data-name="الأمير محمد محمد نصير">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">الأمير محمد محمد نصير</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">اسوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z61" data-name="عبد الفتاح عبد المقصود عبد الله سليم">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">عبد الفتاح عبد المقصود عبد الله سليم</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">الوادي الجديد</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z62" data-name="محمد زيان عبدالسلام شعبان">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">محمد زيان عبدالسلام شعبان</h3>
+        <div class="mjob">مندوب تحصيل</div>
+        <div class="madm">فيوم</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z63" data-name="محمد ابراهيم مكايد خليل">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">محمد ابراهيم مكايد خليل</h3>
+        <div class="mjob">ممرض</div>
+        <div class="madm">بحيرة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z64" data-name="ايمن محمد محمود محمد علي">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">ايمن محمد محمود محمد علي</h3>
+        <div class="mjob">أخصائي سلامة وصحة مهنية</div>
+        <div class="madm">المنيا</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z65" data-name="ناصف جورجي حنا الله عبدالشهيد">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">ناصف جورجي حنا الله عبدالشهيد</h3>
+        <div class="mjob">ادارى</div>
+        <div class="madm">اسيوط</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z66" data-name="سيد لطفي محمود عبدالحافظ">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">سيد لطفي محمود عبدالحافظ</h3>
+        <div class="mjob">سائق سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">مطروح</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z67" data-name="مصطفي عبد الحليم عبدالتواب سيد">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">مصطفي عبد الحليم عبدالتواب سيد</h3>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z68" data-name="جمعه حمدان رفاعي عبد العال">
+        <div class="mkind">حادث سير أثناء العمل</div>
+        <h3 class="mname">جمعه حمدان رفاعي عبد العال</h3>
+        <div class="mjob">معاون خدمة</div>
+        <div class="madm">قنا</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="حوادث الإسعاف">
+    <div class="cat-head"><h2>حوادث الإسعاف</h2><span class="cat-n">٩ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z69" data-name="سعيد متولي السيد مرسي">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">سعيد متولي السيد مرسي</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">قليوبية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z70" data-name="ايهاب محمد محمد محمد حسن سيف">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">ايهاب محمد محمد محمد حسن سيف</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">قليوبية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z71" data-name="محمد محمود محمد محمود">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">محمد محمود محمد محمود</h3>
+        <div class="madm">سوهاج</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z72" data-name="محمد شبل ابراهيم علي">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">محمد شبل ابراهيم علي</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">جنوب سيناء</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z73" data-name="سعيد عبد الحافظ قاضي عوض الله">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">سعيد عبد الحافظ قاضي عوض الله</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">اسوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z74" data-name="وجيه يسى ميخائيل منصور">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">وجيه يسى ميخائيل منصور</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">البحر الاحمر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z75" data-name="عمرو حسن شحاته محمد">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">عمرو حسن شحاته محمد</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">اسيوط</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z76" data-name="عاطف يادم حميده يادم">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">عاطف يادم حميده يادم</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">مطروح</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z77" data-name="يسن جبر الله يسن مصطفي">
+        <div class="mkind">حوادث الإسعاف</div>
+        <h3 class="mname">يسن جبر الله يسن مصطفي</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">اسوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="إرهابية">
+    <div class="cat-head"><h2>إرهابية</h2><span class="cat-n">٧ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z78" data-name="ابراهيم مصطفي السعيد العزب">
+        <div class="mkind">إرهابية</div>
+        <h3 class="mname">ابراهيم مصطفي السعيد العزب</h3>
+        <div class="madm">القاهرة الكبري</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z79" data-name="رضا الشحات ابراهيم حسان">
+        <div class="mkind">إرهابية</div>
+        <h3 class="mname">رضا الشحات ابراهيم حسان</h3>
+        <div class="mjob">مساعد أخصائى خدمات إسعافية</div>
+        <div class="madm">القناة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z80" data-name="السيد سلمان صبح صبيح">
+        <div class="mkind">إرهابية</div>
+        <h3 class="mname">السيد سلمان صبح صبيح</h3>
+        <div class="madm">القناة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z81" data-name="العربي ابراهيم عبد ربه خطاب">
+        <div class="mkind">إرهابية</div>
+        <h3 class="mname">العربي ابراهيم عبد ربه خطاب</h3>
+        <div class="madm">القناة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z82" data-name="سليمان محمد جمال سعيد">
+        <div class="mkind">إرهابية</div>
+        <h3 class="mname">سليمان محمد جمال سعيد</h3>
+        <div class="madm">القناة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z83" data-name="احمد جمال حسين ابراهيم رشيد">
+        <div class="mkind">إرهابية</div>
+        <h3 class="mname">احمد جمال حسين ابراهيم رشيد</h3>
+        <div class="madm">القناة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z84" data-name="السيد زكي محمد صالح">
+        <div class="mkind">إرهابية</div>
+        <h3 class="mname">السيد زكي محمد صالح</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">القناة</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="حادث سير أثناء الذهاب للعمل">
+    <div class="cat-head"><h2>حادث سير أثناء الذهاب للعمل</h2><span class="cat-n">٧ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z85" data-name="كحيل رسلان عمر محمود">
+        <div class="mkind">حادث سير أثناء الذهاب للعمل</div>
+        <h3 class="mname">كحيل رسلان عمر محمود</h3>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z86" data-name="عمر محمد عمر محمد">
+        <div class="mkind">حادث سير أثناء الذهاب للعمل</div>
+        <h3 class="mname">عمر محمد عمر محمد</h3>
+        <div class="mjob">مساعد أخصائى خدمات إسعافية</div>
+        <div class="madm">جنوب سيناء</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z87" data-name="شاذلي نوبي يونس">
+        <div class="mkind">حادث سير أثناء الذهاب للعمل</div>
+        <h3 class="mname">شاذلي نوبي يونس</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">اسوان</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z88" data-name="هاني محسن العربي محسن">
+        <div class="mkind">حادث سير أثناء الذهاب للعمل</div>
+        <h3 class="mname">هاني محسن العربي محسن</h3>
+        <div class="mjob">مساعد اخصائى خدمات إسعافية</div>
+        <div class="madm">البحر الاحمر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z89" data-name="عصمت عامر نصر السيد">
+        <div class="mkind">حادث سير أثناء الذهاب للعمل</div>
+        <h3 class="mname">عصمت عامر نصر السيد</h3>
+        <div class="mjob">ممرض</div>
+        <div class="madm">شرقية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z90" data-name="السيد عبدالمنعم عبدالقادر غريب">
+        <div class="mkind">حادث سير أثناء الذهاب للعمل</div>
+        <h3 class="mname">السيد عبدالمنعم عبدالقادر غريب</h3>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z91" data-name="مدحت فرنسيس الجندي سليمان">
+        <div class="mkind">حادث سير أثناء الذهاب للعمل</div>
+        <h3 class="mname">مدحت فرنسيس الجندي سليمان</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">اقصر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="حادث سير أثناء العودة من العمل">
+    <div class="cat-head"><h2>حادث سير أثناء العودة من العمل</h2><span class="cat-n">٥ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z92" data-name="حماده محمد فتحي حافظ ابوالهنا">
+        <div class="mkind">حادث سير أثناء العودة من العمل</div>
+        <h3 class="mname">حماده محمد فتحي حافظ ابوالهنا</h3>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z93" data-name="عبيد محمود الراوي بهنسي">
+        <div class="mkind">حادث سير أثناء العودة من العمل</div>
+        <h3 class="mname">عبيد محمود الراوي بهنسي</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">قنا</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z94" data-name="احمد ابو زيد محمد معوض">
+        <div class="mkind">حادث سير أثناء العودة من العمل</div>
+        <h3 class="mname">احمد ابو زيد محمد معوض</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">اقصر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z95" data-name="احمد ابراهيم محمد متولي">
+        <div class="mkind">حادث سير أثناء العودة من العمل</div>
+        <h3 class="mname">احمد ابراهيم محمد متولي</h3>
+        <div class="mjob">فني قيادة سيارة إسعاف طبية مجهزة</div>
+        <div class="madm">الوادي الجديد</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+      <article class="mcard" id="z96" data-name="عادل عبد الله علي الكومي">
+        <div class="mkind">حادث سير أثناء العودة من العمل</div>
+        <h3 class="mname">عادل عبد الله علي الكومي</h3>
+        <div class="mjob">مسعف</div>
+        <div class="madm">جنوب سيناء</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="شهيد طلق ناري أثناء العمل">
+    <div class="cat-head"><h2>شهيد طلق ناري أثناء العمل</h2><span class="cat-n">١ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z97" data-name="رجب عبد النبي عبد الباسط حامد">
+        <div class="mkind">شهيد طلق ناري أثناء العمل</div>
+        <h3 class="mname">رجب عبد النبي عبد الباسط حامد</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">قنا</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="شهيد أسانسير المستشفى">
+    <div class="cat-head"><h2>شهيد أسانسير المستشفى</h2><span class="cat-n">١ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z98" data-name="حماده المتولي محمود علي">
+        <div class="mkind">شهيد أسانسير المستشفى</div>
+        <h3 class="mname">حماده المتولي محمود علي</h3>
+        <div class="mjob">مساعد اخصائى خدمات إسعافية</div>
+        <div class="madm">دقهلية</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="شهيد حريق محطة مصر">
+    <div class="cat-head"><h2>شهيد حريق محطة مصر</h2><span class="cat-n">١ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z99" data-name="خالد محمد عبدالمنعم إبراهيم">
+        <div class="mkind">شهيد حريق محطة مصر</div>
+        <h3 class="mname">خالد محمد عبدالمنعم إبراهيم</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">القاهرة ب</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <section class="cat" data-cat="شهيد قئ دموي أثناء العمل">
+    <div class="cat-head"><h2>شهيد قئ دموي أثناء العمل</h2><span class="cat-n">١ من الشهداء</span></div>
+    <div class="mwrap">
+      <article class="mcard" id="z100" data-name="حسان مرتضي المنفي احمد">
+        <div class="mkind">شهيد قئ دموي أثناء العمل</div>
+        <h3 class="mname">حسان مرتضي المنفي احمد</h3>
+        <div class="mjob">سائق</div>
+        <div class="madm">اقصر</div>
+        <p class="mdua">اللهم ارحمه واغفر له، واجعل قبره روضة من رياض الجنة، واجعل عمله في خدمة الناس شفيعًا له.</p>
+        <div class="msig">مدير إدارة خدمة المواطنين — هيئة الإسعاف المصرية</div>
+        <button class="cshare" type="button" aria-label="مشاركة">مشاركة</button>
+      </article>
+    </div>
+  </section>
+  <div class="empty" id="empty">مفيش اسم مطابق.</div>
+</main>
+
+<footer class="foot"><div class="wrap">
+  مرسي الجزار — خبير الرعاية الطبية وإدارة الأزمات والسياحة العلاجية<br>
+  <a href="https://morsyelgazzar60-pixel.github.io/morsy-elgazzar/">الصفحة الرئيسية</a> · <a href="tahani.html">باب التهاني</a>
+</div></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var PAGE = location.origin + location.pathname;
+  var q = document.getElementById('q'), hits = document.getElementById('hits'), empty = document.getElementById('empty');
+  var cats = [].slice.call(document.querySelectorAll('.cat'));
+  var total = document.querySelectorAll('.mcard').length;
+  function norm(s){
+    return (s||'').replace(/[إأآا]/g,'ا').replace(/[ىي]/g,'ي').replace(/ة/g,'ه').replace(/[ًٌٍَُِّْ]/g,'').replace(/\s+/g,' ').trim();
+  }
+  function filter(){
+    var v = norm(q.value), shown = 0;
+    cats.forEach(function(sec){
+      var n = 0;
+      sec.querySelectorAll('.mcard').forEach(function(c){
+        var ok = !v || norm(c.getAttribute('data-name')).indexOf(v) > -1;
+        c.style.display = ok ? '' : 'none';
+        if (ok) n++;
+      });
+      sec.style.display = n ? '' : 'none';
+      shown += n;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+    hits.textContent = v ? (shown + ' نتيجة') : '';
+  }
+  q.addEventListener('input', filter);
+
+  var toast = document.getElementById('toast'), t;
+  function say(m){ toast.textContent = m; toast.classList.add('on'); clearTimeout(t); t = setTimeout(function(){ toast.classList.remove('on'); }, 1800); }
+  document.querySelectorAll('.cshare').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.mcard');
+      var name = card.getAttribute('data-name');
+      var url = PAGE + '#' + card.id;
+      var text = 'ذكرى الشهيد ' + name + '\nاللهم ارحمه واغفر له واجعل قبره روضة من رياض الجنة.\n' + url;
+      if (navigator.share) { navigator.share({title:'ذكرى الشهيد ' + name, text:text, url:url}).catch(function(){}); return; }
+      var w = window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+      if (!w && navigator.clipboard) navigator.clipboard.writeText(text).then(function(){ say('اتنقل النص'); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
