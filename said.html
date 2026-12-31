@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>الإدارة المركزية لأقاليم الصعيد — إحصاءات وفاعليات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f1e3;color:#141005;font-family:'Tajawal',system-ui,sans-serif;line-height:1.7}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+.cover{position:relative;overflow:hidden;background:#0d0a02;color:#f7f1e3;padding:26px 0 34px}
+.cv-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.cv-bg i{position:absolute;border-radius:50%;border:1px solid rgba(201,162,39,.22);display:block}
+.cv-bg .r1{width:620px;height:620px;top:-220px;left:-160px}
+.cv-bg .r2{width:900px;height:900px;top:-360px;left:-300px;border-color:rgba(201,162,39,.13)}
+.cv-bg .r3{width:420px;height:420px;bottom:-220px;right:-120px;border-color:rgba(201,162,39,.16)}
+.cv-glow{position:absolute;inset:0;z-index:1;background:radial-gradient(110% 120% at 80% 10%,rgba(201,162,39,.20) 0%,rgba(13,10,2,.55) 45%,rgba(13,10,2,.94) 100%)}
+.cv-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 16px}
+.cv-org{font-family:'Cairo',sans-serif;font-weight:800;font-size:14px;color:#E4CB86;letter-spacing:1px}
+.cover h1{margin:8px 0 0;font-family:'Cairo',sans-serif;font-weight:900;line-height:1.2;font-size:clamp(26px,4.4vw,52px)}
+.cover h1 span{display:block;color:#fff}
+.cover h1 span.g{color:#E4CB86}
+.cv-tag{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:'Cairo',sans-serif;font-weight:800;font-size:14px;
+  color:#F2E7C9;border:1px solid rgba(201,162,39,.55);border-radius:999px;padding:5px 14px;background:rgba(0,0,0,.35)}
+.cv-tag i{width:8px;height:8px;border-radius:50%;background:#C0392B;display:inline-block}
+.cv-badge{display:inline-block;margin-top:10px;font-family:'Cairo',sans-serif;font-weight:700;font-size:12.5px;color:#141005;
+  background:#E4CB86;border-radius:8px;padding:4px 12px}
+.ecg{display:block;width:min(560px,100%);height:34px;margin:12px 0 2px;opacity:.85}
+.cv-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:8px}
+.cv-head{display:flex;align-items:center;gap:16px;justify-self:start}
+.cv-ring{width:132px;height:132px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  border:3px solid rgba(201,162,39,.75);background:rgba(255,255,255,.05);box-shadow:0 0 0 10px rgba(201,162,39,.10)}
+.cv-ring.has-img{overflow:hidden;background:#000}
+.cv-ring.has-img img{width:100%;height:100%;object-fit:cover}
+.cv-ring.empty{border-style:dashed}
+.cv-nm b{display:block;font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(18px,2.2vw,26px);color:#fff}
+.cv-nm span{display:block;font-size:14px;color:#E4CB86;font-weight:700;margin-top:2px}
+.cv-nm b.ph{color:#c9bd9c;font-size:17px}
+.cv-nm span.ph2{color:#8e8878;font-weight:600;font-size:13px}
+.cv-nm em.ph3{display:block;margin-top:4px;font-style:normal;font-size:12px;color:#9a8f74}
+.cv-intro{margin:0 0 12px;color:#d8cdb2;font-size:15px;max-width:60ch}
+.cv-btns{display:flex;flex-wrap:wrap;gap:10px}
+.cv-btns a{font-family:'Cairo',sans-serif;font-weight:800;font-size:14px;text-decoration:none;border-radius:999px;padding:9px 20px}
+.cv-btns .b1{background:#C09300;color:#141005}
+.cv-btns .b2{border:1px solid rgba(201,162,39,.6);color:#E4CB86}
+
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:12px;margin:-24px 0 0;position:relative;z-index:3}
+.kpis--in{margin:14px 0 0}
+.kpi{background:#fffdf7;border:1px solid #e6dcc6;border-radius:18px;padding:16px 10px;text-align:center;box-shadow:0 8px 22px rgba(20,16,5,.07)}
+.kpi b{display:block;font-family:'Cairo',sans-serif;font-size:clamp(22px,3vw,31px);color:#8A6A22;line-height:1.25}
+.kpi span{font-size:13.5px;color:#5c5238;font-weight:600}
+
+.block{margin-top:26px}
+.blk-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;
+  border-right:6px solid var(--bc,#C09300);background:#fffdf7;border:1px solid #e6dcc6;border-right-width:6px;border-radius:16px;padding:12px 16px}
+.blk-tt{display:flex;align-items:center;gap:10px}
+.blk-n{width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;color:#141005;background:#E4CB86}
+.blk-head h2{margin:0;font-family:'Cairo',sans-serif;font-size:clamp(19px,2.4vw,26px)}
+.blk-govs{color:#7d7157;font-size:14px;font-weight:600}
+
+.card{background:#fffdf7;border:1px solid #e6dcc6;border-radius:20px;padding:18px 16px;margin-top:14px;box-shadow:0 8px 22px rgba(20,16,5,.05)}
+.card h2{font-family:'Cairo',sans-serif;font-size:clamp(17px,2.2vw,23px);margin:0 0 4px}
+.sub3{font-family:'Cairo',sans-serif;font-size:clamp(15px,1.9vw,19px);margin:0 0 10px;color:#4a3a1c}
+svg{display:block;width:100%;height:auto}
+.bigdon{display:grid;grid-template-columns:minmax(200px,280px) 1fr;gap:18px;align-items:center}
+@media(max-width:620px){.bigdon{grid-template-columns:1fr}}
+.lg{display:flex;flex-direction:column;gap:8px}
+.lg i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-inline-end:8px;vertical-align:-2px}
+.lg b{font-size:17px}
+.lg .muted{color:#7d7157;font-size:14px;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:6px}
+th,td{padding:8px 6px;text-align:center;border-bottom:1px solid #efe6d0;white-space:nowrap}
+th{background:#f3ead6;color:#4a3a1c;font-weight:700;font-size:13px}
+td.nm,th:first-child{text-align:right;font-weight:700;position:sticky;inset-inline-start:0;background:inherit}
+tr.tot td{background:#f3ead6;font-weight:800}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}
+.note-line{margin-top:10px;background:#f7efdc;border:1px solid #e8dcbe;border-radius:12px;padding:10px 14px;font-size:14px;color:#5c5238}
+.leaders-empty{border:1px dashed #ddcfae;border-radius:14px;min-height:96px;background:repeating-linear-gradient(180deg,#fffefb 0 38px,#f6eeda 38px 39px)}
+.card.quiet .quiet-line{height:1px;background:#efe6d0;margin:10px 0 0}
+.acts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.acts li{border:1px solid #efe6d0;border-radius:14px;padding:12px 14px;background:#fffefb}
+.acts .act-d{margin:0 0 4px;font-size:13px;font-weight:700;color:#8A6A22}
+.acts h3{margin:0 0 4px;font-family:'Cairo',sans-serif;font-size:17px}
+.acts p{margin:0;font-size:14.5px;color:#4a3a1c}
+footer{text-align:center;color:#8a7a56;font-size:13px;padding:26px 16px 40px}
+footer .back{display:inline-block;font-family:'Cairo',sans-serif;font-weight:700;font-size:14px;color:#8A6A22;text-decoration:none;border:1px solid #d9c9a4;border-radius:999px;padding:7px 18px;margin-bottom:10px;background:#fffdf7}
+footer .back:hover{background:#f3ead6}
+@media(max-width:760px){
+  .cv-row{grid-template-columns:1fr;gap:16px}
+  .cv-ring{width:104px;height:104px}
+  .cv-head{order:2;margin-top:10px}
+  .cv-acts{order:1}
+  .cover{padding-bottom:26px}
+}
+</style>
+</head>
+<body>
+<section class="cover" id="top">
+  <div class="cv-bg" aria-hidden="true"><i class="r1"></i><i class="r2"></i><i class="r3"></i></div>
+  <div class="cv-glow"></div>
+  <div class="cv-in">
+    <div class="cv-org">هيئة الإسعاف المصرية</div>
+    <h1><span>الإدارة المركزية</span><span class="g">لأقاليم الصعيد</span></h1>
+    <div class="cv-tag"><i></i>إحصاءات وفاعليات</div>
+    
+    <svg class="ecg" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,22 120,22 140,22 150,10 160,34 172,4 184,32 196,22 260,22 300,22 320,22 330,12 340,32 352,6 364,30 376,22 600,22" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/></svg>
+    <div class="cv-row">
+      <div class="cv-head"><div class="cv-ring has-img"><img src="said-head.png" alt="محمد أحمد السيد محمود"></div><div class="cv-nm"><b>محمد أحمد السيد محمود</b><span>رئيس الإدارة المركزية لأقاليم الصعيد</span></div></div>
+      <div class="cv-acts">
+        <p class="cv-intro">صفحة الإدارة المركزية لأقاليم الصعيد: إجمالي عام، ثم ثلاثة قطاعات (شمال ووسط وجنوب الصعيد)، ولكل قطاع أرقامه ورسومه وجدوله.</p>
+        <div class="cv-btns">
+          <a class="b1" href="#blocks">القطاعات</a>
+          <a class="b2" href="#table">الأرقام التفصيلية</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+<div class="kpis "><div class="kpi"><b>٦٩٤٣</b><span>إجمالي العاملين</span></div><div class="kpi"><b>٤١١٨</b><span>على رأس العمل</span></div><div class="kpi"><b>٢٣٤٢</b><span>مسعفين</span></div><div class="kpi"><b>٢٢٥٣</b><span>سائقين</span></div><div class="kpi"><b>٩٣٣</b><span>إداريين</span></div><div class="kpi"><b>٣٢٤</b><span>حالات وفاة</span></div></div>
+<main>
+<section class="card" id="compare">
+<h2>الإجمالي العام والمقارنة بين القطاعات</h2>
+<p class="cap">إجمالي العاملين في كل قطاع، من اليمين للشمال (شمال ← وسط ← جنوب).</p>
+<svg viewBox="0 0 980 430" role="img"><defs><linearGradient id="gtotalcmp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C09300"/><stop offset="1" stop-color="#E2C169"/></linearGradient></defs><line x1="46" y1="356.0" x2="934" y2="356.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="348.0" text-anchor="start" font-size="19" fill="#9b8b68">٠</text><line x1="46" y1="281.5" x2="934" y2="281.5" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="273.5" text-anchor="start" font-size="19" fill="#9b8b68">١٠٠٠</text><line x1="46" y1="207.0" x2="934" y2="207.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="199.0" text-anchor="start" font-size="19" fill="#9b8b68">٢٠٠٠</text><line x1="46" y1="132.5" x2="934" y2="132.5" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="124.5" text-anchor="start" font-size="19" fill="#9b8b68">٣٠٠٠</text><line x1="46" y1="58.0" x2="934" y2="58.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="50.0" text-anchor="start" font-size="19" fill="#9b8b68">٤٠٠٠</text><rect x="731.0" y="208.6" width="110.0" height="147.4" rx="8" fill="url(#gtotalcmp)"/><text x="786.0" y="196.6" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">١٩٧٩</text><text x="786.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">شمال الصعيد</text><rect x="435.0" y="240.5" width="110.0" height="115.5" rx="8" fill="url(#gtotalcmp)"/><text x="490.0" y="228.5" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">١٥٥١</text><text x="490.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">وسط الصعيد</text><rect x="139.0" y="101.7" width="110.0" height="254.3" rx="8" fill="url(#gtotalcmp)"/><text x="194.0" y="89.7" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٣٤١٣</text><text x="194.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">جنوب الصعيد</text><line x1="46" y1="356" x2="934" y2="356" stroke="#d8c9a6" stroke-width="2"/></svg>
+<div class="note-line">مجموع المحافظات العشر = ٦٩٤٣ عاملًا. مقرات أقاليم الصعيد الثلاثة (٢٥ صفًا) محسوبة داخل محافظاتها: بني سويف ٢٠، أسيوط ٣، الأقصر ٢.</div>
+</section>
+
+<div id="blocks"></div>
+
+<section class="block" id="b1">
+  <div class="blk-head" style="--bc:#C09300">
+    <div class="blk-tt"><span class="blk-n">١</span><h2>شمال الصعيد</h2></div>
+    <div class="blk-govs">المنيا · بني سويف · الفيوم</div>
+  </div>
+  <div class="kpis kpis--in"><div class="kpi"><b>١٩٧٩</b><span>إجمالي العاملين</span></div><div class="kpi"><b>١١٠٤</b><span>على رأس العمل</span></div><div class="kpi"><b>٦٨٩</b><span>مسعفين</span></div><div class="kpi"><b>٦١٣</b><span>سائقين</span></div><div class="kpi"><b>٣١١</b><span>إداريين</span></div><div class="kpi"><b>١٢٣</b><span>حالات وفاة</span></div></div>
+  <div class="card">
+    <h3 class="sub3">تعداد العاملين في كل محافظة</h3>
+    <svg viewBox="0 0 980 430" role="img"><defs><linearGradient id="gtotal0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C09300"/><stop offset="1" stop-color="#E2C169"/></linearGradient></defs><line x1="46" y1="356.0" x2="934" y2="356.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="348.0" text-anchor="start" font-size="19" fill="#9b8b68">٠</text><line x1="46" y1="281.5" x2="934" y2="281.5" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="273.5" text-anchor="start" font-size="19" fill="#9b8b68">٢٠٠</text><line x1="46" y1="207.0" x2="934" y2="207.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="199.0" text-anchor="start" font-size="19" fill="#9b8b68">٤٠٠</text><line x1="46" y1="132.5" x2="934" y2="132.5" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="124.5" text-anchor="start" font-size="19" fill="#9b8b68">٦٠٠</text><line x1="46" y1="58.0" x2="934" y2="58.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="50.0" text-anchor="start" font-size="19" fill="#9b8b68">٨٠٠</text><rect x="731.0" y="97.9" width="110.0" height="258.1" rx="8" fill="url(#gtotal0)"/><text x="786.0" y="85.9" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٦٩٣</text><text x="786.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">بني سويف</text><rect x="435.0" y="167.5" width="110.0" height="188.5" rx="8" fill="url(#gtotal0)"/><text x="490.0" y="155.5" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٥٠٦</text><text x="490.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">الفيوم</text><rect x="139.0" y="65.4" width="110.0" height="290.6" rx="8" fill="url(#gtotal0)"/><text x="194.0" y="53.4" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٧٨٠</text><text x="194.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">المنيا</text><line x1="46" y1="356" x2="934" y2="356" stroke="#d8c9a6" stroke-width="2"/></svg>
+  </div>
+  <div class="card">
+    <h3 class="sub3">توزيع الطواقم: مسعفين / سائقين / إداريين</h3>
+    <svg viewBox="0 0 980 390" role="img"><rect x="950" y="2" width="18" height="18" rx="4" fill="#C09300"/><text x="942" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">مسعفين</text><rect x="848" y="2" width="18" height="18" rx="4" fill="#4A3510"/><text x="840" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">سائقين</text><rect x="746" y="2" width="18" height="18" rx="4" fill="#DCC488"/><text x="738" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">إداريين</text><text x="966" y="56" text-anchor="start" font-size="26" font-weight="700" fill="#141005">بني سويف</text><rect x="277.6" y="40" width="466.4" height="20" rx="6" fill="#C09300"/><text x="267.6" y="57" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٣٢٥</text><rect x="481.4" y="66" width="262.6" height="20" rx="6" fill="#4A3510"/><text x="471.4" y="83" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٨٣</text><rect x="573.2" y="92" width="170.8" height="20" rx="6" fill="#DCC488"/><text x="563.2" y="109" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١١٩</text><line x1="744" y1="130" x2="980" y2="130" stroke="#eee3ca"/><text x="966" y="168" text-anchor="start" font-size="26" font-weight="700" fill="#141005">الفيوم</text><rect x="566.1" y="152" width="177.9" height="20" rx="6" fill="#C09300"/><text x="556.1" y="169" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٢٤</text><rect x="487.1" y="178" width="256.9" height="20" rx="6" fill="#4A3510"/><text x="477.1" y="195" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٧٩</text><rect x="640.7" y="204" width="103.3" height="20" rx="6" fill="#DCC488"/><text x="630.7" y="221" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٧٢</text><line x1="744" y1="242" x2="980" y2="242" stroke="#eee3ca"/><text x="966" y="280" text-anchor="start" font-size="26" font-weight="700" fill="#141005">المنيا</text><rect x="399.6" y="264" width="344.4" height="20" rx="6" fill="#C09300"/><text x="389.6" y="281" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٢٤٠</text><rect x="383.8" y="290" width="360.2" height="20" rx="6" fill="#4A3510"/><text x="373.8" y="307" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٢٥١</text><rect x="571.8" y="316" width="172.2" height="20" rx="6" fill="#DCC488"/><text x="561.8" y="333" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٢٠</text><line x1="744" y1="354" x2="980" y2="354" stroke="#eee3ca"/><line x1="744" y1="28" x2="744" y2="362" stroke="#d8c9a6" stroke-width="2"/></svg>
+  </div>
+  <div class="card">
+    <h3 class="sub3">نسب الطواقم</h3>
+    <div class="bigdon">
+<div><svg viewBox="0 0 230 230" style="max-width:230px;margin:0 auto"><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#efe6d0" stroke-width="34"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#C09300" stroke-width="34" stroke-dasharray="257.65 345.53" stroke-dashoffset="-0.00" transform="rotate(-90 115.0 115.0)"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#4A3510" stroke-width="34" stroke-dasharray="229.23 373.95" stroke-dashoffset="-257.65" transform="rotate(-90 115.0 115.0)"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#DCC488" stroke-width="34" stroke-dasharray="116.30 486.89" stroke-dashoffset="-486.89" transform="rotate(-90 115.0 115.0)"/><text x="115.0" y="115.0" text-anchor="middle" font-size="30" font-weight="800" fill="#141005">١٦١٣</text><text x="115.0" y="139.0" text-anchor="middle" font-size="14" fill="#8a7a56">إجمالي الطواقم</text></svg></div>
+<div class="lg">
+<div><i style="background:#C09300"></i><b>مسعفين ٦٨٩</b> — ٤٣٪</div>
+<div><i style="background:#4A3510"></i><b>سائقين ٦١٣</b> — ٣٨٪</div>
+<div><i style="background:#DCC488"></i><b>إداريين ٣١١</b> — ١٩٪</div>
+<div class="muted">إجمالي الطواقم ١٦١٣ من إجمالي ١٩٧٩ عامل.</div>
+</div>
+</div>
+  </div>
+  <div class="card">
+    <h3 class="sub3">قيادات الإقليم</h3>
+    <div class="leaders-empty" aria-label="جدول القيادات — في انتظار البيانات"></div>
+  </div>
+  <div class="card">
+    <h3 class="sub3">أرقام شمال الصعيد</h3>
+    <div class="tw"><table><thead><tr><th>المحافظة</th><th>إجمالي العاملين</th><th>على رأس العمل</th><th>مسعفين</th><th>سائقين</th><th>إداريين</th><th>أمناء مخازن</th><th>طبي وتمريض</th><th>فني وصيانة</th><th>خدمات معاونة</th><th>حالات وفاة</th></tr></thead><tbody><tr><td class="nm">بني سويف</td><td>٦٩٣</td><td>٣٤٧</td><td>٣٢٥</td><td>١٨٣</td><td>١١٩</td><td>١٤</td><td>٩</td><td>١٧</td><td>٢٦</td><td>٣٩</td></tr><tr><td class="nm">الفيوم</td><td>٥٠٦</td><td>٣١٥</td><td>١٢٤</td><td>١٧٩</td><td>٧٢</td><td>١٢</td><td>٥٦</td><td>١٦</td><td>٤٧</td><td>٢٩</td></tr><tr><td class="nm">المنيا</td><td>٧٨٠</td><td>٤٤٢</td><td>٢٤٠</td><td>٢٥١</td><td>١٢٠</td><td>٣٢</td><td>٥٧</td><td>٢١</td><td>٥٩</td><td>٥٥</td></tr><tr class="tot"><td class="nm">الإجمالي</td><td>١٩٧٩</td><td>١١٠٤</td><td>٦٨٩</td><td>٦١٣</td><td>٣١١</td><td>٥٨</td><td>١٢٢</td><td>٥٤</td><td>١٣٢</td><td>١٢٣</td></tr></tbody></table></div><h3 class="sub3">الحالة الوظيفية</h3><div class="tw"><table><thead><tr><th>المحافظة</th><th>خدمة</th><th>وفاة</th><th>بلغ سن المعاش</th><th>إنهاء إنتداب</th><th>إنهاء تعاقد</th><th>إجازة بدون مرتب</th><th>إنهاء خدمة للانقطاع</th><th>خارج الخدمة</th><th>استقالة</th></tr></thead><tbody><tr><td class="nm">بني سويف</td><td>٣٤٧</td><td>٣٩</td><td>٢٥٦</td><td>٢٢</td><td>٥</td><td>٧</td><td>٣</td><td>٠</td><td>١</td></tr><tr><td class="nm">الفيوم</td><td>٣١٥</td><td>٢٩</td><td>١٠١</td><td>٢٤</td><td>١٠</td><td>٥</td><td>١٠</td><td>٠</td><td>٤</td></tr><tr><td class="nm">المنيا</td><td>٤٤٢</td><td>٥٥</td><td>١٨٢</td><td>٣٩</td><td>٥</td><td>١٩</td><td>١١</td><td>٠</td><td>٢</td></tr><tr class="tot"><td class="nm">الإجمالي</td><td>١١٠٤</td><td>١٢٣</td><td>٥٣٩</td><td>٨٥</td><td>٢٠</td><td>٣١</td><td>٢٤</td><td>٠</td><td>٧</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="block" id="b2">
+  <div class="blk-head" style="--bc:#8A6A22">
+    <div class="blk-tt"><span class="blk-n">٢</span><h2>وسط الصعيد</h2></div>
+    <div class="blk-govs">أسيوط · الوادي الجديد</div>
+  </div>
+  <div class="kpis kpis--in"><div class="kpi"><b>١٥٥١</b><span>إجمالي العاملين</span></div><div class="kpi"><b>٨٤٥</b><span>على رأس العمل</span></div><div class="kpi"><b>٦٣٦</b><span>مسعفين</span></div><div class="kpi"><b>٤٣٥</b><span>سائقين</span></div><div class="kpi"><b>١٧٨</b><span>إداريين</span></div><div class="kpi"><b>٦١</b><span>حالات وفاة</span></div></div>
+  <div class="card">
+    <h3 class="sub3">تعداد العاملين في كل محافظة</h3>
+    <svg viewBox="0 0 980 430" role="img"><defs><linearGradient id="gtotal1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6A22"/><stop offset="1" stop-color="#E2C169"/></linearGradient></defs><line x1="46" y1="356.0" x2="934" y2="356.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="348.0" text-anchor="start" font-size="19" fill="#9b8b68">٠</text><line x1="46" y1="281.5" x2="934" y2="281.5" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="273.5" text-anchor="start" font-size="19" fill="#9b8b68">٣٠٠</text><line x1="46" y1="207.0" x2="934" y2="207.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="199.0" text-anchor="start" font-size="19" fill="#9b8b68">٦٠٠</text><line x1="46" y1="132.5" x2="934" y2="132.5" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="124.5" text-anchor="start" font-size="19" fill="#9b8b68">٩٠٠</text><line x1="46" y1="58.0" x2="934" y2="58.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="50.0" text-anchor="start" font-size="19" fill="#9b8b68">١٢٠٠</text><rect x="657.0" y="98.5" width="110.0" height="257.5" rx="8" fill="url(#gtotal1)"/><text x="712.0" y="86.5" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">١٠٣٧</text><text x="712.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">أسيوط</text><rect x="213.0" y="228.4" width="110.0" height="127.6" rx="8" fill="url(#gtotal1)"/><text x="268.0" y="216.4" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٥١٤</text><text x="268.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">الوادي الجديد</text><line x1="46" y1="356" x2="934" y2="356" stroke="#d8c9a6" stroke-width="2"/></svg>
+  </div>
+  <div class="card">
+    <h3 class="sub3">توزيع الطواقم: مسعفين / سائقين / إداريين</h3>
+    <svg viewBox="0 0 980 278" role="img"><rect x="950" y="2" width="18" height="18" rx="4" fill="#C09300"/><text x="942" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">مسعفين</text><rect x="848" y="2" width="18" height="18" rx="4" fill="#4A3510"/><text x="840" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">سائقين</text><rect x="746" y="2" width="18" height="18" rx="4" fill="#DCC488"/><text x="738" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">إداريين</text><text x="966" y="56" text-anchor="start" font-size="26" font-weight="700" fill="#141005">أسيوط</text><rect x="211.3" y="40" width="532.7" height="20" rx="6" fill="#C09300"/><text x="201.3" y="57" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٤٦٤</text><rect x="465.0" y="66" width="279.0" height="20" rx="6" fill="#4A3510"/><text x="455.0" y="83" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٢٤٣</text><rect x="582.1" y="92" width="161.9" height="20" rx="6" fill="#DCC488"/><text x="572.1" y="109" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٤١</text><line x1="744" y1="130" x2="980" y2="130" stroke="#eee3ca"/><text x="966" y="168" text-anchor="start" font-size="26" font-weight="700" fill="#141005">الوادي الجديد</text><rect x="546.5" y="152" width="197.5" height="20" rx="6" fill="#C09300"/><text x="536.5" y="169" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٧٢</text><rect x="523.6" y="178" width="220.4" height="20" rx="6" fill="#4A3510"/><text x="513.6" y="195" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٩٢</text><rect x="701.5" y="204" width="42.5" height="20" rx="6" fill="#DCC488"/><text x="691.5" y="221" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٣٧</text><line x1="744" y1="242" x2="980" y2="242" stroke="#eee3ca"/><line x1="744" y1="28" x2="744" y2="250" stroke="#d8c9a6" stroke-width="2"/></svg>
+  </div>
+  <div class="card">
+    <h3 class="sub3">نسب الطواقم</h3>
+    <div class="bigdon">
+<div><svg viewBox="0 0 230 230" style="max-width:230px;margin:0 auto"><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#efe6d0" stroke-width="34"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#C09300" stroke-width="34" stroke-dasharray="307.15 296.04" stroke-dashoffset="-0.00" transform="rotate(-90 115.0 115.0)"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#4A3510" stroke-width="34" stroke-dasharray="210.08 393.11" stroke-dashoffset="-307.15" transform="rotate(-90 115.0 115.0)"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#DCC488" stroke-width="34" stroke-dasharray="85.96 517.22" stroke-dashoffset="-517.22" transform="rotate(-90 115.0 115.0)"/><text x="115.0" y="115.0" text-anchor="middle" font-size="30" font-weight="800" fill="#141005">١٢٤٩</text><text x="115.0" y="139.0" text-anchor="middle" font-size="14" fill="#8a7a56">إجمالي الطواقم</text></svg></div>
+<div class="lg">
+<div><i style="background:#C09300"></i><b>مسعفين ٦٣٦</b> — ٥١٪</div>
+<div><i style="background:#4A3510"></i><b>سائقين ٤٣٥</b> — ٣٥٪</div>
+<div><i style="background:#DCC488"></i><b>إداريين ١٧٨</b> — ١٤٪</div>
+<div class="muted">إجمالي الطواقم ١٢٤٩ من إجمالي ١٥٥١ عامل.</div>
+</div>
+</div>
+  </div>
+  <div class="card">
+    <h3 class="sub3">قيادات الإقليم</h3>
+    <div class="leaders-empty" aria-label="جدول القيادات — في انتظار البيانات"></div>
+  </div>
+  <div class="card">
+    <h3 class="sub3">أرقام وسط الصعيد</h3>
+    <div class="tw"><table><thead><tr><th>المحافظة</th><th>إجمالي العاملين</th><th>على رأس العمل</th><th>مسعفين</th><th>سائقين</th><th>إداريين</th><th>أمناء مخازن</th><th>طبي وتمريض</th><th>فني وصيانة</th><th>خدمات معاونة</th><th>حالات وفاة</th></tr></thead><tbody><tr><td class="nm">أسيوط</td><td>١٠٣٧</td><td>٥٠٠</td><td>٤٦٤</td><td>٢٤٣</td><td>١٤١</td><td>٩</td><td>٤٩</td><td>٥١</td><td>٨٠</td><td>٥٤</td></tr><tr><td class="nm">الوادي الجديد</td><td>٥١٤</td><td>٣٤٥</td><td>١٧٢</td><td>١٩٢</td><td>٣٧</td><td>٦</td><td>٧٥</td><td>٢١</td><td>١١</td><td>٧</td></tr><tr class="tot"><td class="nm">الإجمالي</td><td>١٥٥١</td><td>٨٤٥</td><td>٦٣٦</td><td>٤٣٥</td><td>١٧٨</td><td>١٥</td><td>١٢٤</td><td>٧٢</td><td>٩١</td><td>٦١</td></tr></tbody></table></div><h3 class="sub3">الحالة الوظيفية</h3><div class="tw"><table><thead><tr><th>المحافظة</th><th>خدمة</th><th>وفاة</th><th>بلغ سن المعاش</th><th>إنهاء إنتداب</th><th>إنهاء تعاقد</th><th>إجازة بدون مرتب</th><th>إنهاء خدمة للانقطاع</th><th>خارج الخدمة</th><th>استقالة</th></tr></thead><tbody><tr><td class="nm">أسيوط</td><td>٥٠٠</td><td>٥٤</td><td>٣٨٠</td><td>٤٩</td><td>٨</td><td>٢٢</td><td>١٠</td><td>٠</td><td>٢</td></tr><tr><td class="nm">الوادي الجديد</td><td>٣٤٥</td><td>٧</td><td>٥٧</td><td>٥٩</td><td>١٩</td><td>٣</td><td>٣</td><td>٩</td><td>١</td></tr><tr class="tot"><td class="nm">الإجمالي</td><td>٨٤٥</td><td>٦١</td><td>٤٣٧</td><td>١٠٨</td><td>٢٧</td><td>٢٥</td><td>١٣</td><td>٩</td><td>٣</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="block" id="b3">
+  <div class="blk-head" style="--bc:#5C4318">
+    <div class="blk-tt"><span class="blk-n">٣</span><h2>جنوب الصعيد</h2></div>
+    <div class="blk-govs">الأقصر · قنا · سوهاج · البحر الأحمر · أسوان</div>
+  </div>
+  <div class="kpis kpis--in"><div class="kpi"><b>٣٤١٣</b><span>إجمالي العاملين</span></div><div class="kpi"><b>٢١٦٩</b><span>على رأس العمل</span></div><div class="kpi"><b>١٠١٧</b><span>مسعفين</span></div><div class="kpi"><b>١٢٠٥</b><span>سائقين</span></div><div class="kpi"><b>٤٤٤</b><span>إداريين</span></div><div class="kpi"><b>١٤٠</b><span>حالات وفاة</span></div></div>
+  <div class="card">
+    <h3 class="sub3">تعداد العاملين في كل محافظة</h3>
+    <svg viewBox="0 0 980 430" role="img"><defs><linearGradient id="gtotal2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5C4318"/><stop offset="1" stop-color="#E2C169"/></linearGradient></defs><line x1="46" y1="356.0" x2="934" y2="356.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="348.0" text-anchor="start" font-size="19" fill="#9b8b68">٠</text><line x1="46" y1="281.5" x2="934" y2="281.5" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="273.5" text-anchor="start" font-size="19" fill="#9b8b68">٢٥٠</text><line x1="46" y1="207.0" x2="934" y2="207.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="199.0" text-anchor="start" font-size="19" fill="#9b8b68">٥٠٠</text><line x1="46" y1="132.5" x2="934" y2="132.5" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="124.5" text-anchor="start" font-size="19" fill="#9b8b68">٧٥٠</text><line x1="46" y1="58.0" x2="934" y2="58.0" stroke="#e8ddc4" stroke-width="1"/><text x="934" y="50.0" text-anchor="start" font-size="19" fill="#9b8b68">١٠٠٠</text><rect x="800.8" y="111.9" width="88.8" height="244.1" rx="8" fill="url(#gtotal2)"/><text x="845.2" y="99.9" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٨١٩</text><text x="845.2" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">سوهاج</text><rect x="623.2" y="152.8" width="88.8" height="203.2" rx="8" fill="url(#gtotal2)"/><text x="667.6" y="140.8" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٦٨٢</text><text x="667.6" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">قنا</text><rect x="445.6" y="182.3" width="88.8" height="173.7" rx="8" fill="url(#gtotal2)"/><text x="490.0" y="170.3" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٥٨٣</text><text x="490.0" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">الأقصر</text><rect x="268.0" y="132.8" width="88.8" height="223.2" rx="8" fill="url(#gtotal2)"/><text x="312.4" y="120.8" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٧٤٩</text><text x="312.4" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">أسوان</text><rect x="90.4" y="183.2" width="88.8" height="172.8" rx="8" fill="url(#gtotal2)"/><text x="134.8" y="171.2" text-anchor="middle" font-size="27" font-weight="700" fill="#141005">٥٨٠</text><text x="134.8" y="390.0" text-anchor="middle" font-size="25" font-weight="600" fill="#4a3a1c">البحر الأحمر</text><line x1="46" y1="356" x2="934" y2="356" stroke="#d8c9a6" stroke-width="2"/></svg>
+  </div>
+  <div class="card">
+    <h3 class="sub3">توزيع الطواقم: مسعفين / سائقين / إداريين</h3>
+    <svg viewBox="0 0 980 614" role="img"><rect x="950" y="2" width="18" height="18" rx="4" fill="#C09300"/><text x="942" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">مسعفين</text><rect x="848" y="2" width="18" height="18" rx="4" fill="#4A3510"/><text x="840" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">سائقين</text><rect x="746" y="2" width="18" height="18" rx="4" fill="#DCC488"/><text x="738" y="19" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">إداريين</text><text x="966" y="56" text-anchor="start" font-size="26" font-weight="700" fill="#141005">سوهاج</text><rect x="250.4" y="40" width="493.6" height="20" rx="6" fill="#C09300"/><text x="240.4" y="57" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٣٤٤</text><rect x="392.4" y="66" width="351.6" height="20" rx="6" fill="#4A3510"/><text x="382.4" y="83" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٢٤٥</text><rect x="603.4" y="92" width="140.6" height="20" rx="6" fill="#DCC488"/><text x="593.4" y="109" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٩٨</text><line x1="744" y1="130" x2="980" y2="130" stroke="#eee3ca"/><text x="966" y="168" text-anchor="start" font-size="26" font-weight="700" fill="#141005">قنا</text><rect x="518.7" y="152" width="225.3" height="20" rx="6" fill="#C09300"/><text x="508.7" y="169" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٥٧</text><rect x="405.3" y="178" width="338.7" height="20" rx="6" fill="#4A3510"/><text x="395.3" y="195" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٢٣٦</text><rect x="593.3" y="204" width="150.7" height="20" rx="6" fill="#DCC488"/><text x="583.3" y="221" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٠٥</text><line x1="744" y1="242" x2="980" y2="242" stroke="#eee3ca"/><text x="966" y="280" text-anchor="start" font-size="26" font-weight="700" fill="#141005">الأقصر</text><rect x="525.9" y="264" width="218.1" height="20" rx="6" fill="#C09300"/><text x="515.9" y="281" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٥٢</text><rect x="415.4" y="290" width="328.6" height="20" rx="6" fill="#4A3510"/><text x="405.4" y="307" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٢٢٩</text><rect x="630.6" y="316" width="113.4" height="20" rx="6" fill="#DCC488"/><text x="620.6" y="333" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٧٩</text><line x1="744" y1="354" x2="980" y2="354" stroke="#eee3ca"/><text x="966" y="392" text-anchor="start" font-size="26" font-weight="700" fill="#141005">أسوان</text><rect x="477.1" y="376" width="266.9" height="20" rx="6" fill="#C09300"/><text x="467.1" y="393" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٨٦</text><rect x="379.5" y="402" width="364.5" height="20" rx="6" fill="#4A3510"/><text x="369.5" y="419" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٢٥٤</text><rect x="587.6" y="428" width="156.4" height="20" rx="6" fill="#DCC488"/><text x="577.6" y="445" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٠٩</text><line x1="744" y1="466" x2="980" y2="466" stroke="#eee3ca"/><text x="966" y="504" text-anchor="start" font-size="26" font-weight="700" fill="#141005">البحر الأحمر</text><rect x="488.6" y="488" width="255.4" height="20" rx="6" fill="#C09300"/><text x="478.6" y="505" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">١٧٨</text><rect x="398.2" y="514" width="345.8" height="20" rx="6" fill="#4A3510"/><text x="388.2" y="531" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٢٤١</text><rect x="667.9" y="540" width="76.1" height="20" rx="6" fill="#DCC488"/><text x="657.9" y="557" text-anchor="start" font-size="21" font-weight="700" fill="#4a3a1c">٥٣</text><line x1="744" y1="578" x2="980" y2="578" stroke="#eee3ca"/><line x1="744" y1="28" x2="744" y2="586" stroke="#d8c9a6" stroke-width="2"/></svg>
+  </div>
+  <div class="card">
+    <h3 class="sub3">نسب الطواقم</h3>
+    <div class="bigdon">
+<div><svg viewBox="0 0 230 230" style="max-width:230px;margin:0 auto"><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#efe6d0" stroke-width="34"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#C09300" stroke-width="34" stroke-dasharray="230.10 373.09" stroke-dashoffset="-0.00" transform="rotate(-90 115.0 115.0)"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#4A3510" stroke-width="34" stroke-dasharray="272.63 330.55" stroke-dashoffset="-230.10" transform="rotate(-90 115.0 115.0)"/><circle cx="115.0" cy="115.0" r="96.0" fill="none" stroke="#DCC488" stroke-width="34" stroke-dasharray="100.46 502.73" stroke-dashoffset="-502.73" transform="rotate(-90 115.0 115.0)"/><text x="115.0" y="115.0" text-anchor="middle" font-size="30" font-weight="800" fill="#141005">٢٦٦٦</text><text x="115.0" y="139.0" text-anchor="middle" font-size="14" fill="#8a7a56">إجمالي الطواقم</text></svg></div>
+<div class="lg">
+<div><i style="background:#C09300"></i><b>مسعفين ١٠١٧</b> — ٣٨٪</div>
+<div><i style="background:#4A3510"></i><b>سائقين ١٢٠٥</b> — ٤٥٪</div>
+<div><i style="background:#DCC488"></i><b>إداريين ٤٤٤</b> — ١٧٪</div>
+<div class="muted">إجمالي الطواقم ٢٦٦٦ من إجمالي ٣٤١٣ عامل.</div>
+</div>
+</div>
+  </div>
+  <div class="card">
+    <h3 class="sub3">قيادات الإقليم</h3>
+    <div class="leaders-empty" aria-label="جدول القيادات — في انتظار البيانات"></div>
+  </div>
+  <div class="card">
+    <h3 class="sub3">أرقام جنوب الصعيد</h3>
+    <div class="tw"><table><thead><tr><th>المحافظة</th><th>إجمالي العاملين</th><th>على رأس العمل</th><th>مسعفين</th><th>سائقين</th><th>إداريين</th><th>أمناء مخازن</th><th>طبي وتمريض</th><th>فني وصيانة</th><th>خدمات معاونة</th><th>حالات وفاة</th></tr></thead><tbody><tr><td class="nm">سوهاج</td><td>٨١٩</td><td>٤٣٥</td><td>٣٤٤</td><td>٢٤٥</td><td>٩٨</td><td>١١</td><td>٢٥</td><td>٤٥</td><td>٥١</td><td>١٩</td></tr><tr><td class="nm">قنا</td><td>٦٨٢</td><td>٣٩٦</td><td>١٥٧</td><td>٢٣٦</td><td>١٠٥</td><td>٩</td><td>٧٨</td><td>٢٤</td><td>٧٣</td><td>٣٧</td></tr><tr><td class="nm">الأقصر</td><td>٥٨٣</td><td>٣٩٣</td><td>١٥٢</td><td>٢٢٩</td><td>٧٩</td><td>٩</td><td>٤٩</td><td>١٧</td><td>٤٨</td><td>٢٤</td></tr><tr><td class="nm">أسوان</td><td>٧٤٩</td><td>٥٤٤</td><td>١٨٦</td><td>٢٥٤</td><td>١٠٩</td><td>١٠</td><td>٧٠</td><td>٣٩</td><td>٨١</td><td>٣٨</td></tr><tr><td class="nm">البحر الأحمر</td><td>٥٨٠</td><td>٤٠١</td><td>١٧٨</td><td>٢٤١</td><td>٥٣</td><td>٣</td><td>٥٤</td><td>٢٨</td><td>٢٣</td><td>٢٢</td></tr><tr class="tot"><td class="nm">الإجمالي</td><td>٣٤١٣</td><td>٢١٦٩</td><td>١٠١٧</td><td>١٢٠٥</td><td>٤٤٤</td><td>٤٢</td><td>٢٧٦</td><td>١٥٣</td><td>٢٧٦</td><td>١٤٠</td></tr></tbody></table></div><h3 class="sub3">الحالة الوظيفية</h3><div class="tw"><table><thead><tr><th>المحافظة</th><th>خدمة</th><th>وفاة</th><th>بلغ سن المعاش</th><th>إنهاء إنتداب</th><th>إنهاء تعاقد</th><th>إجازة بدون مرتب</th><th>إنهاء خدمة للانقطاع</th><th>خارج الخدمة</th><th>استقالة</th></tr></thead><tbody><tr><td class="nm">سوهاج</td><td>٤٣٥</td><td>١٩</td><td>٧٥</td><td>٢٥٤</td><td>٩</td><td>٥</td><td>٣</td><td>١</td><td>٣</td></tr><tr><td class="nm">قنا</td><td>٣٩٦</td><td>٣٧</td><td>١٧١</td><td>٤٨</td><td>١</td><td>٢</td><td>٦</td><td>٠</td><td>٠</td></tr><tr><td class="nm">الأقصر</td><td>٣٩٣</td><td>٢٤</td><td>٦٤</td><td>٦٢</td><td>١٦</td><td>٤</td><td>٣</td><td>٠</td><td>١</td></tr><tr><td class="nm">أسوان</td><td>٥٤٤</td><td>٣٨</td><td>١٠١</td><td>١٥</td><td>١٨</td><td>٥</td><td>٦</td><td>٠</td><td>٠</td></tr><tr><td class="nm">البحر الأحمر</td><td>٤٠١</td><td>٢٢</td><td>٦٣</td><td>٤١</td><td>٧</td><td>٨</td><td>٦</td><td>٦</td><td>٢</td></tr><tr class="tot"><td class="nm">الإجمالي</td><td>٢١٦٩</td><td>١٤٠</td><td>٤٧٤</td><td>٤٢٠</td><td>٥١</td><td>٢٤</td><td>٢٤</td><td>٧</td><td>٦</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section class="card quiet" id="acts"><h2>الفاعليات</h2><div class="quiet-line"></div></section>
+
+<section class="card" id="table">
+<h2>الأرقام التفصيلية لكل المحافظات</h2>
+<p class="cap">كل التصنيفات لكل محافظة، مع صف الإجمالي، ثم الحالة الوظيفية.</p>
+<div class="tw"><table><thead><tr><th>المحافظة</th><th>إجمالي العاملين</th><th>على رأس العمل</th><th>مسعفين</th><th>سائقين</th><th>إداريين</th><th>أمناء مخازن</th><th>طبي وتمريض</th><th>فني وصيانة</th><th>خدمات معاونة</th><th>حالات وفاة</th></tr></thead><tbody><tr><td class="nm">بني سويف</td><td>٦٩٣</td><td>٣٤٧</td><td>٣٢٥</td><td>١٨٣</td><td>١١٩</td><td>١٤</td><td>٩</td><td>١٧</td><td>٢٦</td><td>٣٩</td></tr><tr><td class="nm">الفيوم</td><td>٥٠٦</td><td>٣١٥</td><td>١٢٤</td><td>١٧٩</td><td>٧٢</td><td>١٢</td><td>٥٦</td><td>١٦</td><td>٤٧</td><td>٢٩</td></tr><tr><td class="nm">المنيا</td><td>٧٨٠</td><td>٤٤٢</td><td>٢٤٠</td><td>٢٥١</td><td>١٢٠</td><td>٣٢</td><td>٥٧</td><td>٢١</td><td>٥٩</td><td>٥٥</td></tr><tr><td class="nm">أسيوط</td><td>١٠٣٧</td><td>٥٠٠</td><td>٤٦٤</td><td>٢٤٣</td><td>١٤١</td><td>٩</td><td>٤٩</td><td>٥١</td><td>٨٠</td><td>٥٤</td></tr><tr><td class="nm">سوهاج</td><td>٨١٩</td><td>٤٣٥</td><td>٣٤٤</td><td>٢٤٥</td><td>٩٨</td><td>١١</td><td>٢٥</td><td>٤٥</td><td>٥١</td><td>١٩</td></tr><tr><td class="nm">قنا</td><td>٦٨٢</td><td>٣٩٦</td><td>١٥٧</td><td>٢٣٦</td><td>١٠٥</td><td>٩</td><td>٧٨</td><td>٢٤</td><td>٧٣</td><td>٣٧</td></tr><tr><td class="nm">الأقصر</td><td>٥٨٣</td><td>٣٩٣</td><td>١٥٢</td><td>٢٢٩</td><td>٧٩</td><td>٩</td><td>٤٩</td><td>١٧</td><td>٤٨</td><td>٢٤</td></tr><tr><td class="nm">أسوان</td><td>٧٤٩</td><td>٥٤٤</td><td>١٨٦</td><td>٢٥٤</td><td>١٠٩</td><td>١٠</td><td>٧٠</td><td>٣٩</td><td>٨١</td><td>٣٨</td></tr><tr><td class="nm">البحر الأحمر</td><td>٥٨٠</td><td>٤٠١</td><td>١٧٨</td><td>٢٤١</td><td>٥٣</td><td>٣</td><td>٥٤</td><td>٢٨</td><td>٢٣</td><td>٢٢</td></tr><tr><td class="nm">الوادي الجديد</td><td>٥١٤</td><td>٣٤٥</td><td>١٧٢</td><td>١٩٢</td><td>٣٧</td><td>٦</td><td>٧٥</td><td>٢١</td><td>١١</td><td>٧</td></tr><tr class="tot"><td class="nm">الإجمالي</td><td>٦٩٤٣</td><td>٤١١٨</td><td>٢٣٤٢</td><td>٢٢٥٣</td><td>٩٣٣</td><td>١١٥</td><td>٥٢٢</td><td>٢٧٩</td><td>٤٩٩</td><td>٣٢٤</td></tr></tbody></table></div><h3 class="sub3">الحالة الوظيفية</h3><div class="tw"><table><thead><tr><th>المحافظة</th><th>خدمة</th><th>وفاة</th><th>بلغ سن المعاش</th><th>إنهاء إنتداب</th><th>إنهاء تعاقد</th><th>إجازة بدون مرتب</th><th>إنهاء خدمة للانقطاع</th><th>خارج الخدمة</th><th>استقالة</th></tr></thead><tbody><tr><td class="nm">بني سويف</td><td>٣٤٧</td><td>٣٩</td><td>٢٥٦</td><td>٢٢</td><td>٥</td><td>٧</td><td>٣</td><td>٠</td><td>١</td></tr><tr><td class="nm">الفيوم</td><td>٣١٥</td><td>٢٩</td><td>١٠١</td><td>٢٤</td><td>١٠</td><td>٥</td><td>١٠</td><td>٠</td><td>٤</td></tr><tr><td class="nm">المنيا</td><td>٤٤٢</td><td>٥٥</td><td>١٨٢</td><td>٣٩</td><td>٥</td><td>١٩</td><td>١١</td><td>٠</td><td>٢</td></tr><tr><td class="nm">أسيوط</td><td>٥٠٠</td><td>٥٤</td><td>٣٨٠</td><td>٤٩</td><td>٨</td><td>٢٢</td><td>١٠</td><td>٠</td><td>٢</td></tr><tr><td class="nm">سوهاج</td><td>٤٣٥</td><td>١٩</td><td>٧٥</td><td>٢٥٤</td><td>٩</td><td>٥</td><td>٣</td><td>١</td><td>٣</td></tr><tr><td class="nm">قنا</td><td>٣٩٦</td><td>٣٧</td><td>١٧١</td><td>٤٨</td><td>١</td><td>٢</td><td>٦</td><td>٠</td><td>٠</td></tr><tr><td class="nm">الأقصر</td><td>٣٩٣</td><td>٢٤</td><td>٦٤</td><td>٦٢</td><td>١٦</td><td>٤</td><td>٣</td><td>٠</td><td>١</td></tr><tr><td class="nm">أسوان</td><td>٥٤٤</td><td>٣٨</td><td>١٠١</td><td>١٥</td><td>١٨</td><td>٥</td><td>٦</td><td>٠</td><td>٠</td></tr><tr><td class="nm">البحر الأحمر</td><td>٤٠١</td><td>٢٢</td><td>٦٣</td><td>٤١</td><td>٧</td><td>٨</td><td>٦</td><td>٦</td><td>٢</td></tr><tr><td class="nm">الوادي الجديد</td><td>٣٤٥</td><td>٧</td><td>٥٧</td><td>٥٩</td><td>١٩</td><td>٣</td><td>٣</td><td>٩</td><td>١</td></tr><tr class="tot"><td class="nm">الإجمالي</td><td>٤١١٨</td><td>٣٢٤</td><td>١٤٥٠</td><td>٦١٣</td><td>٩٨</td><td>٨٠</td><td>٦١</td><td>١٦</td><td>١٦</td></tr></tbody></table></div>
+</section>
+</main>
+</div>
+<footer>
+<a class="back" href="index.html">← الصفحة الرئيسية</a>
+<div>المصدر: شيت العاملين (٦ أعمدة) — نسخة ٢٠-١٢-٢٠٢٦ · تبويب «الإحصائيات»</div>
+</footer>
+</body>
+</html>
